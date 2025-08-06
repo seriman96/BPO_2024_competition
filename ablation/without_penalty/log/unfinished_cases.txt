@@ -1,0 +1,557 @@
+Unfinished Cases: 111
+
+Case 35 is unfinished.
+  ➤ Last event: START_TASK at t=82.77, resource=A_BED9
+  🕒 Stuck for: 13.26 hours (since t=82.77)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 7, 'COMPLETE_EVENT': 5, 'ACTIVATE_TASK': 6, 'START_TASK': 6, 'COMPLETE_TASK': 4}
+
+Case 36 is unfinished.
+  ➤ Last event: START_TASK at t=84.76, resource=B_BED9
+  🕒 Stuck for: 11.27 hours (since t=84.76)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 7, 'COMPLETE_EVENT': 5, 'ACTIVATE_TASK': 5, 'START_TASK': 5, 'COMPLETE_TASK': 3}
+
+Case 38 is unfinished.
+  ➤ Last event: START_TASK at t=84.24, resource=B_BED3
+  🕒 Stuck for: 11.79 hours (since t=84.24)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 7, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 44 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=80.63, resource=None
+  🕒 Stuck for: 15.39 hours (since t=80.63)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 8, 'COMPLETE_EVENT': 4}
+
+Case 47 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=80.63, resource=None
+  🕒 Stuck for: 15.39 hours (since t=80.63)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 6, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 48 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=80.63, resource=None
+  🕒 Stuck for: 15.39 hours (since t=80.63)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 6, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 70 is unfinished.
+  ➤ Last event: START_TASK at t=83.91, resource=B_BED7
+  🕒 Stuck for: 12.11 hours (since t=83.91)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 7, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 73 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.01, resource=None
+  🕒 Stuck for: 13.01 hours (since t=83.01)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 8, 'COMPLETE_EVENT': 4}
+
+Case 76 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=84.15, resource=None
+  🕒 Stuck for: 11.87 hours (since t=84.15)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 8, 'COMPLETE_EVENT': 4}
+
+Case 77 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=84.15, resource=None
+  🕒 Stuck for: 11.87 hours (since t=84.15)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 8, 'COMPLETE_EVENT': 4}
+
+Case 79 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=84.15, resource=None
+  🕒 Stuck for: 11.87 hours (since t=84.15)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 8, 'COMPLETE_EVENT': 4}
+
+Case 81 is unfinished.
+  ➤ Last event: START_TASK at t=85.69, resource=A_BED22
+  🕒 Stuck for: 10.33 hours (since t=85.69)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 7, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 82 is unfinished.
+  ➤ Last event: START_TASK at t=89.39, resource=B_BED28
+  🕒 Stuck for: 6.63 hours (since t=89.39)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 7, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 83 is unfinished.
+  ➤ Last event: START_TASK at t=86.80, resource=A_BED17
+  🕒 Stuck for: 9.22 hours (since t=86.80)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 5, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 5, 'START_TASK': 5, 'COMPLETE_TASK': 3}
+
+Case 89 is unfinished.
+  ➤ Last event: START_TASK at t=90.20, resource=B_BED23
+  🕒 Stuck for: 5.82 hours (since t=90.20)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 7, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 90 is unfinished.
+  ➤ Last event: START_TASK at t=87.19, resource=B_BED6
+  🕒 Stuck for: 8.83 hours (since t=87.19)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 7, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 92 is unfinished.
+  ➤ Last event: START_TASK at t=95.57, resource=OR1
+  🕒 Stuck for: 0.45 hours (since t=95.57)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 7, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 93 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.66, resource=None
+  🕒 Stuck for: 9.36 hours (since t=86.66)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 6, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 95 is unfinished.
+  ➤ Last event: ACTIVATE_TASK at t=87.77, resource=None
+  🕒 Stuck for: 8.26 hours (since t=87.77)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 5, 'COMPLETE_EVENT': 4, 'ACTIVATE_TASK': 4, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 96 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.02, resource=None
+  🕒 Stuck for: 9.00 hours (since t=87.02)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 8, 'COMPLETE_EVENT': 4}
+
+Case 97 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.55, resource=None
+  🕒 Stuck for: 8.47 hours (since t=87.55)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 8, 'COMPLETE_EVENT': 4}
+
+Case 98 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.55, resource=None
+  🕒 Stuck for: 8.47 hours (since t=87.55)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 8, 'COMPLETE_EVENT': 4}
+
+Case 105 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=80.63, resource=None
+  🕒 Stuck for: 15.39 hours (since t=80.63)
+  🔢 Event counts: {'CASE_ARRIVAL': 2, 'ACTIVATE_EVENT': 5, 'COMPLETE_EVENT': 2}
+
+Case 106 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=80.63, resource=None
+  🕒 Stuck for: 15.39 hours (since t=80.63)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 107 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=80.63, resource=None
+  🕒 Stuck for: 15.39 hours (since t=80.63)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 122 is unfinished.
+  ➤ Last event: START_TASK at t=80.00, resource=B_BED31
+  🕒 Stuck for: 16.02 hours (since t=80.00)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 125 is unfinished.
+  ➤ Last event: START_TASK at t=80.00, resource=B_BED36
+  🕒 Stuck for: 16.02 hours (since t=80.00)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 126 is unfinished.
+  ➤ Last event: START_TASK at t=84.72, resource=A_BED24
+  🕒 Stuck for: 11.31 hours (since t=84.72)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 2, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 127 is unfinished.
+  ➤ Last event: START_TASK at t=86.39, resource=B_BED4
+  🕒 Stuck for: 9.63 hours (since t=86.39)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 2, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 128 is unfinished.
+  ➤ Last event: START_TASK at t=82.57, resource=B_BED19
+  🕒 Stuck for: 13.45 hours (since t=82.57)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 2, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 130 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=82.06, resource=None
+  🕒 Stuck for: 13.96 hours (since t=82.06)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 131 is unfinished.
+  ➤ Last event: START_TASK at t=86.82, resource=A_BED20
+  🕒 Stuck for: 9.20 hours (since t=86.82)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 2, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 132 is unfinished.
+  ➤ Last event: START_TASK at t=89.66, resource=B_BED30
+  🕒 Stuck for: 6.36 hours (since t=89.66)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 2, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 133 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=82.57, resource=None
+  🕒 Stuck for: 13.45 hours (since t=82.57)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 134 is unfinished.
+  ➤ Last event: START_TASK at t=80.00, resource=B_BED1
+  🕒 Stuck for: 16.02 hours (since t=80.00)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 135 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.01, resource=None
+  🕒 Stuck for: 13.01 hours (since t=83.01)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 136 is unfinished.
+  ➤ Last event: START_TASK at t=84.31, resource=B_BED40
+  🕒 Stuck for: 11.71 hours (since t=84.31)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 2, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 137 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.65, resource=None
+  🕒 Stuck for: 12.38 hours (since t=83.65)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 138 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.65, resource=None
+  🕒 Stuck for: 12.38 hours (since t=83.65)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 139 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.65, resource=None
+  🕒 Stuck for: 12.38 hours (since t=83.65)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 140 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=84.15, resource=None
+  🕒 Stuck for: 11.87 hours (since t=84.15)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 141 is unfinished.
+  ➤ Last event: START_TASK at t=85.54, resource=B_BED37
+  🕒 Stuck for: 10.48 hours (since t=85.54)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 2, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 142 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=84.50, resource=None
+  🕒 Stuck for: 11.52 hours (since t=84.50)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 144 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=85.11, resource=None
+  🕒 Stuck for: 10.91 hours (since t=85.11)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 145 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=85.11, resource=None
+  🕒 Stuck for: 10.91 hours (since t=85.11)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 146 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=85.11, resource=None
+  🕒 Stuck for: 10.91 hours (since t=85.11)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 147 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=85.52, resource=None
+  🕒 Stuck for: 10.51 hours (since t=85.52)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 149 is unfinished.
+  ➤ Last event: START_TASK at t=93.95, resource=A_BED19
+  🕒 Stuck for: 2.07 hours (since t=93.95)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 2, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 151 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.15, resource=None
+  🕒 Stuck for: 9.87 hours (since t=86.15)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 152 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.15, resource=None
+  🕒 Stuck for: 9.87 hours (since t=86.15)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 153 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.66, resource=None
+  🕒 Stuck for: 9.36 hours (since t=86.66)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 154 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.66, resource=None
+  🕒 Stuck for: 9.36 hours (since t=86.66)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 155 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.02, resource=None
+  🕒 Stuck for: 9.00 hours (since t=87.02)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 156 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.02, resource=None
+  🕒 Stuck for: 9.00 hours (since t=87.02)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 158 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.02, resource=None
+  🕒 Stuck for: 9.00 hours (since t=87.02)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 160 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.55, resource=None
+  🕒 Stuck for: 8.47 hours (since t=87.55)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 161 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.55, resource=None
+  🕒 Stuck for: 8.47 hours (since t=87.55)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 4, 'COMPLETE_EVENT': 2}
+
+Case 162 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=63.64, resource=None
+  🕒 Stuck for: 32.38 hours (since t=63.64)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 163 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=64.41, resource=None
+  🕒 Stuck for: 31.61 hours (since t=64.41)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 164 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=64.46, resource=None
+  🕒 Stuck for: 31.57 hours (since t=64.46)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 165 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=64.83, resource=None
+  🕒 Stuck for: 31.19 hours (since t=64.83)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 166 is unfinished.
+  ➤ Last event: START_TASK at t=80.00, resource=B_BED24
+  🕒 Stuck for: 16.02 hours (since t=80.00)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 167 is unfinished.
+  ➤ Last event: START_TASK at t=80.00, resource=B_BED38
+  🕒 Stuck for: 16.02 hours (since t=80.00)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 171 is unfinished.
+  ➤ Last event: START_TASK at t=80.00, resource=B_BED26
+  🕒 Stuck for: 16.02 hours (since t=80.00)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 174 is unfinished.
+  ➤ Last event: START_TASK at t=80.00, resource=B_BED20
+  🕒 Stuck for: 16.02 hours (since t=80.00)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 178 is unfinished.
+  ➤ Last event: START_TASK at t=80.00, resource=B_BED12
+  🕒 Stuck for: 16.02 hours (since t=80.00)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 180 is unfinished.
+  ➤ Last event: START_TASK at t=80.00, resource=B_BED8
+  🕒 Stuck for: 16.02 hours (since t=80.00)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 181 is unfinished.
+  ➤ Last event: START_TASK at t=81.37, resource=B_BED35
+  🕒 Stuck for: 14.65 hours (since t=81.37)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 185 is unfinished.
+  ➤ Last event: START_TASK at t=84.34, resource=B_BED2
+  🕒 Stuck for: 11.68 hours (since t=84.34)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 188 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=81.44, resource=None
+  🕒 Stuck for: 14.58 hours (since t=81.44)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 189 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=81.54, resource=None
+  🕒 Stuck for: 14.48 hours (since t=81.54)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 190 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=82.06, resource=None
+  🕒 Stuck for: 13.96 hours (since t=82.06)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 191 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=82.06, resource=None
+  🕒 Stuck for: 13.96 hours (since t=82.06)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 192 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=82.17, resource=None
+  🕒 Stuck for: 13.86 hours (since t=82.17)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 193 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=82.86, resource=None
+  🕒 Stuck for: 13.17 hours (since t=82.86)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 194 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.01, resource=None
+  🕒 Stuck for: 13.01 hours (since t=83.01)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 195 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.18, resource=None
+  🕒 Stuck for: 12.85 hours (since t=83.18)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 196 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.42, resource=None
+  🕒 Stuck for: 12.60 hours (since t=83.42)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 197 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.65, resource=None
+  🕒 Stuck for: 12.38 hours (since t=83.65)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 198 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.83, resource=None
+  🕒 Stuck for: 12.19 hours (since t=83.83)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 199 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=83.96, resource=None
+  🕒 Stuck for: 12.06 hours (since t=83.96)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 200 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=84.16, resource=None
+  🕒 Stuck for: 11.86 hours (since t=84.16)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 201 is unfinished.
+  ➤ Last event: START_TASK at t=90.63, resource=B_BED25
+  🕒 Stuck for: 5.39 hours (since t=90.63)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 202 is unfinished.
+  ➤ Last event: START_TASK at t=90.33, resource=B_BED5
+  🕒 Stuck for: 5.70 hours (since t=90.33)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 3, 'START_TASK': 3, 'COMPLETE_TASK': 2}
+
+Case 203 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=84.50, resource=None
+  🕒 Stuck for: 11.52 hours (since t=84.50)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 204 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=84.64, resource=None
+  🕒 Stuck for: 11.38 hours (since t=84.64)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 205 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=84.78, resource=None
+  🕒 Stuck for: 11.24 hours (since t=84.78)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 207 is unfinished.
+  ➤ Last event: START_TASK at t=87.02, resource=B_BED22
+  🕒 Stuck for: 9.00 hours (since t=87.02)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 208 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=85.25, resource=None
+  🕒 Stuck for: 10.78 hours (since t=85.25)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 209 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=85.43, resource=None
+  🕒 Stuck for: 10.60 hours (since t=85.43)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 210 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.15, resource=None
+  🕒 Stuck for: 9.87 hours (since t=86.15)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 211 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.28, resource=None
+  🕒 Stuck for: 9.74 hours (since t=86.28)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 212 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.43, resource=None
+  🕒 Stuck for: 9.59 hours (since t=86.43)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 213 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.66, resource=None
+  🕒 Stuck for: 9.36 hours (since t=86.66)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 214 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.71, resource=None
+  🕒 Stuck for: 9.31 hours (since t=86.71)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 216 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=86.85, resource=None
+  🕒 Stuck for: 9.17 hours (since t=86.85)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 217 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.06, resource=None
+  🕒 Stuck for: 8.96 hours (since t=87.06)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 218 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.17, resource=None
+  🕒 Stuck for: 8.85 hours (since t=87.17)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 220 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.34, resource=None
+  🕒 Stuck for: 8.68 hours (since t=87.34)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 222 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=87.81, resource=None
+  🕒 Stuck for: 8.21 hours (since t=87.81)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 223 is unfinished.
+  ➤ Last event: START_TASK at t=90.71, resource=B_BED27
+  🕒 Stuck for: 5.31 hours (since t=90.71)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 224 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=88.32, resource=None
+  🕒 Stuck for: 7.70 hours (since t=88.32)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 226 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=88.63, resource=None
+  🕒 Stuck for: 7.39 hours (since t=88.63)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 227 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=88.72, resource=None
+  🕒 Stuck for: 7.30 hours (since t=88.72)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 228 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=88.87, resource=None
+  🕒 Stuck for: 7.15 hours (since t=88.87)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 3, 'COMPLETE_EVENT': 1}
+
+Case 229 is unfinished.
+  ➤ Last event: START_TASK at t=93.11, resource=B_BED34
+  🕒 Stuck for: 2.91 hours (since t=93.11)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 231 is unfinished.
+  ➤ Last event: START_TASK at t=93.95, resource=B_BED13
+  🕒 Stuck for: 2.08 hours (since t=93.95)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 233 is unfinished.
+  ➤ Last event: START_TASK at t=94.41, resource=B_BED17
+  🕒 Stuck for: 1.62 hours (since t=94.41)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 2, 'START_TASK': 2, 'COMPLETE_TASK': 1}
+
+Case 234 is unfinished.
+  ➤ Last event: ACTIVATE_EVENT at t=96.02, resource=None
+  🕒 Stuck for: 0.00 hours (since t=96.02)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 2, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 1, 'START_TASK': 1, 'COMPLETE_TASK': 1}
+
+Case 235 is unfinished.
+  ➤ Last event: START_TASK at t=94.32, resource=ER_PRACTITIONER3
+  🕒 Stuck for: 1.70 hours (since t=94.32)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 1, 'START_TASK': 1}
+
+Case 236 is unfinished.
+  ➤ Last event: START_TASK at t=94.57, resource=ER_PRACTITIONER8
+  🕒 Stuck for: 1.46 hours (since t=94.57)
+  🔢 Event counts: {'CASE_ARRIVAL': 1, 'ACTIVATE_EVENT': 1, 'COMPLETE_EVENT': 1, 'ACTIVATE_TASK': 1, 'START_TASK': 1}
+

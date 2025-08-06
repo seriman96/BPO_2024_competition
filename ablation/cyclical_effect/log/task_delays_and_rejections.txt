@@ -1,0 +1,146 @@
+case_id,event_type,referral_time,rejection_time,diagnosis,reason
+0,ER Delay,3.4099937458702185,8,Unknown,exceeded 4h post-ER delay
+1,ER Delay,2.301369537648296,7.3114882540255355,Unknown,exceeded 4h post-ER delay
+3,ER Delay,7.933899557622449,12.305989265337434,Unknown,exceeded 4h post-ER delay
+3,ER Delay,2.2083666099363386,7.3114882540255355,Unknown,exceeded 4h post-ER delay
+11,ER Delay,10.061721155179772,14.53334091480701,Unknown,exceeded 4h post-ER delay
+15,ER Delay,13.346326573826833,34.0,Unknown,exceeded 4h post-ER delay
+16,ER Delay,13.467031868637278,34.0,Unknown,exceeded 4h post-ER delay
+21,ER Delay,14.990129905027192,59.0,Unknown,exceeded 4h post-ER delay
+22,ER Delay,14.189750394810162,35.0,Unknown,exceeded 4h post-ER delay
+30,ER Delay,16.660210615608914,37.0,Unknown,exceeded 4h post-ER delay
+32,Rejected,12.994624127447985,86.0076394127909,Unknown,waited > 7 days
+33,Rejected,12.996205972206004,86.0076394127909,Unknown,waited > 7 days
+36,Rejected,13.823660793413998,91.82896827968246,Unknown,waited > 7 days
+37,Rejected,13.979190936416906,87.21950603773753,Unknown,waited > 7 days
+38,Rejected,13.996793757865325,87.21950603773753,Unknown,waited > 7 days
+41,ER Delay,20.558730949658138,39.0,Unknown,exceeded 4h post-ER delay
+42,ER Delay,21.690072048295463,26.42314105361063,Unknown,exceeded 4h post-ER delay
+43,ER Delay,22.701511812824766,39.5,Unknown,exceeded 4h post-ER delay
+45,ER Delay,25.0910366562468,56.0,Unknown,exceeded 4h post-ER delay
+47,ER Delay,24.185384776425206,56.0,Unknown,exceeded 4h post-ER delay
+48,Rejected,16.411145982704248,80.0,Unknown,waited > 7 days
+51,ER Delay,28.262092043756756,56.0,Unknown,exceeded 4h post-ER delay
+71,Rejected,33.006579369232696,82.92177753624516,Unknown,waited > 7 days
+72,Rejected,33.220563576278195,83.77862355228312,Unknown,waited > 7 days
+75,Rejected,33.40897619304246,82.02163175188453,Unknown,waited > 7 days
+78,Rejected,34.106442942000285,80.0,Unknown,waited > 7 days
+79,Rejected,34.54931916307318,85.98171686835306,Unknown,waited > 7 days
+80,Rejected,34.56500532304882,83.63799355284006,Unknown,waited > 7 days
+82,Rejected,34.89328106676381,83.63799355284006,Unknown,waited > 7 days
+86,ER Delay,40.42016696125,60.0,Unknown,exceeded 4h post-ER delay
+92,Rejected,36.836742285212324,80.0,Unknown,waited > 7 days
+93,Rejected,36.90819755972982,86.48733141634105,Unknown,waited > 7 days
+94,Rejected,37.08267224592892,86.0076394127909,Unknown,waited > 7 days
+96,ER Delay,46.44171165410515,86.5,Unknown,exceeded 4h post-ER delay
+98,ER Delay,40.84984130461481,45.56859541197232,Unknown,exceeded 4h post-ER delay
+99,Rejected,37.87293472915902,90.09669626639098,Unknown,waited > 7 days
+100,Rejected,37.935157178834196,87.45121460085946,Unknown,waited > 7 days
+102,Rejected,38.16498601977485,87.21950603773753,Unknown,waited > 7 days
+103,Rejected,38.18394915831584,87.21950603773753,Unknown,waited > 7 days
+104,Rejected,38.44978166505946,87.21950603773753,Unknown,waited > 7 days
+105,Rejected,38.67713452569275,90.0,Unknown,waited > 7 days
+106,Rejected,39.18592539067863,63.59635641139229,Unknown,waited > 7 days
+107,Rejected,39.221731906159434,63.59635641139229,Unknown,waited > 7 days
+108,Rejected,39.31604680711393,63.59635641139229,Unknown,waited > 7 days
+114,Rejected,40.896521086177735,80.47168778297517,Unknown,waited > 7 days
+120,ER Delay,49.053286023241334,53.197009120760036,Unknown,exceeded 4h post-ER delay
+121,Rejected,47.45433152513911,80.0,Unknown,waited > 7 days
+122,Rejected,47.97209706035904,80.0,Unknown,waited > 7 days
+123,Rejected,48.52275406651968,80.0,Unknown,waited > 7 days
+130,Rejected,52.2438655557804,80.0,Unknown,waited > 7 days
+131,ER Delay,55.696251769759186,80.0,Unknown,exceeded 4h post-ER delay
+134,Rejected,54.34154224569962,80.0,Unknown,waited > 7 days
+138,Rejected,55.85911280760736,80.0,Unknown,waited > 7 days
+140,Rejected,56.84574286444103,80.0,Unknown,waited > 7 days
+142,Rejected,57.256509174947276,87.21950603773753,Unknown,waited > 7 days
+144,Rejected,57.748324488054315,82.02163175188453,Unknown,waited > 7 days
+145,Rejected,58.13555229141033,83.37894136794884,Unknown,waited > 7 days
+146,Rejected,58.20679019191582,82.50949162084193,Unknown,waited > 7 days
+147,ER Delay,60.38973628885953,80.0,Unknown,exceeded 4h post-ER delay
+148,Rejected,58.765944051342665,87.8408943105853,Unknown,waited > 7 days
+150,Rejected,58.88222770181613,84.08876436993427,Unknown,waited > 7 days
+152,Rejected,59.30376399922553,83.63799355284006,Unknown,waited > 7 days
+153,Rejected,59.33889062402279,83.63799355284006,Unknown,waited > 7 days
+154,Rejected,59.36190799451943,83.63799355284006,Unknown,waited > 7 days
+155,Rejected,59.54565403010099,84.08876436993427,Unknown,waited > 7 days
+156,Rejected,59.57353087282691,84.08876436993427,Unknown,waited > 7 days
+157,Rejected,59.6788370400507,84.08876436993427,Unknown,waited > 7 days
+158,Rejected,60.23860103093213,87.73823511322034,Unknown,waited > 7 days
+159,Rejected,60.26484750241842,84.78884964661933,Unknown,waited > 7 days
+160,Rejected,60.50261853770192,86.0076394127909,Unknown,waited > 7 days
+161,Rejected,60.51957672039745,86.24480593179031,Unknown,waited > 7 days
+163,Rejected,60.926475525962246,85.0169804765437,Unknown,waited > 7 days
+164,Rejected,61.07903727556497,86.71020257942378,Unknown,waited > 7 days
+165,Rejected,61.183587970652226,85.7298979487448,Unknown,waited > 7 days
+166,Rejected,61.25147565698075,85.7298979487448,Unknown,waited > 7 days
+167,ER Delay,63.31222429586143,80.0,Unknown,exceeded 4h post-ER delay
+168,Rejected,61.57077528677944,86.0076394127909,Unknown,waited > 7 days
+169,Rejected,61.89528664781556,86.0076394127909,Unknown,waited > 7 days
+170,Rejected,62.16004304376377,86.71020257942378,Unknown,waited > 7 days
+171,Rejected,62.36779597934408,86.71020257942378,Unknown,waited > 7 days
+172,Rejected,62.546328607788276,87.21950603773753,Unknown,waited > 7 days
+173,ER Delay,63.761250743442304,80.0,Unknown,exceeded 4h post-ER delay
+175,Rejected,62.94070346298926,87.21950603773753,Unknown,waited > 7 days
+177,Rejected,63.39559823509897,92.13000816095942,Unknown,waited > 7 days
+178,Rejected,63.59635641139229,63.59635641139229,Unknown,waited > 7 days
+180,Rejected,63.79387460469531,63.79387460469531,Unknown,waited > 7 days
+181,Rejected,63.811556731040774,80.0,Unknown,waited > 7 days
+182,Rejected,64.22498199361902,80.0,Unknown,waited > 7 days
+183,Rejected,64.48576241219138,64.48576241219138,Unknown,waited > 7 days
+184,Rejected,64.50004678501305,64.50004678501305,Unknown,waited > 7 days
+185,ER Delay,67.41708452189008,80.0,Unknown,exceeded 4h post-ER delay
+190,Rejected,68.67338656526009,80.0,Unknown,waited > 7 days
+191,Rejected,69.37634182488699,80.0,Unknown,waited > 7 days
+192,Rejected,70.2034636502818,80.47168778297517,Unknown,waited > 7 days
+193,ER Delay,72.31514276802643,80.0,Unknown,exceeded 4h post-ER delay
+194,Rejected,71.46283885614547,80.0,Unknown,waited > 7 days
+195,ER Delay,74.32398556680478,80.0,Unknown,exceeded 4h post-ER delay
+198,Rejected,78.86960353854445,81.23356002707624,Unknown,waited > 7 days
+199,Rejected,80.49886424722182,82.6901120905902,Unknown,waited > 7 days
+201,Rejected,81.21523955721827,81.21523955721827,Unknown,waited > 7 days
+202,Rejected,81.33910465191249,81.33910465191249,Unknown,waited > 7 days
+203,Rejected,81.5399816522717,82.99595293776235,Unknown,waited > 7 days
+204,Rejected,81.59239562438884,81.59239562438884,Unknown,waited > 7 days
+205,Rejected,81.60085333360688,81.60085333360688,Unknown,waited > 7 days
+206,Rejected,81.75425105291718,81.75425105291718,Unknown,waited > 7 days
+207,Rejected,82.02163175188453,82.02163175188453,Unknown,waited > 7 days
+208,Rejected,82.33432573234522,82.33432573234522,Unknown,waited > 7 days
+209,Rejected,82.60113578455434,82.60113578455434,Unknown,waited > 7 days
+210,Rejected,82.8096041795817,82.8096041795817,Unknown,waited > 7 days
+211,Rejected,83.00171800295719,83.00171800295719,Unknown,waited > 7 days
+212,Rejected,83.04325441738632,83.04325441738632,Unknown,waited > 7 days
+213,Rejected,83.11937807159501,83.11937807159501,Unknown,waited > 7 days
+215,Rejected,83.63799355284006,83.63799355284006,Unknown,waited > 7 days
+216,Rejected,83.68441988094317,83.68441988094317,Unknown,waited > 7 days
+217,Rejected,83.72395480127425,83.72395480127425,Unknown,waited > 7 days
+218,Rejected,83.74921343834588,83.74921343834588,Unknown,waited > 7 days
+220,Rejected,84.13256209205925,84.13256209205925,Unknown,waited > 7 days
+221,Rejected,84.30611344671713,84.30611344671713,Unknown,waited > 7 days
+222,Rejected,84.48413368208261,84.48413368208261,Unknown,waited > 7 days
+223,Rejected,84.89066213401198,84.89066213401198,Unknown,waited > 7 days
+224,Rejected,85.0169804765437,85.0169804765437,Unknown,waited > 7 days
+225,Rejected,85.38695267302553,85.38695267302553,Unknown,waited > 7 days
+226,Rejected,85.7298979487448,85.7298979487448,Unknown,waited > 7 days
+227,Rejected,85.7590804561287,85.7590804561287,Unknown,waited > 7 days
+228,Rejected,86.08767999416567,91.85244093571885,Unknown,waited > 7 days
+229,Rejected,86.23021513204249,87.66032633700215,Unknown,waited > 7 days
+231,Rejected,86.42499347030832,86.42499347030832,Unknown,waited > 7 days
+232,Rejected,86.47619336726429,86.47619336726429,Unknown,waited > 7 days
+234,Rejected,86.8785062351484,86.8785062351484,Unknown,waited > 7 days
+235,Rejected,86.95850806159117,86.95850806159117,Unknown,waited > 7 days
+236,Rejected,86.97655236138388,86.97655236138388,Unknown,waited > 7 days
+237,Rejected,87.55637987307318,87.55637987307318,Unknown,waited > 7 days
+238,Rejected,87.87373526044385,87.87373526044385,Unknown,waited > 7 days
+239,Rejected,87.96573723127611,87.96573723127611,Unknown,waited > 7 days
+240,Rejected,88.05568740583855,88.05568740583855,Unknown,waited > 7 days
+242,Rejected,88.74243770715857,88.74243770715857,Unknown,waited > 7 days
+243,Rejected,88.81476273604659,88.81476273604659,Unknown,waited > 7 days
+245,Rejected,89.1646327356321,91.63616459223279,Unknown,waited > 7 days
+247,Rejected,90.01439208042608,92.23557691651472,Unknown,waited > 7 days
+248,Rejected,90.17996064523746,92.40201171957285,Unknown,waited > 7 days
+249,Rejected,91.96917666839718,94.47679601149459,Unknown,waited > 7 days
+250,Rejected,92.92923593580653,94.38379692439415,Unknown,waited > 7 days
+252,Rejected,93.72239877136546,96.4456266393624,Unknown,waited > 7 days
+253,Rejected,94.25931471196073,94.25931471196073,Unknown,waited > 7 days
+254,Rejected,95.28675212632724,95.28675212632724,Unknown,waited > 7 days

@@ -1,0 +1,3766 @@
+Case Logs:
+Case 0:
+  CASE_ARRIVAL at t=0.17, resource=None
+  ACTIVATE_EVENT at t=0.17, resource=None
+  COMPLETE_EVENT at t=0.17, resource=None
+  ACTIVATE_TASK at t=0.17, resource=None
+  START_TASK at t=0.17, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=2.13, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=2.13, resource=None
+  START_TASK at t=2.13, resource=B_BED31
+  COMPLETE_TASK at t=13.00, resource=B_BED31
+  ACTIVATE_EVENT at t=13.00, resource=None
+  COMPLETE_EVENT at t=13.00, resource=None
+  COMPLETE_CASE at t=13.00, resource=None
+  CASE_ARRIVAL at t=1.25, resource=None
+  ACTIVATE_EVENT at t=1.25, resource=None
+  COMPLETE_EVENT at t=1.25, resource=None
+  ACTIVATE_TASK at t=1.25, resource=None
+  START_TASK at t=1.25, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=3.59, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=3.59, resource=None
+  COMPLETE_EVENT at t=3.59, resource=None
+  COMPLETE_CASE at t=3.59, resource=None
+
+Case 1:
+  CASE_ARRIVAL at t=0.41, resource=None
+  ACTIVATE_EVENT at t=0.41, resource=None
+  COMPLETE_EVENT at t=0.41, resource=None
+  ACTIVATE_TASK at t=0.41, resource=None
+  START_TASK at t=0.41, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=2.40, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=2.40, resource=None
+  COMPLETE_EVENT at t=2.40, resource=None
+  COMPLETE_CASE at t=2.40, resource=None
+  CASE_ARRIVAL at t=2.32, resource=None
+  ACTIVATE_EVENT at t=2.32, resource=None
+  COMPLETE_EVENT at t=2.32, resource=None
+  ACTIVATE_TASK at t=2.32, resource=None
+  START_TASK at t=2.32, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=4.54, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=4.54, resource=None
+  COMPLETE_EVENT at t=4.54, resource=None
+  COMPLETE_CASE at t=4.54, resource=None
+
+Case 2:
+  CASE_ARRIVAL at t=1.33, resource=None
+  ACTIVATE_EVENT at t=1.33, resource=None
+  COMPLETE_EVENT at t=1.33, resource=None
+  ACTIVATE_TASK at t=1.33, resource=None
+  START_TASK at t=1.33, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=4.53, resource=ER_PRACTITIONER3
+  ACTIVATE_EVENT at t=4.53, resource=None
+  COMPLETE_EVENT at t=4.53, resource=None
+  COMPLETE_CASE at t=4.53, resource=None
+  CASE_ARRIVAL at t=3.68, resource=None
+  ACTIVATE_EVENT at t=3.68, resource=None
+  COMPLETE_EVENT at t=3.68, resource=None
+  ACTIVATE_TASK at t=3.68, resource=None
+  START_TASK at t=3.68, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=5.40, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=5.40, resource=None
+  START_TASK at t=5.40, resource=OR1
+  COMPLETE_TASK at t=10.17, resource=OR1
+  ACTIVATE_TASK at t=10.17, resource=None
+  START_TASK at t=10.17, resource=B_BED34
+  COMPLETE_TASK at t=80.00, resource=B_BED34
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 3:
+  CASE_ARRIVAL at t=1.44, resource=None
+  ACTIVATE_EVENT at t=1.44, resource=None
+  COMPLETE_EVENT at t=1.44, resource=None
+  ACTIVATE_TASK at t=1.44, resource=None
+  START_TASK at t=1.44, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=3.27, resource=ER_PRACTITIONER7
+  ACTIVATE_EVENT at t=3.27, resource=None
+  COMPLETE_EVENT at t=3.27, resource=None
+  COMPLETE_CASE at t=3.27, resource=None
+  CASE_ARRIVAL at t=4.20, resource=None
+  ACTIVATE_EVENT at t=4.20, resource=None
+  COMPLETE_EVENT at t=4.20, resource=None
+  ACTIVATE_TASK at t=4.20, resource=None
+  START_TASK at t=4.20, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=6.32, resource=ER_PRACTITIONER3
+  ACTIVATE_EVENT at t=6.32, resource=None
+  COMPLETE_EVENT at t=6.32, resource=None
+  COMPLETE_CASE at t=6.32, resource=None
+
+Case 4:
+  CASE_ARRIVAL at t=2.72, resource=None
+  ACTIVATE_EVENT at t=2.72, resource=None
+  COMPLETE_EVENT at t=2.72, resource=None
+  ACTIVATE_TASK at t=2.72, resource=None
+  START_TASK at t=2.72, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=5.75, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=5.75, resource=None
+  COMPLETE_EVENT at t=5.75, resource=None
+  COMPLETE_CASE at t=5.75, resource=None
+  CASE_ARRIVAL at t=5.08, resource=None
+  ACTIVATE_EVENT at t=5.08, resource=None
+  COMPLETE_EVENT at t=5.08, resource=None
+  ACTIVATE_TASK at t=5.08, resource=None
+  START_TASK at t=5.08, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=7.10, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=7.10, resource=None
+  START_TASK at t=7.10, resource=B_BED31
+  COMPLETE_TASK at t=80.00, resource=B_BED31
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 5:
+  CASE_ARRIVAL at t=2.97, resource=None
+  ACTIVATE_EVENT at t=2.97, resource=None
+  COMPLETE_EVENT at t=2.97, resource=None
+  ACTIVATE_TASK at t=2.97, resource=None
+  START_TASK at t=2.97, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=5.20, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=5.20, resource=None
+  START_TASK at t=5.20, resource=B_BED34
+  COMPLETE_TASK at t=18.00, resource=B_BED34
+  ACTIVATE_EVENT at t=18.00, resource=None
+  COMPLETE_EVENT at t=18.00, resource=None
+  COMPLETE_CASE at t=18.00, resource=None
+  CASE_ARRIVAL at t=7.47, resource=None
+  ACTIVATE_EVENT at t=7.47, resource=None
+  COMPLETE_EVENT at t=7.47, resource=None
+  ACTIVATE_TASK at t=7.47, resource=None
+  START_TASK at t=7.47, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=9.92, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=9.92, resource=None
+  START_TASK at t=9.92, resource=OR2
+  COMPLETE_TASK at t=14.30, resource=OR2
+  ACTIVATE_TASK at t=14.30, resource=None
+  START_TASK at t=14.30, resource=B_BED1
+  COMPLETE_TASK at t=80.00, resource=B_BED1
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 6:
+  CASE_ARRIVAL at t=3.90, resource=None
+  ACTIVATE_EVENT at t=3.90, resource=None
+  COMPLETE_EVENT at t=3.90, resource=None
+  ACTIVATE_TASK at t=3.90, resource=None
+  START_TASK at t=3.90, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=6.03, resource=ER_PRACTITIONER7
+  ACTIVATE_TASK at t=6.03, resource=None
+  START_TASK at t=6.03, resource=B_BED36
+  COMPLETE_TASK at t=13.00, resource=B_BED36
+  ACTIVATE_EVENT at t=13.00, resource=None
+  COMPLETE_EVENT at t=13.00, resource=None
+  COMPLETE_CASE at t=13.00, resource=None
+  CASE_ARRIVAL at t=7.71, resource=None
+  ACTIVATE_EVENT at t=7.71, resource=None
+  COMPLETE_EVENT at t=7.71, resource=None
+  ACTIVATE_TASK at t=7.71, resource=None
+  START_TASK at t=7.71, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=9.87, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=9.87, resource=None
+  START_TASK at t=9.87, resource=OR5
+  COMPLETE_TASK at t=14.51, resource=OR5
+  ACTIVATE_TASK at t=14.51, resource=None
+  START_TASK at t=14.51, resource=B_BED14
+  COMPLETE_TASK at t=80.00, resource=B_BED14
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 7:
+  CASE_ARRIVAL at t=4.28, resource=None
+  ACTIVATE_EVENT at t=4.28, resource=None
+  COMPLETE_EVENT at t=4.28, resource=None
+  ACTIVATE_TASK at t=4.28, resource=None
+  START_TASK at t=4.28, resource=ER_PRACTITIONER1
+  COMPLETE_TASK at t=6.66, resource=ER_PRACTITIONER1
+  ACTIVATE_EVENT at t=6.66, resource=None
+  COMPLETE_EVENT at t=6.66, resource=None
+  COMPLETE_CASE at t=6.66, resource=None
+  CASE_ARRIVAL at t=9.20, resource=None
+  ACTIVATE_EVENT at t=9.20, resource=None
+  COMPLETE_EVENT at t=9.20, resource=None
+  ACTIVATE_TASK at t=9.20, resource=None
+  START_TASK at t=9.20, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=11.81, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=11.81, resource=None
+  START_TASK at t=11.81, resource=B_BED36
+  COMPLETE_TASK at t=80.00, resource=B_BED36
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 8:
+  CASE_ARRIVAL at t=4.30, resource=None
+  ACTIVATE_EVENT at t=4.30, resource=None
+  COMPLETE_EVENT at t=4.30, resource=None
+  ACTIVATE_TASK at t=4.30, resource=None
+  START_TASK at t=4.30, resource=ER_PRACTITIONER4
+  COMPLETE_TASK at t=6.88, resource=ER_PRACTITIONER4
+  ACTIVATE_EVENT at t=6.88, resource=None
+  COMPLETE_EVENT at t=6.88, resource=None
+  COMPLETE_CASE at t=6.88, resource=None
+  CASE_ARRIVAL at t=9.51, resource=None
+  ACTIVATE_EVENT at t=9.51, resource=None
+  COMPLETE_EVENT at t=9.51, resource=None
+  ACTIVATE_EVENT at t=9.51, resource=None
+  ACTIVATE_EVENT at t=9.51, resource=None
+  COMPLETE_EVENT at t=34.00, resource=None
+  ACTIVATE_TASK at t=34.00, resource=None
+  START_TASK at t=34.00, resource=INTAKE2
+  COMPLETE_TASK at t=34.85, resource=INTAKE2
+  ACTIVATE_TASK at t=34.85, resource=None
+  START_TASK at t=34.85, resource=B_BED32
+  COMPLETE_TASK at t=80.00, resource=B_BED32
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 9:
+  CASE_ARRIVAL at t=9.29, resource=None
+  ACTIVATE_EVENT at t=9.29, resource=None
+  COMPLETE_EVENT at t=9.29, resource=None
+  ACTIVATE_TASK at t=9.29, resource=None
+  START_TASK at t=9.29, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=12.16, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=12.16, resource=None
+  COMPLETE_EVENT at t=12.16, resource=None
+  COMPLETE_CASE at t=12.16, resource=None
+  CASE_ARRIVAL at t=9.56, resource=None
+  ACTIVATE_EVENT at t=9.56, resource=None
+  COMPLETE_EVENT at t=9.56, resource=None
+  ACTIVATE_EVENT at t=9.56, resource=None
+  ACTIVATE_EVENT at t=9.56, resource=None
+  COMPLETE_EVENT at t=34.00, resource=None
+  ACTIVATE_TASK at t=34.00, resource=None
+  START_TASK at t=34.00, resource=INTAKE1
+  COMPLETE_TASK at t=35.00, resource=INTAKE1
+  ACTIVATE_TASK at t=35.00, resource=None
+  START_TASK at t=35.00, resource=B_BED11
+  COMPLETE_TASK at t=80.00, resource=B_BED11
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 10:
+  CASE_ARRIVAL at t=9.30, resource=None
+  ACTIVATE_EVENT at t=9.30, resource=None
+  COMPLETE_EVENT at t=9.30, resource=None
+  ACTIVATE_EVENT at t=9.30, resource=None
+  ACTIVATE_EVENT at t=9.30, resource=None
+  COMPLETE_EVENT at t=33.50, resource=None
+  ACTIVATE_TASK at t=33.50, resource=None
+  START_TASK at t=33.50, resource=INTAKE2
+  COMPLETE_TASK at t=34.31, resource=INTAKE2
+  ACTIVATE_TASK at t=34.31, resource=None
+  START_TASK at t=34.31, resource=OR2
+  COMPLETE_TASK at t=38.61, resource=OR2
+  ACTIVATE_TASK at t=38.61, resource=None
+  START_TASK at t=38.61, resource=B_BED25
+  CASE_ARRIVAL at t=9.78, resource=None
+  ACTIVATE_EVENT at t=9.78, resource=None
+  COMPLETE_EVENT at t=9.78, resource=None
+  ACTIVATE_EVENT at t=9.78, resource=None
+  ACTIVATE_EVENT at t=9.78, resource=None
+  COMPLETE_EVENT at t=34.00, resource=None
+  ACTIVATE_TASK at t=34.00, resource=None
+  START_TASK at t=34.00, resource=INTAKE3
+  COMPLETE_TASK at t=35.10, resource=INTAKE3
+  ACTIVATE_TASK at t=35.10, resource=None
+  START_TASK at t=35.10, resource=OR2
+  COMPLETE_TASK at t=39.47, resource=OR2
+  ACTIVATE_TASK at t=39.47, resource=None
+  START_TASK at t=39.47, resource=A_BED16
+  COMPLETE_TASK at t=80.00, resource=A_BED16
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 11:
+  CASE_ARRIVAL at t=9.31, resource=None
+  ACTIVATE_EVENT at t=9.31, resource=None
+  COMPLETE_EVENT at t=9.31, resource=None
+  ACTIVATE_TASK at t=9.31, resource=None
+  START_TASK at t=9.31, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=11.23, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=11.23, resource=None
+  START_TASK at t=11.23, resource=OR2
+  COMPLETE_TASK at t=15.79, resource=OR2
+  ACTIVATE_TASK at t=15.79, resource=None
+  START_TASK at t=15.79, resource=B_BED36
+  CASE_ARRIVAL at t=10.07, resource=None
+  ACTIVATE_EVENT at t=10.07, resource=None
+  COMPLETE_EVENT at t=10.07, resource=None
+  ACTIVATE_EVENT at t=10.07, resource=None
+  ACTIVATE_EVENT at t=10.07, resource=None
+  COMPLETE_EVENT at t=34.50, resource=None
+  ACTIVATE_TASK at t=34.50, resource=None
+  START_TASK at t=34.50, resource=INTAKE4
+  COMPLETE_TASK at t=35.64, resource=INTAKE4
+  ACTIVATE_TASK at t=35.64, resource=None
+  START_TASK at t=35.64, resource=B_BED25
+  COMPLETE_TASK at t=80.00, resource=B_BED25
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 12:
+  CASE_ARRIVAL at t=9.48, resource=None
+  ACTIVATE_EVENT at t=9.48, resource=None
+  COMPLETE_EVENT at t=9.48, resource=None
+  ACTIVATE_EVENT at t=9.48, resource=None
+  ACTIVATE_EVENT at t=9.48, resource=None
+  COMPLETE_EVENT at t=33.50, resource=None
+  ACTIVATE_TASK at t=33.50, resource=None
+  START_TASK at t=33.50, resource=INTAKE1
+  COMPLETE_TASK at t=34.50, resource=INTAKE1
+  ACTIVATE_TASK at t=34.50, resource=None
+  START_TASK at t=34.50, resource=B_BED38
+  CASE_ARRIVAL at t=10.31, resource=None
+  ACTIVATE_EVENT at t=10.31, resource=None
+  COMPLETE_EVENT at t=10.31, resource=None
+  ACTIVATE_EVENT at t=10.31, resource=None
+  ACTIVATE_EVENT at t=10.31, resource=None
+  COMPLETE_EVENT at t=34.50, resource=None
+  ACTIVATE_EVENT at t=34.54, resource=None
+  COMPLETE_EVENT at t=59.00, resource=None
+  ACTIVATE_TASK at t=59.00, resource=None
+  START_TASK at t=59.00, resource=INTAKE2
+  COMPLETE_TASK at t=60.14, resource=INTAKE2
+  ACTIVATE_TASK at t=60.14, resource=None
+  START_TASK at t=60.14, resource=OR3
+  COMPLETE_TASK at t=61.76, resource=OR3
+  ACTIVATE_TASK at t=61.76, resource=None
+  START_TASK at t=61.76, resource=A_BED29
+  COMPLETE_TASK at t=80.00, resource=A_BED29
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 13:
+  CASE_ARRIVAL at t=9.61, resource=None
+  ACTIVATE_EVENT at t=9.61, resource=None
+  COMPLETE_EVENT at t=9.61, resource=None
+  ACTIVATE_EVENT at t=9.61, resource=None
+  ACTIVATE_EVENT at t=9.61, resource=None
+  COMPLETE_EVENT at t=34.00, resource=None
+  ACTIVATE_TASK at t=34.00, resource=None
+  START_TASK at t=34.00, resource=INTAKE3
+  COMPLETE_TASK at t=34.97, resource=INTAKE3
+  ACTIVATE_TASK at t=34.97, resource=None
+  START_TASK at t=34.97, resource=B_BED27
+  CASE_ARRIVAL at t=10.44, resource=None
+  ACTIVATE_EVENT at t=10.44, resource=None
+  COMPLETE_EVENT at t=10.44, resource=None
+  ACTIVATE_EVENT at t=10.44, resource=None
+  ACTIVATE_EVENT at t=10.44, resource=None
+  COMPLETE_EVENT at t=34.50, resource=None
+  ACTIVATE_EVENT at t=34.54, resource=None
+  COMPLETE_EVENT at t=59.00, resource=None
+  ACTIVATE_TASK at t=59.00, resource=None
+  START_TASK at t=59.00, resource=INTAKE1
+  COMPLETE_TASK at t=59.94, resource=INTAKE1
+  ACTIVATE_TASK at t=59.94, resource=None
+  START_TASK at t=59.94, resource=OR2
+  COMPLETE_TASK at t=62.13, resource=OR2
+  ACTIVATE_TASK at t=62.13, resource=None
+  START_TASK at t=62.13, resource=A_BED10
+  COMPLETE_TASK at t=80.00, resource=A_BED10
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 14:
+  CASE_ARRIVAL at t=9.83, resource=None
+  ACTIVATE_EVENT at t=9.83, resource=None
+  COMPLETE_EVENT at t=9.83, resource=None
+  ACTIVATE_EVENT at t=9.83, resource=None
+  ACTIVATE_EVENT at t=9.83, resource=None
+  COMPLETE_EVENT at t=34.00, resource=None
+  ACTIVATE_TASK at t=34.00, resource=None
+  START_TASK at t=34.00, resource=INTAKE4
+  COMPLETE_TASK at t=35.14, resource=INTAKE4
+  ACTIVATE_TASK at t=35.14, resource=None
+  START_TASK at t=35.14, resource=OR3
+  COMPLETE_TASK at t=38.83, resource=OR3
+  ACTIVATE_TASK at t=38.83, resource=None
+  START_TASK at t=38.83, resource=A_BED16
+  CASE_ARRIVAL at t=10.95, resource=None
+  ACTIVATE_EVENT at t=10.95, resource=None
+  COMPLETE_EVENT at t=10.95, resource=None
+  ACTIVATE_EVENT at t=10.95, resource=None
+  ACTIVATE_EVENT at t=10.95, resource=None
+  COMPLETE_EVENT at t=35.00, resource=None
+  ACTIVATE_TASK at t=35.00, resource=None
+  START_TASK at t=35.00, resource=INTAKE2
+  COMPLETE_TASK at t=36.20, resource=INTAKE2
+  ACTIVATE_TASK at t=36.20, resource=None
+  START_TASK at t=36.20, resource=B_BED35
+  COMPLETE_TASK at t=80.00, resource=B_BED35
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 15:
+  CASE_ARRIVAL at t=10.04, resource=None
+  ACTIVATE_EVENT at t=10.04, resource=None
+  COMPLETE_EVENT at t=10.04, resource=None
+  ACTIVATE_EVENT at t=10.04, resource=None
+  ACTIVATE_EVENT at t=10.04, resource=None
+  COMPLETE_EVENT at t=34.50, resource=None
+  ACTIVATE_TASK at t=34.50, resource=None
+  START_TASK at t=34.50, resource=INTAKE2
+  COMPLETE_TASK at t=35.37, resource=INTAKE2
+  ACTIVATE_TASK at t=35.37, resource=None
+  START_TASK at t=35.37, resource=B_BED20
+  CASE_ARRIVAL at t=11.01, resource=None
+  ACTIVATE_EVENT at t=11.01, resource=None
+  COMPLETE_EVENT at t=11.01, resource=None
+  ACTIVATE_TASK at t=11.01, resource=None
+  START_TASK at t=11.01, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=12.50, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=12.50, resource=None
+  COMPLETE_EVENT at t=12.50, resource=None
+  COMPLETE_CASE at t=12.50, resource=None
+
+Case 16:
+  CASE_ARRIVAL at t=10.17, resource=None
+  ACTIVATE_EVENT at t=10.17, resource=None
+  COMPLETE_EVENT at t=10.17, resource=None
+  ACTIVATE_EVENT at t=10.17, resource=None
+  ACTIVATE_EVENT at t=10.17, resource=None
+  COMPLETE_EVENT at t=34.50, resource=None
+  ACTIVATE_EVENT at t=34.50, resource=None
+  CASE_ARRIVAL at t=11.10, resource=None
+  ACTIVATE_EVENT at t=11.10, resource=None
+  COMPLETE_EVENT at t=11.10, resource=None
+  ACTIVATE_EVENT at t=11.10, resource=None
+  ACTIVATE_EVENT at t=11.10, resource=None
+  COMPLETE_EVENT at t=35.50, resource=None
+  ACTIVATE_TASK at t=35.50, resource=None
+  START_TASK at t=35.50, resource=INTAKE1
+  COMPLETE_TASK at t=36.49, resource=INTAKE1
+  ACTIVATE_TASK at t=36.49, resource=None
+  START_TASK at t=36.49, resource=OR4
+  COMPLETE_TASK at t=39.38, resource=OR4
+  ACTIVATE_TASK at t=39.38, resource=None
+  START_TASK at t=39.38, resource=B_BED9
+  COMPLETE_TASK at t=80.00, resource=B_BED9
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 17:
+  CASE_ARRIVAL at t=10.23, resource=None
+  ACTIVATE_EVENT at t=10.23, resource=None
+  COMPLETE_EVENT at t=10.23, resource=None
+  ACTIVATE_EVENT at t=10.23, resource=None
+  ACTIVATE_EVENT at t=10.23, resource=None
+  COMPLETE_EVENT at t=34.50, resource=None
+  ACTIVATE_EVENT at t=34.50, resource=None
+  CASE_ARRIVAL at t=11.21, resource=None
+  ACTIVATE_EVENT at t=11.21, resource=None
+  COMPLETE_EVENT at t=11.21, resource=None
+  ACTIVATE_EVENT at t=11.21, resource=None
+  ACTIVATE_EVENT at t=11.21, resource=None
+  COMPLETE_EVENT at t=35.50, resource=None
+  ACTIVATE_TASK at t=35.50, resource=None
+  START_TASK at t=35.50, resource=INTAKE3
+  COMPLETE_TASK at t=36.43, resource=INTAKE3
+  ACTIVATE_TASK at t=36.43, resource=None
+  START_TASK at t=36.43, resource=B_BED5
+  COMPLETE_TASK at t=80.00, resource=B_BED5
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 18:
+  CASE_ARRIVAL at t=10.30, resource=None
+  ACTIVATE_EVENT at t=10.30, resource=None
+  COMPLETE_EVENT at t=10.30, resource=None
+  ACTIVATE_TASK at t=10.30, resource=None
+  START_TASK at t=10.30, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=12.27, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=12.27, resource=None
+  START_TASK at t=12.27, resource=OR5
+  COMPLETE_TASK at t=15.20, resource=OR5
+  ACTIVATE_TASK at t=15.20, resource=None
+  START_TASK at t=15.20, resource=B_BED31
+  CASE_ARRIVAL at t=11.42, resource=None
+  ACTIVATE_EVENT at t=11.42, resource=None
+  COMPLETE_EVENT at t=11.42, resource=None
+  ACTIVATE_EVENT at t=11.42, resource=None
+  ACTIVATE_EVENT at t=11.42, resource=None
+  COMPLETE_EVENT at t=35.50, resource=None
+  ACTIVATE_EVENT at t=35.51, resource=None
+  COMPLETE_EVENT at t=60.00, resource=None
+  ACTIVATE_TASK at t=60.00, resource=None
+  START_TASK at t=60.00, resource=INTAKE1
+  COMPLETE_TASK at t=60.92, resource=INTAKE1
+  ACTIVATE_TASK at t=60.92, resource=None
+  START_TASK at t=60.92, resource=OR1
+  COMPLETE_TASK at t=61.88, resource=OR1
+  ACTIVATE_TASK at t=61.88, resource=None
+  START_TASK at t=61.88, resource=A_BED23
+  COMPLETE_TASK at t=80.00, resource=A_BED23
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 19:
+  CASE_ARRIVAL at t=10.62, resource=None
+  ACTIVATE_EVENT at t=10.62, resource=None
+  COMPLETE_EVENT at t=10.62, resource=None
+  ACTIVATE_TASK at t=10.62, resource=None
+  START_TASK at t=10.62, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=13.15, resource=ER_PRACTITIONER7
+  ACTIVATE_EVENT at t=13.15, resource=None
+  COMPLETE_EVENT at t=13.15, resource=None
+  COMPLETE_CASE at t=13.15, resource=None
+  CASE_ARRIVAL at t=11.65, resource=None
+  ACTIVATE_EVENT at t=11.65, resource=None
+  COMPLETE_EVENT at t=11.65, resource=None
+  ACTIVATE_EVENT at t=11.65, resource=None
+  ACTIVATE_EVENT at t=11.65, resource=None
+  COMPLETE_EVENT at t=36.00, resource=None
+  ACTIVATE_TASK at t=36.00, resource=None
+  START_TASK at t=36.00, resource=INTAKE4
+  COMPLETE_TASK at t=36.98, resource=INTAKE4
+  ACTIVATE_TASK at t=36.98, resource=None
+  START_TASK at t=36.98, resource=B_BED19
+  COMPLETE_TASK at t=80.00, resource=B_BED19
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 20:
+  CASE_ARRIVAL at t=10.97, resource=None
+  ACTIVATE_EVENT at t=10.97, resource=None
+  COMPLETE_EVENT at t=10.97, resource=None
+  ACTIVATE_EVENT at t=10.97, resource=None
+  ACTIVATE_EVENT at t=10.97, resource=None
+  COMPLETE_EVENT at t=35.00, resource=None
+  ACTIVATE_TASK at t=35.00, resource=None
+  START_TASK at t=35.00, resource=INTAKE1
+  COMPLETE_TASK at t=35.94, resource=INTAKE1
+  ACTIVATE_TASK at t=35.94, resource=None
+  START_TASK at t=35.94, resource=B_BED12
+  CASE_ARRIVAL at t=11.80, resource=None
+  ACTIVATE_EVENT at t=11.80, resource=None
+  COMPLETE_EVENT at t=11.80, resource=None
+  ACTIVATE_TASK at t=11.80, resource=None
+  START_TASK at t=11.80, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=13.87, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=13.87, resource=None
+  START_TASK at t=13.87, resource=B_BED13
+  COMPLETE_TASK at t=80.00, resource=B_BED13
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 21:
+  CASE_ARRIVAL at t=11.10, resource=None
+  ACTIVATE_EVENT at t=11.10, resource=None
+  COMPLETE_EVENT at t=11.10, resource=None
+  ACTIVATE_EVENT at t=11.10, resource=None
+  ACTIVATE_EVENT at t=11.10, resource=None
+  COMPLETE_EVENT at t=35.50, resource=None
+  ACTIVATE_TASK at t=35.50, resource=None
+  START_TASK at t=35.50, resource=INTAKE2
+  COMPLETE_TASK at t=36.30, resource=INTAKE2
+  ACTIVATE_TASK at t=36.30, resource=None
+  START_TASK at t=36.30, resource=OR5
+  COMPLETE_TASK at t=37.41, resource=OR5
+  ACTIVATE_TASK at t=37.41, resource=None
+  START_TASK at t=37.41, resource=A_BED9
+  CASE_ARRIVAL at t=12.01, resource=None
+  ACTIVATE_EVENT at t=12.01, resource=None
+  COMPLETE_EVENT at t=12.01, resource=None
+  ACTIVATE_EVENT at t=12.01, resource=None
+  ACTIVATE_EVENT at t=12.01, resource=None
+  COMPLETE_EVENT at t=36.50, resource=None
+  ACTIVATE_TASK at t=36.50, resource=None
+  START_TASK at t=36.50, resource=INTAKE2
+  COMPLETE_TASK at t=37.42, resource=INTAKE2
+  ACTIVATE_TASK at t=37.42, resource=None
+  START_TASK at t=37.42, resource=A_BED22
+  COMPLETE_TASK at t=80.00, resource=A_BED22
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 22:
+  CASE_ARRIVAL at t=11.71, resource=None
+  ACTIVATE_EVENT at t=11.71, resource=None
+  COMPLETE_EVENT at t=11.71, resource=None
+  ACTIVATE_EVENT at t=11.71, resource=None
+  ACTIVATE_EVENT at t=11.71, resource=None
+  COMPLETE_EVENT at t=36.00, resource=None
+  ACTIVATE_TASK at t=36.00, resource=None
+  START_TASK at t=36.00, resource=INTAKE1
+  COMPLETE_TASK at t=36.89, resource=INTAKE1
+  ACTIVATE_TASK at t=36.89, resource=None
+  START_TASK at t=36.89, resource=A_BED22
+  CASE_ARRIVAL at t=12.10, resource=None
+  ACTIVATE_EVENT at t=12.10, resource=None
+  COMPLETE_EVENT at t=12.10, resource=None
+  ACTIVATE_EVENT at t=12.10, resource=None
+  ACTIVATE_EVENT at t=12.10, resource=None
+  COMPLETE_EVENT at t=36.50, resource=None
+  ACTIVATE_TASK at t=36.50, resource=None
+  START_TASK at t=36.50, resource=INTAKE1
+  COMPLETE_TASK at t=37.54, resource=INTAKE1
+  ACTIVATE_TASK at t=37.54, resource=None
+  START_TASK at t=37.54, resource=A_BED9
+  COMPLETE_TASK at t=80.00, resource=A_BED9
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 23:
+  CASE_ARRIVAL at t=11.73, resource=None
+  ACTIVATE_EVENT at t=11.73, resource=None
+  COMPLETE_EVENT at t=11.73, resource=None
+  ACTIVATE_EVENT at t=11.73, resource=None
+  ACTIVATE_EVENT at t=11.73, resource=None
+  COMPLETE_EVENT at t=36.00, resource=None
+  ACTIVATE_TASK at t=36.00, resource=None
+  START_TASK at t=36.00, resource=INTAKE3
+  COMPLETE_TASK at t=36.93, resource=INTAKE3
+  ACTIVATE_TASK at t=36.93, resource=None
+  START_TASK at t=36.93, resource=B_BED32
+  CASE_ARRIVAL at t=12.48, resource=None
+  ACTIVATE_EVENT at t=12.48, resource=None
+  COMPLETE_EVENT at t=12.48, resource=None
+  ACTIVATE_EVENT at t=12.48, resource=None
+  ACTIVATE_EVENT at t=12.48, resource=None
+  COMPLETE_EVENT at t=36.50, resource=None
+  ACTIVATE_TASK at t=36.50, resource=None
+  START_TASK at t=36.50, resource=INTAKE3
+  COMPLETE_TASK at t=37.61, resource=INTAKE3
+  ACTIVATE_TASK at t=37.61, resource=None
+  START_TASK at t=37.61, resource=B_BED3
+  COMPLETE_TASK at t=80.00, resource=B_BED3
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 24:
+  CASE_ARRIVAL at t=12.49, resource=None
+  ACTIVATE_EVENT at t=12.49, resource=None
+  COMPLETE_EVENT at t=12.49, resource=None
+  ACTIVATE_EVENT at t=12.49, resource=None
+  ACTIVATE_EVENT at t=12.49, resource=None
+  COMPLETE_EVENT at t=36.50, resource=None
+  ACTIVATE_TASK at t=36.50, resource=None
+  START_TASK at t=36.50, resource=INTAKE2
+  COMPLETE_TASK at t=37.65, resource=INTAKE2
+  ACTIVATE_TASK at t=37.65, resource=None
+  START_TASK at t=37.65, resource=B_BED11
+  CASE_ARRIVAL at t=12.61, resource=None
+  ACTIVATE_EVENT at t=12.61, resource=None
+  COMPLETE_EVENT at t=12.61, resource=None
+  ACTIVATE_EVENT at t=12.61, resource=None
+  ACTIVATE_EVENT at t=12.61, resource=None
+  COMPLETE_EVENT at t=37.00, resource=None
+  ACTIVATE_TASK at t=37.00, resource=None
+  START_TASK at t=37.00, resource=INTAKE4
+  COMPLETE_TASK at t=38.24, resource=INTAKE4
+  ACTIVATE_TASK at t=38.24, resource=None
+  START_TASK at t=38.24, resource=B_BED40
+  COMPLETE_TASK at t=80.00, resource=B_BED40
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 25:
+  CASE_ARRIVAL at t=12.61, resource=None
+  ACTIVATE_EVENT at t=12.61, resource=None
+  COMPLETE_EVENT at t=12.61, resource=None
+  ACTIVATE_EVENT at t=12.61, resource=None
+  ACTIVATE_EVENT at t=12.61, resource=None
+  COMPLETE_EVENT at t=37.00, resource=None
+  ACTIVATE_TASK at t=37.00, resource=None
+  START_TASK at t=37.00, resource=INTAKE1
+  COMPLETE_TASK at t=38.03, resource=INTAKE1
+  ACTIVATE_TASK at t=38.03, resource=None
+  START_TASK at t=38.03, resource=A_BED19
+  CASE_ARRIVAL at t=12.77, resource=None
+  ACTIVATE_EVENT at t=12.77, resource=None
+  COMPLETE_EVENT at t=12.77, resource=None
+  ACTIVATE_TASK at t=12.77, resource=None
+  START_TASK at t=12.77, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=14.76, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=14.76, resource=None
+  COMPLETE_EVENT at t=14.76, resource=None
+  COMPLETE_CASE at t=14.76, resource=None
+
+Case 26:
+  CASE_ARRIVAL at t=13.14, resource=None
+  ACTIVATE_EVENT at t=13.14, resource=None
+  COMPLETE_EVENT at t=13.14, resource=None
+  ACTIVATE_EVENT at t=13.14, resource=None
+  ACTIVATE_EVENT at t=13.14, resource=None
+  COMPLETE_EVENT at t=37.50, resource=None
+  ACTIVATE_TASK at t=37.50, resource=None
+  START_TASK at t=37.50, resource=INTAKE3
+  COMPLETE_TASK at t=38.62, resource=INTAKE3
+  ACTIVATE_TASK at t=38.62, resource=None
+  START_TASK at t=38.62, resource=B_BED35
+  CASE_ARRIVAL at t=12.86, resource=None
+  ACTIVATE_EVENT at t=12.86, resource=None
+  COMPLETE_EVENT at t=12.86, resource=None
+  ACTIVATE_TASK at t=12.86, resource=None
+  START_TASK at t=12.86, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=14.55, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=14.55, resource=None
+  START_TASK at t=14.55, resource=B_BED33
+  COMPLETE_TASK at t=80.00, resource=B_BED33
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 27:
+  CASE_ARRIVAL at t=13.39, resource=None
+  ACTIVATE_EVENT at t=13.39, resource=None
+  COMPLETE_EVENT at t=13.39, resource=None
+  ACTIVATE_EVENT at t=13.39, resource=None
+  ACTIVATE_EVENT at t=13.39, resource=None
+  COMPLETE_EVENT at t=37.50, resource=None
+  ACTIVATE_TASK at t=37.50, resource=None
+  START_TASK at t=37.50, resource=INTAKE4
+  COMPLETE_TASK at t=38.65, resource=INTAKE4
+  ACTIVATE_TASK at t=38.65, resource=None
+  START_TASK at t=38.65, resource=OR2
+  COMPLETE_TASK at t=39.30, resource=OR2
+  ACTIVATE_TASK at t=39.30, resource=None
+  START_TASK at t=39.30, resource=A_BED17
+  CASE_ARRIVAL at t=13.08, resource=None
+  ACTIVATE_EVENT at t=13.08, resource=None
+  COMPLETE_EVENT at t=13.08, resource=None
+  ACTIVATE_EVENT at t=13.08, resource=None
+  ACTIVATE_EVENT at t=13.08, resource=None
+  COMPLETE_EVENT at t=37.50, resource=None
+  ACTIVATE_TASK at t=37.50, resource=None
+  START_TASK at t=37.50, resource=INTAKE2
+  COMPLETE_TASK at t=38.55, resource=INTAKE2
+  ACTIVATE_TASK at t=38.55, resource=None
+  START_TASK at t=38.55, resource=A_BED19
+  COMPLETE_TASK at t=80.00, resource=A_BED19
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 28:
+  CASE_ARRIVAL at t=13.77, resource=None
+  ACTIVATE_EVENT at t=13.77, resource=None
+  COMPLETE_EVENT at t=13.77, resource=None
+  ACTIVATE_EVENT at t=13.77, resource=None
+  ACTIVATE_EVENT at t=13.77, resource=None
+  COMPLETE_EVENT at t=38.00, resource=None
+  ACTIVATE_TASK at t=38.00, resource=None
+  START_TASK at t=38.00, resource=INTAKE2
+  COMPLETE_TASK at t=38.94, resource=INTAKE2
+  ACTIVATE_TASK at t=38.94, resource=None
+  START_TASK at t=38.94, resource=A_BED24
+  CASE_ARRIVAL at t=13.39, resource=None
+  ACTIVATE_EVENT at t=13.39, resource=None
+  COMPLETE_EVENT at t=13.39, resource=None
+  ACTIVATE_TASK at t=13.39, resource=None
+  START_TASK at t=13.39, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=14.74, resource=ER_PRACTITIONER7
+  ACTIVATE_EVENT at t=14.74, resource=None
+  COMPLETE_EVENT at t=14.74, resource=None
+  COMPLETE_CASE at t=14.74, resource=None
+
+Case 29:
+  CASE_ARRIVAL at t=13.96, resource=None
+  ACTIVATE_EVENT at t=13.96, resource=None
+  COMPLETE_EVENT at t=13.96, resource=None
+  ACTIVATE_EVENT at t=13.96, resource=None
+  ACTIVATE_EVENT at t=13.96, resource=None
+  COMPLETE_EVENT at t=38.00, resource=None
+  ACTIVATE_EVENT at t=38.03, resource=None
+  CASE_ARRIVAL at t=13.56, resource=None
+  ACTIVATE_EVENT at t=13.56, resource=None
+  COMPLETE_EVENT at t=13.56, resource=None
+  ACTIVATE_EVENT at t=13.56, resource=None
+  ACTIVATE_EVENT at t=13.56, resource=None
+  COMPLETE_EVENT at t=38.00, resource=None
+  ACTIVATE_TASK at t=38.00, resource=None
+  START_TASK at t=38.00, resource=INTAKE1
+  COMPLETE_TASK at t=38.87, resource=INTAKE1
+  ACTIVATE_TASK at t=38.87, resource=None
+  START_TASK at t=38.87, resource=B_BED2
+  COMPLETE_TASK at t=80.00, resource=B_BED2
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 30:
+  CASE_ARRIVAL at t=14.06, resource=None
+  ACTIVATE_EVENT at t=14.06, resource=None
+  COMPLETE_EVENT at t=14.06, resource=None
+  ACTIVATE_EVENT at t=14.06, resource=None
+  ACTIVATE_EVENT at t=14.06, resource=None
+  COMPLETE_EVENT at t=38.50, resource=None
+  ACTIVATE_TASK at t=38.50, resource=None
+  START_TASK at t=38.50, resource=INTAKE1
+  COMPLETE_TASK at t=39.53, resource=INTAKE1
+  ACTIVATE_TASK at t=39.53, resource=None
+  START_TASK at t=39.53, resource=A_BED20
+  CASE_ARRIVAL at t=13.66, resource=None
+  ACTIVATE_EVENT at t=13.66, resource=None
+  COMPLETE_EVENT at t=13.66, resource=None
+  ACTIVATE_TASK at t=13.66, resource=None
+  START_TASK at t=13.66, resource=ER_PRACTITIONER1
+  COMPLETE_TASK at t=15.48, resource=ER_PRACTITIONER1
+  ACTIVATE_EVENT at t=15.48, resource=None
+  COMPLETE_EVENT at t=15.48, resource=None
+  COMPLETE_CASE at t=15.48, resource=None
+
+Case 31:
+  CASE_ARRIVAL at t=14.19, resource=None
+  ACTIVATE_EVENT at t=14.19, resource=None
+  COMPLETE_EVENT at t=14.19, resource=None
+  ACTIVATE_EVENT at t=14.19, resource=None
+  ACTIVATE_EVENT at t=14.19, resource=None
+  COMPLETE_EVENT at t=38.50, resource=None
+  ACTIVATE_EVENT at t=38.54, resource=None
+  CASE_ARRIVAL at t=14.03, resource=None
+  ACTIVATE_EVENT at t=14.03, resource=None
+  COMPLETE_EVENT at t=14.03, resource=None
+  ACTIVATE_EVENT at t=14.03, resource=None
+  ACTIVATE_EVENT at t=14.03, resource=None
+  COMPLETE_EVENT at t=38.50, resource=None
+  ACTIVATE_TASK at t=38.50, resource=None
+  START_TASK at t=38.50, resource=INTAKE3
+  COMPLETE_TASK at t=39.57, resource=INTAKE3
+  ACTIVATE_TASK at t=39.57, resource=None
+  START_TASK at t=39.57, resource=A_BED24
+  COMPLETE_TASK at t=80.00, resource=A_BED24
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 32:
+  CASE_ARRIVAL at t=14.48, resource=None
+  ACTIVATE_EVENT at t=14.48, resource=None
+  COMPLETE_EVENT at t=14.48, resource=None
+  ACTIVATE_EVENT at t=14.48, resource=None
+  ACTIVATE_EVENT at t=14.48, resource=None
+  COMPLETE_EVENT at t=38.50, resource=None
+  ACTIVATE_EVENT at t=38.54, resource=None
+  CASE_ARRIVAL at t=14.33, resource=None
+  ACTIVATE_EVENT at t=14.33, resource=None
+  COMPLETE_EVENT at t=14.33, resource=None
+  ACTIVATE_EVENT at t=14.33, resource=None
+  ACTIVATE_EVENT at t=14.33, resource=None
+  COMPLETE_EVENT at t=38.50, resource=None
+  ACTIVATE_TASK at t=38.50, resource=None
+  START_TASK at t=38.50, resource=INTAKE4
+  COMPLETE_TASK at t=39.51, resource=INTAKE4
+  ACTIVATE_TASK at t=39.51, resource=None
+  START_TASK at t=39.51, resource=B_BED37
+  COMPLETE_TASK at t=80.00, resource=B_BED37
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 33:
+  CASE_ARRIVAL at t=14.64, resource=None
+  ACTIVATE_EVENT at t=14.64, resource=None
+  COMPLETE_EVENT at t=14.64, resource=None
+  ACTIVATE_TASK at t=14.64, resource=None
+  START_TASK at t=14.64, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=16.47, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=16.47, resource=None
+  COMPLETE_EVENT at t=16.47, resource=None
+  COMPLETE_CASE at t=16.47, resource=None
+  CASE_ARRIVAL at t=14.55, resource=None
+  ACTIVATE_EVENT at t=14.55, resource=None
+  COMPLETE_EVENT at t=14.55, resource=None
+  ACTIVATE_EVENT at t=14.55, resource=None
+  ACTIVATE_EVENT at t=14.55, resource=None
+  COMPLETE_EVENT at t=39.00, resource=None
+  ACTIVATE_TASK at t=39.00, resource=None
+  START_TASK at t=39.00, resource=INTAKE2
+  COMPLETE_TASK at t=39.99, resource=INTAKE2
+  ACTIVATE_TASK at t=39.99, resource=None
+  START_TASK at t=39.99, resource=OR2
+  COMPLETE_TASK at t=45.38, resource=OR2
+  ACTIVATE_TASK at t=45.38, resource=None
+  START_TASK at t=45.38, resource=A_BED20
+  COMPLETE_TASK at t=80.00, resource=A_BED20
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 34:
+  CASE_ARRIVAL at t=14.94, resource=None
+  ACTIVATE_EVENT at t=14.94, resource=None
+  COMPLETE_EVENT at t=14.94, resource=None
+  ACTIVATE_EVENT at t=14.94, resource=None
+  ACTIVATE_EVENT at t=14.94, resource=None
+  COMPLETE_EVENT at t=39.00, resource=None
+  ACTIVATE_TASK at t=39.00, resource=None
+  START_TASK at t=39.00, resource=INTAKE2
+  COMPLETE_TASK at t=39.93, resource=INTAKE2
+  ACTIVATE_TASK at t=39.93, resource=None
+  START_TASK at t=39.93, resource=B_BED7
+  CASE_ARRIVAL at t=14.61, resource=None
+  ACTIVATE_EVENT at t=14.61, resource=None
+  COMPLETE_EVENT at t=14.61, resource=None
+  ACTIVATE_EVENT at t=14.61, resource=None
+  ACTIVATE_EVENT at t=14.61, resource=None
+  COMPLETE_EVENT at t=39.00, resource=None
+  ACTIVATE_TASK at t=39.00, resource=None
+  START_TASK at t=39.00, resource=INTAKE1
+  COMPLETE_TASK at t=39.89, resource=INTAKE1
+  ACTIVATE_TASK at t=39.89, resource=None
+  START_TASK at t=39.89, resource=OR5
+  COMPLETE_TASK at t=40.87, resource=OR5
+  ACTIVATE_TASK at t=40.87, resource=None
+  START_TASK at t=40.87, resource=A_BED17
+  COMPLETE_TASK at t=80.00, resource=A_BED17
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 35:
+  CASE_ARRIVAL at t=14.97, resource=None
+  ACTIVATE_EVENT at t=14.97, resource=None
+  COMPLETE_EVENT at t=14.97, resource=None
+  ACTIVATE_EVENT at t=14.97, resource=None
+  ACTIVATE_EVENT at t=14.97, resource=None
+  COMPLETE_EVENT at t=39.00, resource=None
+  ACTIVATE_TASK at t=39.00, resource=None
+  START_TASK at t=39.00, resource=INTAKE3
+  COMPLETE_TASK at t=40.20, resource=INTAKE3
+  ACTIVATE_TASK at t=40.20, resource=None
+  START_TASK at t=40.20, resource=OR2
+  COMPLETE_TASK at t=45.84, resource=OR2
+  ACTIVATE_TASK at t=45.84, resource=None
+  START_TASK at t=45.84, resource=B_BED37
+  CASE_ARRIVAL at t=15.02, resource=None
+  ACTIVATE_EVENT at t=15.02, resource=None
+  COMPLETE_EVENT at t=15.02, resource=None
+  ACTIVATE_EVENT at t=15.02, resource=None
+  ACTIVATE_EVENT at t=15.02, resource=None
+  COMPLETE_EVENT at t=39.50, resource=None
+  ACTIVATE_EVENT at t=39.51, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  ACTIVATE_TASK at t=80.00, resource=None
+  START_TASK at t=80.00, resource=INTAKE2
+  COMPLETE_TASK at t=81.10, resource=INTAKE2
+  ACTIVATE_TASK at t=81.10, resource=None
+  START_TASK at t=81.10, resource=OR3
+  COMPLETE_TASK at t=82.77, resource=OR3
+  ACTIVATE_TASK at t=82.77, resource=None
+  START_TASK at t=82.77, resource=A_BED9
+
+Case 36:
+  CASE_ARRIVAL at t=15.35, resource=None
+  ACTIVATE_EVENT at t=15.35, resource=None
+  COMPLETE_EVENT at t=15.35, resource=None
+  ACTIVATE_EVENT at t=15.35, resource=None
+  ACTIVATE_EVENT at t=15.35, resource=None
+  COMPLETE_EVENT at t=39.50, resource=None
+  ACTIVATE_TASK at t=39.50, resource=None
+  START_TASK at t=39.50, resource=INTAKE4
+  COMPLETE_TASK at t=40.58, resource=INTAKE4
+  ACTIVATE_TASK at t=40.58, resource=None
+  START_TASK at t=40.58, resource=A_BED13
+  CASE_ARRIVAL at t=15.29, resource=None
+  ACTIVATE_EVENT at t=15.29, resource=None
+  COMPLETE_EVENT at t=15.29, resource=None
+  ACTIVATE_EVENT at t=15.29, resource=None
+  ACTIVATE_EVENT at t=15.29, resource=None
+  COMPLETE_EVENT at t=39.50, resource=None
+  ACTIVATE_EVENT at t=39.51, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  ACTIVATE_TASK at t=80.00, resource=None
+  START_TASK at t=80.00, resource=INTAKE1
+  COMPLETE_TASK at t=81.18, resource=INTAKE1
+  ACTIVATE_TASK at t=81.18, resource=None
+  START_TASK at t=81.18, resource=OR4
+  COMPLETE_TASK at t=84.76, resource=OR4
+  ACTIVATE_TASK at t=84.76, resource=None
+  START_TASK at t=84.76, resource=B_BED9
+
+Case 37:
+  CASE_ARRIVAL at t=15.41, resource=None
+  ACTIVATE_EVENT at t=15.41, resource=None
+  COMPLETE_EVENT at t=15.41, resource=None
+  ACTIVATE_EVENT at t=15.41, resource=None
+  ACTIVATE_EVENT at t=15.41, resource=None
+  COMPLETE_EVENT at t=39.50, resource=None
+  ACTIVATE_EVENT at t=39.53, resource=None
+  CASE_ARRIVAL at t=15.40, resource=None
+  ACTIVATE_EVENT at t=15.40, resource=None
+  COMPLETE_EVENT at t=15.40, resource=None
+  ACTIVATE_EVENT at t=15.40, resource=None
+  ACTIVATE_EVENT at t=15.40, resource=None
+  COMPLETE_EVENT at t=39.50, resource=None
+  ACTIVATE_EVENT at t=39.51, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  ACTIVATE_TASK at t=80.00, resource=None
+  START_TASK at t=80.00, resource=INTAKE3
+  COMPLETE_TASK at t=81.01, resource=INTAKE3
+  ACTIVATE_TASK at t=81.01, resource=None
+  START_TASK at t=81.01, resource=A_BED22
+  COMPLETE_TASK at t=85.00, resource=A_BED22
+  ACTIVATE_EVENT at t=85.00, resource=None
+  COMPLETE_EVENT at t=85.00, resource=None
+  COMPLETE_CASE at t=85.00, resource=None
+
+Case 38:
+  CASE_ARRIVAL at t=15.56, resource=None
+  ACTIVATE_EVENT at t=15.56, resource=None
+  COMPLETE_EVENT at t=15.56, resource=None
+  ACTIVATE_EVENT at t=15.56, resource=None
+  ACTIVATE_EVENT at t=15.56, resource=None
+  CASE_ARRIVAL at t=15.48, resource=None
+  ACTIVATE_EVENT at t=15.48, resource=None
+  COMPLETE_EVENT at t=15.48, resource=None
+  ACTIVATE_EVENT at t=15.48, resource=None
+  ACTIVATE_EVENT at t=15.48, resource=None
+  COMPLETE_EVENT at t=39.50, resource=None
+  ACTIVATE_EVENT at t=39.51, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  ACTIVATE_TASK at t=80.00, resource=None
+  START_TASK at t=80.00, resource=INTAKE4
+  COMPLETE_TASK at t=80.88, resource=INTAKE4
+  ACTIVATE_TASK at t=80.88, resource=None
+  START_TASK at t=80.88, resource=OR5
+  COMPLETE_TASK at t=84.24, resource=OR5
+  ACTIVATE_TASK at t=84.24, resource=None
+  START_TASK at t=84.24, resource=B_BED3
+
+Case 39:
+  CASE_ARRIVAL at t=15.95, resource=None
+  ACTIVATE_EVENT at t=15.95, resource=None
+  COMPLETE_EVENT at t=15.95, resource=None
+  ACTIVATE_EVENT at t=15.95, resource=None
+  ACTIVATE_EVENT at t=15.95, resource=None
+  CASE_ARRIVAL at t=15.53, resource=None
+  ACTIVATE_EVENT at t=15.53, resource=None
+  COMPLETE_EVENT at t=15.53, resource=None
+  ACTIVATE_EVENT at t=15.53, resource=None
+  ACTIVATE_EVENT at t=15.53, resource=None
+  COMPLETE_EVENT at t=56.00, resource=None
+  ACTIVATE_TASK at t=56.00, resource=None
+  START_TASK at t=56.00, resource=INTAKE2
+  COMPLETE_TASK at t=56.96, resource=INTAKE2
+  ACTIVATE_TASK at t=56.96, resource=None
+  START_TASK at t=56.96, resource=B_BED39
+  COMPLETE_TASK at t=80.00, resource=B_BED39
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 40:
+  CASE_ARRIVAL at t=16.04, resource=None
+  ACTIVATE_EVENT at t=16.04, resource=None
+  COMPLETE_EVENT at t=16.04, resource=None
+  ACTIVATE_TASK at t=16.04, resource=None
+  START_TASK at t=16.04, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=17.22, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=17.22, resource=None
+  COMPLETE_EVENT at t=17.22, resource=None
+  COMPLETE_CASE at t=17.22, resource=None
+  CASE_ARRIVAL at t=15.74, resource=None
+  ACTIVATE_EVENT at t=15.74, resource=None
+  COMPLETE_EVENT at t=15.74, resource=None
+  ACTIVATE_EVENT at t=15.74, resource=None
+  ACTIVATE_EVENT at t=15.74, resource=None
+  COMPLETE_EVENT at t=56.00, resource=None
+  ACTIVATE_TASK at t=56.00, resource=None
+  START_TASK at t=56.00, resource=INTAKE1
+  COMPLETE_TASK at t=56.96, resource=INTAKE1
+  ACTIVATE_TASK at t=56.96, resource=None
+  START_TASK at t=56.96, resource=OR2
+  COMPLETE_TASK at t=58.65, resource=OR2
+  ACTIVATE_TASK at t=58.65, resource=None
+  START_TASK at t=58.65, resource=A_BED21
+  COMPLETE_TASK at t=80.00, resource=A_BED21
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 41:
+  CASE_ARRIVAL at t=16.14, resource=None
+  ACTIVATE_EVENT at t=16.14, resource=None
+  COMPLETE_EVENT at t=16.14, resource=None
+  ACTIVATE_EVENT at t=16.14, resource=None
+  ACTIVATE_EVENT at t=16.14, resource=None
+  CASE_ARRIVAL at t=16.07, resource=None
+  ACTIVATE_EVENT at t=16.07, resource=None
+  COMPLETE_EVENT at t=16.07, resource=None
+  ACTIVATE_EVENT at t=16.07, resource=None
+  ACTIVATE_EVENT at t=16.07, resource=None
+  COMPLETE_EVENT at t=56.00, resource=None
+  ACTIVATE_TASK at t=56.00, resource=None
+  START_TASK at t=56.00, resource=INTAKE3
+  COMPLETE_TASK at t=56.87, resource=INTAKE3
+  ACTIVATE_TASK at t=56.87, resource=None
+  START_TASK at t=56.87, resource=B_BED23
+  COMPLETE_TASK at t=80.00, resource=B_BED23
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 42:
+  CASE_ARRIVAL at t=16.66, resource=None
+  ACTIVATE_EVENT at t=16.66, resource=None
+  COMPLETE_EVENT at t=16.66, resource=None
+  ACTIVATE_EVENT at t=16.66, resource=None
+  ACTIVATE_EVENT at t=16.66, resource=None
+  CASE_ARRIVAL at t=16.14, resource=None
+  ACTIVATE_EVENT at t=16.14, resource=None
+  COMPLETE_EVENT at t=16.14, resource=None
+  ACTIVATE_EVENT at t=16.14, resource=None
+  ACTIVATE_EVENT at t=16.14, resource=None
+  COMPLETE_EVENT at t=56.00, resource=None
+  ACTIVATE_TASK at t=56.00, resource=None
+  START_TASK at t=56.00, resource=INTAKE4
+  COMPLETE_TASK at t=56.82, resource=INTAKE4
+  ACTIVATE_TASK at t=56.82, resource=None
+  START_TASK at t=56.82, resource=OR5
+  COMPLETE_TASK at t=58.04, resource=OR5
+  ACTIVATE_TASK at t=58.04, resource=None
+  START_TASK at t=58.04, resource=A_BED13
+  COMPLETE_TASK at t=80.00, resource=A_BED13
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 43:
+  CASE_ARRIVAL at t=16.76, resource=None
+  ACTIVATE_EVENT at t=16.76, resource=None
+  COMPLETE_EVENT at t=16.76, resource=None
+  ACTIVATE_EVENT at t=16.76, resource=None
+  ACTIVATE_EVENT at t=16.76, resource=None
+  CASE_ARRIVAL at t=16.61, resource=None
+  ACTIVATE_EVENT at t=16.61, resource=None
+  COMPLETE_EVENT at t=16.61, resource=None
+  ACTIVATE_TASK at t=16.61, resource=None
+  START_TASK at t=16.61, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=18.42, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=18.42, resource=None
+  COMPLETE_EVENT at t=18.42, resource=None
+  COMPLETE_CASE at t=18.42, resource=None
+
+Case 44:
+  CASE_ARRIVAL at t=16.79, resource=None
+  ACTIVATE_EVENT at t=16.79, resource=None
+  COMPLETE_EVENT at t=16.79, resource=None
+  ACTIVATE_EVENT at t=16.79, resource=None
+  ACTIVATE_EVENT at t=16.79, resource=None
+  CASE_ARRIVAL at t=16.63, resource=None
+  ACTIVATE_EVENT at t=16.63, resource=None
+  COMPLETE_EVENT at t=16.63, resource=None
+  ACTIVATE_EVENT at t=16.63, resource=None
+  ACTIVATE_EVENT at t=16.63, resource=None
+  COMPLETE_EVENT at t=56.00, resource=None
+  ACTIVATE_EVENT at t=56.12, resource=None
+  COMPLETE_EVENT at t=80.50, resource=None
+  ACTIVATE_EVENT at t=80.63, resource=None
+
+Case 45:
+  CASE_ARRIVAL at t=16.94, resource=None
+  ACTIVATE_EVENT at t=16.94, resource=None
+  COMPLETE_EVENT at t=16.94, resource=None
+  ACTIVATE_TASK at t=16.94, resource=None
+  START_TASK at t=16.94, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=18.67, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=18.67, resource=None
+  COMPLETE_EVENT at t=18.67, resource=None
+  COMPLETE_CASE at t=18.67, resource=None
+  CASE_ARRIVAL at t=16.75, resource=None
+  ACTIVATE_EVENT at t=16.75, resource=None
+  COMPLETE_EVENT at t=16.75, resource=None
+  ACTIVATE_TASK at t=16.75, resource=None
+  START_TASK at t=16.75, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=18.28, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=18.28, resource=None
+  START_TASK at t=18.28, resource=OR1
+  COMPLETE_TASK at t=21.52, resource=OR1
+  ACTIVATE_TASK at t=21.52, resource=None
+  START_TASK at t=21.52, resource=B_BED24
+  COMPLETE_TASK at t=80.00, resource=B_BED24
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 46:
+  CASE_ARRIVAL at t=17.55, resource=None
+  ACTIVATE_EVENT at t=17.55, resource=None
+  COMPLETE_EVENT at t=17.55, resource=None
+  ACTIVATE_TASK at t=17.55, resource=None
+  START_TASK at t=17.55, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=19.63, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=19.63, resource=None
+  COMPLETE_EVENT at t=19.63, resource=None
+  COMPLETE_CASE at t=19.63, resource=None
+  CASE_ARRIVAL at t=16.76, resource=None
+  ACTIVATE_EVENT at t=16.76, resource=None
+  COMPLETE_EVENT at t=16.76, resource=None
+  ACTIVATE_TASK at t=16.76, resource=None
+  START_TASK at t=16.76, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=19.63, resource=ER_PRACTITIONER3
+  ACTIVATE_EVENT at t=19.63, resource=None
+  COMPLETE_EVENT at t=19.63, resource=None
+  COMPLETE_CASE at t=19.63, resource=None
+
+Case 47:
+  CASE_ARRIVAL at t=17.56, resource=None
+  ACTIVATE_EVENT at t=17.56, resource=None
+  COMPLETE_EVENT at t=17.56, resource=None
+  ACTIVATE_TASK at t=17.56, resource=None
+  START_TASK at t=17.56, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=19.71, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=19.71, resource=None
+  START_TASK at t=19.71, resource=B_BED34
+  CASE_ARRIVAL at t=16.85, resource=None
+  ACTIVATE_EVENT at t=16.85, resource=None
+  COMPLETE_EVENT at t=16.85, resource=None
+  ACTIVATE_EVENT at t=16.85, resource=None
+  ACTIVATE_EVENT at t=16.85, resource=None
+  COMPLETE_EVENT at t=56.00, resource=None
+  ACTIVATE_EVENT at t=56.12, resource=None
+  COMPLETE_EVENT at t=80.50, resource=None
+  ACTIVATE_EVENT at t=80.63, resource=None
+
+Case 48:
+  CASE_ARRIVAL at t=23.04, resource=None
+  ACTIVATE_EVENT at t=23.04, resource=None
+  COMPLETE_EVENT at t=23.04, resource=None
+  ACTIVATE_TASK at t=23.04, resource=None
+  START_TASK at t=23.04, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=25.22, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=25.22, resource=None
+  START_TASK at t=25.22, resource=B_BED13
+  CASE_ARRIVAL at t=16.95, resource=None
+  ACTIVATE_EVENT at t=16.95, resource=None
+  COMPLETE_EVENT at t=16.95, resource=None
+  ACTIVATE_EVENT at t=16.95, resource=None
+  ACTIVATE_EVENT at t=16.95, resource=None
+  COMPLETE_EVENT at t=56.00, resource=None
+  ACTIVATE_EVENT at t=56.12, resource=None
+  COMPLETE_EVENT at t=80.50, resource=None
+  ACTIVATE_EVENT at t=80.63, resource=None
+
+Case 49:
+  CASE_ARRIVAL at t=24.11, resource=None
+  ACTIVATE_EVENT at t=24.11, resource=None
+  COMPLETE_EVENT at t=24.11, resource=None
+  ACTIVATE_TASK at t=24.11, resource=None
+  START_TASK at t=24.11, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=26.55, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=26.55, resource=None
+  COMPLETE_EVENT at t=26.55, resource=None
+  COMPLETE_CASE at t=26.55, resource=None
+  CASE_ARRIVAL at t=17.08, resource=None
+  ACTIVATE_EVENT at t=17.08, resource=None
+  COMPLETE_EVENT at t=17.08, resource=None
+  ACTIVATE_TASK at t=17.08, resource=None
+  START_TASK at t=17.08, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=19.32, resource=ER_PRACTITIONER7
+  ACTIVATE_TASK at t=19.32, resource=None
+  START_TASK at t=19.32, resource=B_BED26
+  COMPLETE_TASK at t=80.00, resource=B_BED26
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 50:
+  CASE_ARRIVAL at t=24.45, resource=None
+  ACTIVATE_EVENT at t=24.45, resource=None
+  COMPLETE_EVENT at t=24.45, resource=None
+  ACTIVATE_TASK at t=24.45, resource=None
+  START_TASK at t=24.45, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=26.36, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=26.36, resource=None
+  START_TASK at t=30.14, resource=OR1
+  COMPLETE_TASK at t=33.09, resource=OR1
+  ACTIVATE_TASK at t=33.09, resource=None
+  START_TASK at t=33.09, resource=B_BED33
+  CASE_ARRIVAL at t=17.26, resource=None
+  ACTIVATE_EVENT at t=17.26, resource=None
+  COMPLETE_EVENT at t=17.26, resource=None
+  ACTIVATE_TASK at t=17.26, resource=None
+  START_TASK at t=17.26, resource=ER_PRACTITIONER1
+  COMPLETE_TASK at t=18.95, resource=ER_PRACTITIONER1
+  ACTIVATE_TASK at t=18.95, resource=None
+  START_TASK at t=18.95, resource=B_BED38
+  COMPLETE_TASK at t=80.00, resource=B_BED38
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 51:
+  CASE_ARRIVAL at t=24.53, resource=None
+  ACTIVATE_EVENT at t=24.53, resource=None
+  COMPLETE_EVENT at t=24.53, resource=None
+  ACTIVATE_TASK at t=24.53, resource=None
+  START_TASK at t=24.53, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=26.00, resource=ER_PRACTITIONER7
+  ACTIVATE_TASK at t=26.00, resource=None
+  START_TASK at t=26.00, resource=OR1
+  COMPLETE_TASK at t=30.14, resource=OR1
+  ACTIVATE_TASK at t=30.14, resource=None
+  START_TASK at t=30.14, resource=B_BED1
+  CASE_ARRIVAL at t=19.16, resource=None
+  ACTIVATE_EVENT at t=19.16, resource=None
+  COMPLETE_EVENT at t=19.16, resource=None
+  ACTIVATE_TASK at t=19.16, resource=None
+  START_TASK at t=19.16, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=21.42, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=21.42, resource=None
+  COMPLETE_EVENT at t=21.42, resource=None
+  COMPLETE_CASE at t=21.42, resource=None
+
+Case 52:
+  CASE_ARRIVAL at t=25.80, resource=None
+  ACTIVATE_EVENT at t=25.80, resource=None
+  COMPLETE_EVENT at t=25.80, resource=None
+  ACTIVATE_TASK at t=25.80, resource=None
+  START_TASK at t=25.80, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=29.28, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=29.28, resource=None
+  START_TASK at t=32.00, resource=OR5
+  COMPLETE_TASK at t=36.05, resource=OR5
+  ACTIVATE_TASK at t=36.05, resource=None
+  START_TASK at t=36.05, resource=B_BED10
+  CASE_ARRIVAL at t=19.63, resource=None
+  ACTIVATE_EVENT at t=19.63, resource=None
+  COMPLETE_EVENT at t=19.63, resource=None
+  ACTIVATE_TASK at t=19.63, resource=None
+  START_TASK at t=19.63, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=21.39, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=21.39, resource=None
+  START_TASK at t=21.39, resource=B_BED27
+  COMPLETE_TASK at t=80.00, resource=B_BED27
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 53:
+  CASE_ARRIVAL at t=27.69, resource=None
+  ACTIVATE_EVENT at t=27.69, resource=None
+  COMPLETE_EVENT at t=27.69, resource=None
+  ACTIVATE_TASK at t=27.69, resource=None
+  START_TASK at t=27.69, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=29.48, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=29.48, resource=None
+  COMPLETE_EVENT at t=29.48, resource=None
+  COMPLETE_CASE at t=29.48, resource=None
+  CASE_ARRIVAL at t=20.39, resource=None
+  ACTIVATE_EVENT at t=20.39, resource=None
+  COMPLETE_EVENT at t=20.39, resource=None
+  ACTIVATE_TASK at t=20.39, resource=None
+  START_TASK at t=20.39, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=22.71, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=22.71, resource=None
+  START_TASK at t=26.79, resource=OR1
+  COMPLETE_TASK at t=31.81, resource=OR1
+  ACTIVATE_TASK at t=31.81, resource=None
+  START_TASK at t=31.81, resource=B_BED8
+  COMPLETE_TASK at t=80.00, resource=B_BED8
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 54:
+  CASE_ARRIVAL at t=27.80, resource=None
+  ACTIVATE_EVENT at t=27.80, resource=None
+  COMPLETE_EVENT at t=27.80, resource=None
+  ACTIVATE_TASK at t=27.80, resource=None
+  START_TASK at t=27.80, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=30.46, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=30.46, resource=None
+  START_TASK at t=30.46, resource=B_BED14
+  CASE_ARRIVAL at t=20.69, resource=None
+  ACTIVATE_EVENT at t=20.69, resource=None
+  COMPLETE_EVENT at t=20.69, resource=None
+  ACTIVATE_TASK at t=20.69, resource=None
+  START_TASK at t=20.69, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=22.58, resource=ER_PRACTITIONER7
+  ACTIVATE_EVENT at t=22.58, resource=None
+  COMPLETE_EVENT at t=22.58, resource=None
+  COMPLETE_CASE at t=22.58, resource=None
+
+Case 55:
+  CASE_ARRIVAL at t=28.15, resource=None
+  ACTIVATE_EVENT at t=28.15, resource=None
+  COMPLETE_EVENT at t=28.15, resource=None
+  ACTIVATE_TASK at t=28.15, resource=None
+  START_TASK at t=28.15, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=29.91, resource=ER_PRACTITIONER7
+  ACTIVATE_EVENT at t=29.91, resource=None
+  COMPLETE_EVENT at t=29.91, resource=None
+  COMPLETE_CASE at t=29.91, resource=None
+  CASE_ARRIVAL at t=20.85, resource=None
+  ACTIVATE_EVENT at t=20.85, resource=None
+  COMPLETE_EVENT at t=20.85, resource=None
+  ACTIVATE_TASK at t=20.85, resource=None
+  START_TASK at t=20.85, resource=ER_PRACTITIONER1
+  COMPLETE_TASK at t=22.33, resource=ER_PRACTITIONER1
+  ACTIVATE_TASK at t=22.33, resource=None
+  START_TASK at t=22.33, resource=OR1
+  COMPLETE_TASK at t=26.79, resource=OR1
+  ACTIVATE_TASK at t=26.79, resource=None
+  START_TASK at t=26.79, resource=B_BED20
+  COMPLETE_TASK at t=80.00, resource=B_BED20
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 56:
+  CASE_ARRIVAL at t=31.45, resource=None
+  ACTIVATE_EVENT at t=31.45, resource=None
+  COMPLETE_EVENT at t=31.45, resource=None
+  ACTIVATE_TASK at t=31.45, resource=None
+  START_TASK at t=31.45, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=34.16, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=34.16, resource=None
+  COMPLETE_EVENT at t=34.16, resource=None
+  COMPLETE_CASE at t=34.16, resource=None
+  CASE_ARRIVAL at t=21.14, resource=None
+  ACTIVATE_EVENT at t=21.14, resource=None
+  COMPLETE_EVENT at t=21.14, resource=None
+  ACTIVATE_TASK at t=21.14, resource=None
+  START_TASK at t=21.14, resource=ER_PRACTITIONER4
+  COMPLETE_TASK at t=22.98, resource=ER_PRACTITIONER4
+  ACTIVATE_EVENT at t=22.98, resource=None
+  COMPLETE_EVENT at t=22.98, resource=None
+  COMPLETE_CASE at t=22.98, resource=None
+
+Case 57:
+  CASE_ARRIVAL at t=32.56, resource=None
+  ACTIVATE_EVENT at t=32.56, resource=None
+  COMPLETE_EVENT at t=32.56, resource=None
+  ACTIVATE_TASK at t=32.56, resource=None
+  START_TASK at t=32.56, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=35.31, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=35.31, resource=None
+  START_TASK at t=35.31, resource=B_BED24
+  CASE_ARRIVAL at t=23.99, resource=None
+  ACTIVATE_EVENT at t=23.99, resource=None
+  COMPLETE_EVENT at t=23.99, resource=None
+  ACTIVATE_TASK at t=23.99, resource=None
+  START_TASK at t=23.99, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=25.43, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=25.43, resource=None
+  COMPLETE_EVENT at t=25.43, resource=None
+  COMPLETE_CASE at t=25.43, resource=None
+
+Case 58:
+  CASE_ARRIVAL at t=32.81, resource=None
+  ACTIVATE_EVENT at t=32.81, resource=None
+  COMPLETE_EVENT at t=32.81, resource=None
+  ACTIVATE_TASK at t=32.81, resource=None
+  START_TASK at t=32.81, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=34.81, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=34.81, resource=None
+  START_TASK at t=34.81, resource=B_BED26
+  CASE_ARRIVAL at t=25.25, resource=None
+  ACTIVATE_EVENT at t=25.25, resource=None
+  COMPLETE_EVENT at t=25.25, resource=None
+  ACTIVATE_TASK at t=25.25, resource=None
+  START_TASK at t=25.25, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=26.08, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=26.08, resource=None
+  COMPLETE_EVENT at t=26.08, resource=None
+  COMPLETE_CASE at t=26.08, resource=None
+
+Case 59:
+  CASE_ARRIVAL at t=33.08, resource=None
+  ACTIVATE_EVENT at t=33.08, resource=None
+  COMPLETE_EVENT at t=33.08, resource=None
+  ACTIVATE_TASK at t=33.08, resource=None
+  START_TASK at t=33.08, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=35.62, resource=ER_PRACTITIONER7
+  ACTIVATE_TASK at t=35.62, resource=None
+  START_TASK at t=35.62, resource=OR4
+  COMPLETE_TASK at t=39.37, resource=OR4
+  ACTIVATE_TASK at t=39.37, resource=None
+  START_TASK at t=39.37, resource=B_BED19
+  CASE_ARRIVAL at t=26.63, resource=None
+  ACTIVATE_EVENT at t=26.63, resource=None
+  COMPLETE_EVENT at t=26.63, resource=None
+  ACTIVATE_TASK at t=26.63, resource=None
+  START_TASK at t=26.63, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=29.18, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=29.18, resource=None
+  COMPLETE_EVENT at t=29.18, resource=None
+  COMPLETE_CASE at t=29.18, resource=None
+
+Case 60:
+  CASE_ARRIVAL at t=33.18, resource=None
+  ACTIVATE_EVENT at t=33.18, resource=None
+  COMPLETE_EVENT at t=33.18, resource=None
+  ACTIVATE_EVENT at t=33.18, resource=None
+  ACTIVATE_EVENT at t=33.18, resource=None
+  CASE_ARRIVAL at t=26.64, resource=None
+  ACTIVATE_EVENT at t=26.64, resource=None
+  COMPLETE_EVENT at t=26.64, resource=None
+  ACTIVATE_TASK at t=26.64, resource=None
+  START_TASK at t=26.64, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=29.20, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=29.20, resource=None
+  START_TASK at t=29.20, resource=B_BED10
+  COMPLETE_TASK at t=80.00, resource=B_BED10
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 61:
+  CASE_ARRIVAL at t=33.58, resource=None
+  ACTIVATE_EVENT at t=33.58, resource=None
+  COMPLETE_EVENT at t=33.58, resource=None
+  ACTIVATE_TASK at t=33.58, resource=None
+  START_TASK at t=33.58, resource=ER_PRACTITIONER1
+  COMPLETE_TASK at t=35.59, resource=ER_PRACTITIONER1
+  ACTIVATE_EVENT at t=35.59, resource=None
+  COMPLETE_EVENT at t=35.59, resource=None
+  COMPLETE_CASE at t=35.59, resource=None
+  CASE_ARRIVAL at t=27.44, resource=None
+  ACTIVATE_EVENT at t=27.44, resource=None
+  COMPLETE_EVENT at t=27.44, resource=None
+  ACTIVATE_TASK at t=27.44, resource=None
+  START_TASK at t=27.44, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=28.98, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=28.98, resource=None
+  START_TASK at t=28.98, resource=B_BED12
+  COMPLETE_TASK at t=80.00, resource=B_BED12
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 62:
+  CASE_ARRIVAL at t=33.69, resource=None
+  ACTIVATE_EVENT at t=33.69, resource=None
+  COMPLETE_EVENT at t=33.69, resource=None
+  ACTIVATE_EVENT at t=33.69, resource=None
+  ACTIVATE_EVENT at t=33.69, resource=None
+  CASE_ARRIVAL at t=33.00, resource=None
+  ACTIVATE_EVENT at t=33.00, resource=None
+  COMPLETE_EVENT at t=33.00, resource=None
+  ACTIVATE_TASK at t=33.00, resource=None
+  START_TASK at t=33.00, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=35.28, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=35.28, resource=None
+  COMPLETE_EVENT at t=35.28, resource=None
+  COMPLETE_CASE at t=35.28, resource=None
+
+Case 63:
+  CASE_ARRIVAL at t=33.82, resource=None
+  ACTIVATE_EVENT at t=33.82, resource=None
+  COMPLETE_EVENT at t=33.82, resource=None
+  ACTIVATE_EVENT at t=33.82, resource=None
+  ACTIVATE_EVENT at t=33.82, resource=None
+  CASE_ARRIVAL at t=33.01, resource=None
+  ACTIVATE_EVENT at t=33.01, resource=None
+  COMPLETE_EVENT at t=33.01, resource=None
+  ACTIVATE_EVENT at t=33.01, resource=None
+  ACTIVATE_EVENT at t=33.01, resource=None
+  COMPLETE_EVENT at t=57.50, resource=None
+  ACTIVATE_TASK at t=57.50, resource=None
+  START_TASK at t=57.50, resource=INTAKE2
+  COMPLETE_TASK at t=58.53, resource=INTAKE2
+  ACTIVATE_TASK at t=58.53, resource=None
+  START_TASK at t=58.53, resource=A_BED28
+  COMPLETE_TASK at t=80.00, resource=A_BED28
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 64:
+  CASE_ARRIVAL at t=33.87, resource=None
+  ACTIVATE_EVENT at t=33.87, resource=None
+  COMPLETE_EVENT at t=33.87, resource=None
+  ACTIVATE_EVENT at t=33.87, resource=None
+  ACTIVATE_EVENT at t=33.87, resource=None
+  CASE_ARRIVAL at t=33.13, resource=None
+  ACTIVATE_EVENT at t=33.13, resource=None
+  COMPLETE_EVENT at t=33.13, resource=None
+  ACTIVATE_TASK at t=33.13, resource=None
+  START_TASK at t=33.13, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=35.73, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=35.73, resource=None
+  START_TASK at t=35.73, resource=OR3
+  COMPLETE_TASK at t=40.24, resource=OR3
+  ACTIVATE_TASK at t=40.24, resource=None
+  START_TASK at t=40.24, resource=B_BED22
+  COMPLETE_TASK at t=80.00, resource=B_BED22
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 65:
+  CASE_ARRIVAL at t=33.99, resource=None
+  ACTIVATE_EVENT at t=33.99, resource=None
+  COMPLETE_EVENT at t=33.99, resource=None
+  ACTIVATE_TASK at t=33.99, resource=None
+  START_TASK at t=33.99, resource=ER_PRACTITIONER4
+  COMPLETE_TASK at t=35.91, resource=ER_PRACTITIONER4
+  ACTIVATE_EVENT at t=35.91, resource=None
+  COMPLETE_EVENT at t=35.91, resource=None
+  COMPLETE_CASE at t=35.91, resource=None
+  CASE_ARRIVAL at t=33.15, resource=None
+  ACTIVATE_EVENT at t=33.15, resource=None
+  COMPLETE_EVENT at t=33.15, resource=None
+  ACTIVATE_EVENT at t=33.15, resource=None
+  ACTIVATE_EVENT at t=33.15, resource=None
+  COMPLETE_EVENT at t=57.50, resource=None
+  ACTIVATE_TASK at t=57.50, resource=None
+  START_TASK at t=57.50, resource=INTAKE1
+  COMPLETE_TASK at t=58.51, resource=INTAKE1
+  ACTIVATE_TASK at t=58.51, resource=None
+  START_TASK at t=80.00, resource=B_BED32
+
+Case 66:
+  CASE_ARRIVAL at t=34.42, resource=None
+  ACTIVATE_EVENT at t=34.42, resource=None
+  COMPLETE_EVENT at t=34.42, resource=None
+  ACTIVATE_TASK at t=34.42, resource=None
+  START_TASK at t=34.42, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=36.28, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=36.28, resource=None
+  START_TASK at t=36.28, resource=B_BED8
+  CASE_ARRIVAL at t=33.25, resource=None
+  ACTIVATE_EVENT at t=33.25, resource=None
+  COMPLETE_EVENT at t=33.25, resource=None
+  ACTIVATE_TASK at t=33.25, resource=None
+  START_TASK at t=33.25, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=35.17, resource=ER_PRACTITIONER3
+  ACTIVATE_EVENT at t=35.17, resource=None
+  COMPLETE_EVENT at t=35.17, resource=None
+  COMPLETE_CASE at t=35.17, resource=None
+
+Case 67:
+  CASE_ARRIVAL at t=34.58, resource=None
+  ACTIVATE_EVENT at t=34.58, resource=None
+  COMPLETE_EVENT at t=34.58, resource=None
+  ACTIVATE_EVENT at t=34.58, resource=None
+  ACTIVATE_EVENT at t=34.58, resource=None
+  CASE_ARRIVAL at t=33.38, resource=None
+  ACTIVATE_EVENT at t=33.38, resource=None
+  COMPLETE_EVENT at t=33.38, resource=None
+  ACTIVATE_EVENT at t=33.38, resource=None
+  ACTIVATE_EVENT at t=33.38, resource=None
+  COMPLETE_EVENT at t=57.50, resource=None
+  ACTIVATE_TASK at t=57.50, resource=None
+  START_TASK at t=57.50, resource=INTAKE3
+  COMPLETE_TASK at t=58.59, resource=INTAKE3
+  ACTIVATE_TASK at t=58.59, resource=None
+  START_TASK at t=58.59, resource=A_BED12
+  COMPLETE_TASK at t=80.00, resource=A_BED12
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 68:
+  CASE_ARRIVAL at t=34.74, resource=None
+  ACTIVATE_EVENT at t=34.74, resource=None
+  COMPLETE_EVENT at t=34.74, resource=None
+  ACTIVATE_EVENT at t=34.74, resource=None
+  ACTIVATE_EVENT at t=34.74, resource=None
+  CASE_ARRIVAL at t=33.62, resource=None
+  ACTIVATE_EVENT at t=33.62, resource=None
+  COMPLETE_EVENT at t=33.62, resource=None
+  ACTIVATE_EVENT at t=33.62, resource=None
+  ACTIVATE_EVENT at t=33.62, resource=None
+  COMPLETE_EVENT at t=58.00, resource=None
+  ACTIVATE_TASK at t=58.00, resource=None
+  START_TASK at t=58.00, resource=INTAKE4
+  COMPLETE_TASK at t=58.73, resource=INTAKE4
+  ACTIVATE_TASK at t=58.73, resource=None
+  START_TASK at t=58.73, resource=OR2
+  COMPLETE_TASK at t=59.80, resource=OR2
+  ACTIVATE_TASK at t=59.80, resource=None
+  START_TASK at t=59.80, resource=A_BED15
+  COMPLETE_TASK at t=80.00, resource=A_BED15
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 69:
+  CASE_ARRIVAL at t=34.93, resource=None
+  ACTIVATE_EVENT at t=34.93, resource=None
+  COMPLETE_EVENT at t=34.93, resource=None
+  ACTIVATE_EVENT at t=34.93, resource=None
+  ACTIVATE_EVENT at t=34.93, resource=None
+  CASE_ARRIVAL at t=34.00, resource=None
+  ACTIVATE_EVENT at t=34.00, resource=None
+  COMPLETE_EVENT at t=34.00, resource=None
+  ACTIVATE_TASK at t=34.00, resource=None
+  START_TASK at t=34.00, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=36.17, resource=ER_PRACTITIONER7
+  ACTIVATE_EVENT at t=36.17, resource=None
+  COMPLETE_EVENT at t=36.17, resource=None
+  COMPLETE_CASE at t=36.17, resource=None
+
+Case 70:
+  CASE_ARRIVAL at t=35.54, resource=None
+  ACTIVATE_EVENT at t=35.54, resource=None
+  COMPLETE_EVENT at t=35.54, resource=None
+  ACTIVATE_EVENT at t=35.54, resource=None
+  ACTIVATE_EVENT at t=35.54, resource=None
+  CASE_ARRIVAL at t=34.01, resource=None
+  ACTIVATE_EVENT at t=34.01, resource=None
+  COMPLETE_EVENT at t=34.01, resource=None
+  ACTIVATE_EVENT at t=34.01, resource=None
+  ACTIVATE_EVENT at t=34.01, resource=None
+  COMPLETE_EVENT at t=58.50, resource=None
+  ACTIVATE_EVENT at t=58.51, resource=None
+  COMPLETE_EVENT at t=83.00, resource=None
+  ACTIVATE_TASK at t=83.00, resource=None
+  START_TASK at t=83.00, resource=INTAKE3
+  COMPLETE_TASK at t=83.91, resource=INTAKE3
+  ACTIVATE_TASK at t=83.91, resource=None
+  START_TASK at t=83.91, resource=B_BED7
+
+Case 71:
+  CASE_ARRIVAL at t=35.55, resource=None
+  ACTIVATE_EVENT at t=35.55, resource=None
+  COMPLETE_EVENT at t=35.55, resource=None
+  ACTIVATE_TASK at t=35.55, resource=None
+  START_TASK at t=35.55, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=37.58, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=37.58, resource=None
+  START_TASK at t=37.58, resource=OR5
+  COMPLETE_TASK at t=41.98, resource=OR5
+  ACTIVATE_TASK at t=41.98, resource=None
+  START_TASK at t=41.98, resource=B_BED40
+  CASE_ARRIVAL at t=34.14, resource=None
+  ACTIVATE_EVENT at t=34.14, resource=None
+  COMPLETE_EVENT at t=34.14, resource=None
+  ACTIVATE_EVENT at t=34.14, resource=None
+  ACTIVATE_EVENT at t=34.14, resource=None
+  COMPLETE_EVENT at t=58.50, resource=None
+  ACTIVATE_EVENT at t=58.51, resource=None
+  COMPLETE_EVENT at t=83.00, resource=None
+  ACTIVATE_TASK at t=83.00, resource=None
+  START_TASK at t=83.00, resource=INTAKE4
+  COMPLETE_TASK at t=83.74, resource=INTAKE4
+  ACTIVATE_TASK at t=83.74, resource=None
+  START_TASK at t=83.74, resource=A_BED16
+  COMPLETE_TASK at t=90.00, resource=A_BED16
+  ACTIVATE_EVENT at t=90.00, resource=None
+  COMPLETE_EVENT at t=90.00, resource=None
+  COMPLETE_CASE at t=90.00, resource=None
+
+Case 72:
+  CASE_ARRIVAL at t=35.73, resource=None
+  ACTIVATE_EVENT at t=35.73, resource=None
+  COMPLETE_EVENT at t=35.73, resource=None
+  ACTIVATE_EVENT at t=35.73, resource=None
+  ACTIVATE_EVENT at t=35.73, resource=None
+  CASE_ARRIVAL at t=34.20, resource=None
+  ACTIVATE_EVENT at t=34.20, resource=None
+  COMPLETE_EVENT at t=34.20, resource=None
+  ACTIVATE_TASK at t=34.20, resource=None
+  START_TASK at t=34.20, resource=ER_PRACTITIONER1
+  COMPLETE_TASK at t=35.69, resource=ER_PRACTITIONER1
+  ACTIVATE_TASK at t=35.69, resource=None
+  START_TASK at t=35.69, resource=OR5
+  COMPLETE_TASK at t=39.67, resource=OR5
+  ACTIVATE_TASK at t=39.67, resource=None
+  START_TASK at t=39.67, resource=B_BED4
+  COMPLETE_TASK at t=80.00, resource=B_BED4
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 73:
+  CASE_ARRIVAL at t=35.94, resource=None
+  ACTIVATE_EVENT at t=35.94, resource=None
+  COMPLETE_EVENT at t=35.94, resource=None
+  ACTIVATE_EVENT at t=35.94, resource=None
+  ACTIVATE_EVENT at t=35.94, resource=None
+  CASE_ARRIVAL at t=34.45, resource=None
+  ACTIVATE_EVENT at t=34.45, resource=None
+  COMPLETE_EVENT at t=34.45, resource=None
+  ACTIVATE_EVENT at t=34.45, resource=None
+  ACTIVATE_EVENT at t=34.45, resource=None
+  COMPLETE_EVENT at t=58.50, resource=None
+  ACTIVATE_EVENT at t=58.51, resource=None
+  COMPLETE_EVENT at t=83.00, resource=None
+  ACTIVATE_EVENT at t=83.01, resource=None
+
+Case 74:
+  CASE_ARRIVAL at t=35.98, resource=None
+  ACTIVATE_EVENT at t=35.98, resource=None
+  COMPLETE_EVENT at t=35.98, resource=None
+  ACTIVATE_EVENT at t=35.98, resource=None
+  ACTIVATE_EVENT at t=35.98, resource=None
+  CASE_ARRIVAL at t=34.54, resource=None
+  ACTIVATE_EVENT at t=34.54, resource=None
+  COMPLETE_EVENT at t=34.54, resource=None
+  ACTIVATE_EVENT at t=34.54, resource=None
+  ACTIVATE_EVENT at t=34.54, resource=None
+  COMPLETE_EVENT at t=59.00, resource=None
+  ACTIVATE_TASK at t=59.00, resource=None
+  START_TASK at t=59.00, resource=INTAKE3
+  COMPLETE_TASK at t=60.15, resource=INTAKE3
+  ACTIVATE_TASK at t=60.15, resource=None
+  START_TASK at t=60.15, resource=A_BED30
+  COMPLETE_TASK at t=80.00, resource=A_BED30
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 75:
+  CASE_ARRIVAL at t=36.00, resource=None
+  ACTIVATE_EVENT at t=36.00, resource=None
+  COMPLETE_EVENT at t=36.00, resource=None
+  ACTIVATE_EVENT at t=36.00, resource=None
+  ACTIVATE_EVENT at t=36.00, resource=None
+  CASE_ARRIVAL at t=34.62, resource=None
+  ACTIVATE_EVENT at t=34.62, resource=None
+  COMPLETE_EVENT at t=34.62, resource=None
+  ACTIVATE_EVENT at t=34.62, resource=None
+  ACTIVATE_EVENT at t=34.62, resource=None
+  COMPLETE_EVENT at t=59.00, resource=None
+  ACTIVATE_TASK at t=59.00, resource=None
+  START_TASK at t=59.00, resource=INTAKE4
+  COMPLETE_TASK at t=60.20, resource=INTAKE4
+  ACTIVATE_TASK at t=60.20, resource=None
+  START_TASK at t=60.20, resource=A_BED3
+  COMPLETE_TASK at t=80.00, resource=A_BED3
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 76:
+  CASE_ARRIVAL at t=36.46, resource=None
+  ACTIVATE_EVENT at t=36.46, resource=None
+  COMPLETE_EVENT at t=36.46, resource=None
+  ACTIVATE_EVENT at t=36.46, resource=None
+  ACTIVATE_EVENT at t=36.46, resource=None
+  CASE_ARRIVAL at t=35.01, resource=None
+  ACTIVATE_EVENT at t=35.01, resource=None
+  COMPLETE_EVENT at t=35.01, resource=None
+  ACTIVATE_EVENT at t=35.01, resource=None
+  ACTIVATE_EVENT at t=35.01, resource=None
+  COMPLETE_EVENT at t=59.50, resource=None
+  ACTIVATE_EVENT at t=59.69, resource=None
+  COMPLETE_EVENT at t=84.00, resource=None
+  ACTIVATE_EVENT at t=84.15, resource=None
+
+Case 77:
+  CASE_ARRIVAL at t=36.47, resource=None
+  ACTIVATE_EVENT at t=36.47, resource=None
+  COMPLETE_EVENT at t=36.47, resource=None
+  ACTIVATE_EVENT at t=36.47, resource=None
+  ACTIVATE_EVENT at t=36.47, resource=None
+  CASE_ARRIVAL at t=35.02, resource=None
+  ACTIVATE_EVENT at t=35.02, resource=None
+  COMPLETE_EVENT at t=35.02, resource=None
+  ACTIVATE_EVENT at t=35.02, resource=None
+  ACTIVATE_EVENT at t=35.02, resource=None
+  COMPLETE_EVENT at t=59.50, resource=None
+  ACTIVATE_EVENT at t=59.69, resource=None
+  COMPLETE_EVENT at t=84.00, resource=None
+  ACTIVATE_EVENT at t=84.15, resource=None
+
+Case 78:
+  CASE_ARRIVAL at t=36.82, resource=None
+  ACTIVATE_EVENT at t=36.82, resource=None
+  COMPLETE_EVENT at t=36.82, resource=None
+  ACTIVATE_EVENT at t=36.82, resource=None
+  ACTIVATE_EVENT at t=36.82, resource=None
+  CASE_ARRIVAL at t=35.31, resource=None
+  ACTIVATE_EVENT at t=35.31, resource=None
+  COMPLETE_EVENT at t=35.31, resource=None
+  ACTIVATE_TASK at t=35.31, resource=None
+  START_TASK at t=35.31, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=37.75, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=37.75, resource=None
+  COMPLETE_EVENT at t=37.75, resource=None
+  COMPLETE_CASE at t=37.75, resource=None
+
+Case 79:
+  CASE_ARRIVAL at t=37.13, resource=None
+  ACTIVATE_EVENT at t=37.13, resource=None
+  COMPLETE_EVENT at t=37.13, resource=None
+  ACTIVATE_EVENT at t=37.13, resource=None
+  ACTIVATE_EVENT at t=37.13, resource=None
+  CASE_ARRIVAL at t=35.36, resource=None
+  ACTIVATE_EVENT at t=35.36, resource=None
+  COMPLETE_EVENT at t=35.36, resource=None
+  ACTIVATE_EVENT at t=35.36, resource=None
+  ACTIVATE_EVENT at t=35.36, resource=None
+  COMPLETE_EVENT at t=59.50, resource=None
+  ACTIVATE_EVENT at t=59.69, resource=None
+  COMPLETE_EVENT at t=84.00, resource=None
+  ACTIVATE_EVENT at t=84.15, resource=None
+
+Case 80:
+  CASE_ARRIVAL at t=37.49, resource=None
+  ACTIVATE_EVENT at t=37.49, resource=None
+  COMPLETE_EVENT at t=37.49, resource=None
+  ACTIVATE_EVENT at t=37.49, resource=None
+  ACTIVATE_EVENT at t=37.49, resource=None
+  CASE_ARRIVAL at t=35.51, resource=None
+  ACTIVATE_EVENT at t=35.51, resource=None
+  COMPLETE_EVENT at t=35.51, resource=None
+  ACTIVATE_TASK at t=35.51, resource=None
+  START_TASK at t=35.51, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=37.24, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=37.24, resource=None
+  START_TASK at t=37.24, resource=OR1
+  COMPLETE_TASK at t=43.20, resource=OR1
+  ACTIVATE_TASK at t=43.20, resource=None
+  START_TASK at t=43.20, resource=B_BED28
+  COMPLETE_TASK at t=80.00, resource=B_BED28
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 81:
+  CASE_ARRIVAL at t=37.72, resource=None
+  ACTIVATE_EVENT at t=37.72, resource=None
+  COMPLETE_EVENT at t=37.72, resource=None
+  ACTIVATE_EVENT at t=37.72, resource=None
+  ACTIVATE_EVENT at t=37.72, resource=None
+  CASE_ARRIVAL at t=35.63, resource=None
+  ACTIVATE_EVENT at t=35.63, resource=None
+  COMPLETE_EVENT at t=35.63, resource=None
+  ACTIVATE_EVENT at t=35.63, resource=None
+  ACTIVATE_EVENT at t=35.63, resource=None
+  COMPLETE_EVENT at t=60.00, resource=None
+  ACTIVATE_EVENT at t=60.13, resource=None
+  COMPLETE_EVENT at t=84.50, resource=None
+  ACTIVATE_TASK at t=84.50, resource=None
+  START_TASK at t=84.50, resource=INTAKE2
+  COMPLETE_TASK at t=85.69, resource=INTAKE2
+  ACTIVATE_TASK at t=85.69, resource=None
+  START_TASK at t=85.69, resource=A_BED22
+
+Case 82:
+  CASE_ARRIVAL at t=37.72, resource=None
+  ACTIVATE_EVENT at t=37.72, resource=None
+  COMPLETE_EVENT at t=37.72, resource=None
+  ACTIVATE_EVENT at t=37.72, resource=None
+  ACTIVATE_EVENT at t=37.72, resource=None
+  CASE_ARRIVAL at t=35.85, resource=None
+  ACTIVATE_EVENT at t=35.85, resource=None
+  COMPLETE_EVENT at t=35.85, resource=None
+  ACTIVATE_EVENT at t=35.85, resource=None
+  ACTIVATE_EVENT at t=35.85, resource=None
+  COMPLETE_EVENT at t=60.00, resource=None
+  ACTIVATE_EVENT at t=60.13, resource=None
+  COMPLETE_EVENT at t=84.50, resource=None
+  ACTIVATE_TASK at t=84.50, resource=None
+  START_TASK at t=84.50, resource=INTAKE1
+  COMPLETE_TASK at t=85.52, resource=INTAKE1
+  ACTIVATE_TASK at t=85.52, resource=None
+  START_TASK at t=85.52, resource=OR4
+  COMPLETE_TASK at t=89.39, resource=OR4
+  ACTIVATE_TASK at t=89.39, resource=None
+  START_TASK at t=89.39, resource=B_BED28
+
+Case 83:
+  CASE_ARRIVAL at t=37.84, resource=None
+  ACTIVATE_EVENT at t=37.84, resource=None
+  COMPLETE_EVENT at t=37.84, resource=None
+  ACTIVATE_TASK at t=37.84, resource=None
+  START_TASK at t=37.84, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=39.26, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=39.26, resource=None
+  START_TASK at t=39.26, resource=B_BED5
+  CASE_ARRIVAL at t=36.00, resource=None
+  ACTIVATE_EVENT at t=36.00, resource=None
+  COMPLETE_EVENT at t=36.00, resource=None
+  ACTIVATE_EVENT at t=36.00, resource=None
+  ACTIVATE_EVENT at t=36.00, resource=None
+  COMPLETE_EVENT at t=60.00, resource=None
+  ACTIVATE_EVENT at t=60.13, resource=None
+  COMPLETE_EVENT at t=84.50, resource=None
+  ACTIVATE_TASK at t=84.50, resource=None
+  START_TASK at t=84.50, resource=INTAKE3
+  COMPLETE_TASK at t=85.30, resource=INTAKE3
+  ACTIVATE_TASK at t=85.30, resource=None
+  START_TASK at t=85.30, resource=OR3
+  COMPLETE_TASK at t=86.80, resource=OR3
+  ACTIVATE_TASK at t=86.80, resource=None
+  START_TASK at t=86.80, resource=A_BED17
+
+Case 84:
+  CASE_ARRIVAL at t=37.94, resource=None
+  ACTIVATE_EVENT at t=37.94, resource=None
+  COMPLETE_EVENT at t=37.94, resource=None
+  ACTIVATE_EVENT at t=37.94, resource=None
+  ACTIVATE_EVENT at t=37.94, resource=None
+  CASE_ARRIVAL at t=36.35, resource=None
+  ACTIVATE_EVENT at t=36.35, resource=None
+  COMPLETE_EVENT at t=36.35, resource=None
+  ACTIVATE_EVENT at t=36.35, resource=None
+  ACTIVATE_EVENT at t=36.35, resource=None
+  COMPLETE_EVENT at t=60.50, resource=None
+  ACTIVATE_TASK at t=60.50, resource=None
+  START_TASK at t=60.50, resource=INTAKE2
+  COMPLETE_TASK at t=61.78, resource=INTAKE2
+  ACTIVATE_TASK at t=61.78, resource=None
+  START_TASK at t=61.78, resource=A_BED1
+  COMPLETE_TASK at t=80.00, resource=A_BED1
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 85:
+  CASE_ARRIVAL at t=38.23, resource=None
+  ACTIVATE_EVENT at t=38.23, resource=None
+  COMPLETE_EVENT at t=38.23, resource=None
+  ACTIVATE_TASK at t=38.23, resource=None
+  START_TASK at t=38.23, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=40.78, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=40.78, resource=None
+  COMPLETE_EVENT at t=40.78, resource=None
+  COMPLETE_CASE at t=40.78, resource=None
+  CASE_ARRIVAL at t=36.41, resource=None
+  ACTIVATE_EVENT at t=36.41, resource=None
+  COMPLETE_EVENT at t=36.41, resource=None
+  ACTIVATE_EVENT at t=36.41, resource=None
+  ACTIVATE_EVENT at t=36.41, resource=None
+  COMPLETE_EVENT at t=60.50, resource=None
+  ACTIVATE_TASK at t=60.50, resource=None
+  START_TASK at t=60.50, resource=INTAKE3
+  COMPLETE_TASK at t=61.51, resource=INTAKE3
+  ACTIVATE_TASK at t=61.51, resource=None
+  START_TASK at t=80.00, resource=B_BED11
+
+Case 86:
+  CASE_ARRIVAL at t=38.33, resource=None
+  ACTIVATE_EVENT at t=38.33, resource=None
+  COMPLETE_EVENT at t=38.33, resource=None
+  ACTIVATE_EVENT at t=38.33, resource=None
+  ACTIVATE_EVENT at t=38.33, resource=None
+  CASE_ARRIVAL at t=36.43, resource=None
+  ACTIVATE_EVENT at t=36.43, resource=None
+  COMPLETE_EVENT at t=36.43, resource=None
+  ACTIVATE_TASK at t=36.43, resource=None
+  START_TASK at t=36.43, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=37.47, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=37.47, resource=None
+  START_TASK at t=37.47, resource=B_BED7
+  COMPLETE_TASK at t=80.00, resource=B_BED7
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 87:
+  CASE_ARRIVAL at t=38.54, resource=None
+  ACTIVATE_EVENT at t=38.54, resource=None
+  COMPLETE_EVENT at t=38.54, resource=None
+  ACTIVATE_EVENT at t=38.54, resource=None
+  ACTIVATE_EVENT at t=38.54, resource=None
+  CASE_ARRIVAL at t=36.60, resource=None
+  ACTIVATE_EVENT at t=36.60, resource=None
+  COMPLETE_EVENT at t=36.60, resource=None
+  ACTIVATE_EVENT at t=36.60, resource=None
+  ACTIVATE_EVENT at t=36.60, resource=None
+  COMPLETE_EVENT at t=61.00, resource=None
+  ACTIVATE_TASK at t=61.00, resource=None
+  START_TASK at t=61.00, resource=INTAKE1
+  COMPLETE_TASK at t=62.00, resource=INTAKE1
+  ACTIVATE_TASK at t=62.00, resource=None
+  START_TASK at t=80.00, resource=B_BED25
+  COMPLETE_TASK at t=90.00, resource=B_BED25
+  ACTIVATE_EVENT at t=90.00, resource=None
+  COMPLETE_EVENT at t=90.00, resource=None
+  COMPLETE_CASE at t=90.00, resource=None
+
+Case 88:
+  CASE_ARRIVAL at t=38.67, resource=None
+  ACTIVATE_EVENT at t=38.67, resource=None
+  COMPLETE_EVENT at t=38.67, resource=None
+  ACTIVATE_EVENT at t=38.67, resource=None
+  ACTIVATE_EVENT at t=38.67, resource=None
+  CASE_ARRIVAL at t=36.75, resource=None
+  ACTIVATE_EVENT at t=36.75, resource=None
+  COMPLETE_EVENT at t=36.75, resource=None
+  ACTIVATE_EVENT at t=36.75, resource=None
+  ACTIVATE_EVENT at t=36.75, resource=None
+  COMPLETE_EVENT at t=61.00, resource=None
+  ACTIVATE_TASK at t=61.00, resource=None
+  START_TASK at t=61.00, resource=INTAKE4
+  COMPLETE_TASK at t=61.97, resource=INTAKE4
+  ACTIVATE_TASK at t=61.97, resource=None
+  START_TASK at t=61.97, resource=OR3
+  COMPLETE_TASK at t=63.41, resource=OR3
+  ACTIVATE_TASK at t=63.41, resource=None
+  START_TASK at t=63.41, resource=A_BED25
+  COMPLETE_TASK at t=80.00, resource=A_BED25
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 89:
+  CASE_ARRIVAL at t=39.03, resource=None
+  ACTIVATE_EVENT at t=39.03, resource=None
+  COMPLETE_EVENT at t=39.03, resource=None
+  ACTIVATE_EVENT at t=39.03, resource=None
+  ACTIVATE_EVENT at t=39.03, resource=None
+  CASE_ARRIVAL at t=36.98, resource=None
+  ACTIVATE_EVENT at t=36.98, resource=None
+  COMPLETE_EVENT at t=36.98, resource=None
+  ACTIVATE_EVENT at t=36.98, resource=None
+  ACTIVATE_EVENT at t=36.98, resource=None
+  COMPLETE_EVENT at t=61.00, resource=None
+  ACTIVATE_EVENT at t=61.30, resource=None
+  COMPLETE_EVENT at t=85.50, resource=None
+  ACTIVATE_TASK at t=85.50, resource=None
+  START_TASK at t=85.50, resource=INTAKE3
+  COMPLETE_TASK at t=86.38, resource=INTAKE3
+  ACTIVATE_TASK at t=86.38, resource=None
+  START_TASK at t=86.82, resource=OR5
+  COMPLETE_TASK at t=90.20, resource=OR5
+  ACTIVATE_TASK at t=90.20, resource=None
+  START_TASK at t=90.20, resource=B_BED23
+
+Case 90:
+  CASE_ARRIVAL at t=39.50, resource=None
+  ACTIVATE_EVENT at t=39.50, resource=None
+  COMPLETE_EVENT at t=39.50, resource=None
+  ACTIVATE_EVENT at t=39.50, resource=None
+  ACTIVATE_EVENT at t=39.50, resource=None
+  CASE_ARRIVAL at t=37.01, resource=None
+  ACTIVATE_EVENT at t=37.01, resource=None
+  COMPLETE_EVENT at t=37.01, resource=None
+  ACTIVATE_EVENT at t=37.01, resource=None
+  ACTIVATE_EVENT at t=37.01, resource=None
+  COMPLETE_EVENT at t=61.50, resource=None
+  ACTIVATE_EVENT at t=61.51, resource=None
+  COMPLETE_EVENT at t=86.00, resource=None
+  ACTIVATE_TASK at t=86.00, resource=None
+  START_TASK at t=86.00, resource=INTAKE2
+  COMPLETE_TASK at t=87.19, resource=INTAKE2
+  ACTIVATE_TASK at t=87.19, resource=None
+  START_TASK at t=87.19, resource=B_BED6
+
+Case 91:
+  CASE_ARRIVAL at t=39.92, resource=None
+  ACTIVATE_EVENT at t=39.92, resource=None
+  COMPLETE_EVENT at t=39.92, resource=None
+  ACTIVATE_TASK at t=39.92, resource=None
+  START_TASK at t=39.92, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=41.55, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=41.55, resource=None
+  COMPLETE_EVENT at t=41.55, resource=None
+  COMPLETE_CASE at t=41.55, resource=None
+  CASE_ARRIVAL at t=37.17, resource=None
+  ACTIVATE_EVENT at t=37.17, resource=None
+  COMPLETE_EVENT at t=37.17, resource=None
+  ACTIVATE_EVENT at t=37.17, resource=None
+  ACTIVATE_EVENT at t=37.17, resource=None
+  COMPLETE_EVENT at t=61.50, resource=None
+  ACTIVATE_EVENT at t=61.51, resource=None
+  COMPLETE_EVENT at t=86.00, resource=None
+  ACTIVATE_TASK at t=86.00, resource=None
+  START_TASK at t=86.00, resource=INTAKE1
+  COMPLETE_TASK at t=87.14, resource=INTAKE1
+  ACTIVATE_TASK at t=87.14, resource=None
+  START_TASK at t=93.95, resource=OR1
+  COMPLETE_TASK at t=95.57, resource=OR1
+  ACTIVATE_TASK at t=95.57, resource=None
+  START_TASK at t=95.57, resource=A_BED16
+
+Case 92:
+  CASE_ARRIVAL at t=40.02, resource=None
+  ACTIVATE_EVENT at t=40.02, resource=None
+  COMPLETE_EVENT at t=40.02, resource=None
+  ACTIVATE_EVENT at t=40.02, resource=None
+  ACTIVATE_EVENT at t=40.02, resource=None
+  CASE_ARRIVAL at t=37.81, resource=None
+  ACTIVATE_EVENT at t=37.81, resource=None
+  COMPLETE_EVENT at t=37.81, resource=None
+  ACTIVATE_EVENT at t=37.81, resource=None
+  ACTIVATE_EVENT at t=37.81, resource=None
+  COMPLETE_EVENT at t=62.00, resource=None
+  ACTIVATE_EVENT at t=62.00, resource=None
+  COMPLETE_EVENT at t=86.50, resource=None
+  ACTIVATE_TASK at t=86.50, resource=None
+  START_TASK at t=86.50, resource=INTAKE3
+  COMPLETE_TASK at t=87.55, resource=INTAKE3
+  ACTIVATE_TASK at t=87.55, resource=None
+  START_TASK at t=95.57, resource=OR1
+
+Case 93:
+  CASE_ARRIVAL at t=40.07, resource=None
+  ACTIVATE_EVENT at t=40.07, resource=None
+  COMPLETE_EVENT at t=40.07, resource=None
+  ACTIVATE_TASK at t=40.07, resource=None
+  START_TASK at t=40.07, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=41.74, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=41.74, resource=None
+  START_TASK at t=41.74, resource=B_BED3
+  CASE_ARRIVAL at t=37.90, resource=None
+  ACTIVATE_EVENT at t=37.90, resource=None
+  COMPLETE_EVENT at t=37.90, resource=None
+  ACTIVATE_EVENT at t=37.90, resource=None
+  ACTIVATE_EVENT at t=37.90, resource=None
+  COMPLETE_EVENT at t=62.00, resource=None
+  ACTIVATE_EVENT at t=62.00, resource=None
+  COMPLETE_EVENT at t=86.50, resource=None
+  ACTIVATE_EVENT at t=86.66, resource=None
+
+Case 94:
+  CASE_ARRIVAL at t=40.08, resource=None
+  ACTIVATE_EVENT at t=40.08, resource=None
+  COMPLETE_EVENT at t=40.08, resource=None
+  ACTIVATE_EVENT at t=40.08, resource=None
+  ACTIVATE_EVENT at t=40.08, resource=None
+  CASE_ARRIVAL at t=38.14, resource=None
+  ACTIVATE_EVENT at t=38.14, resource=None
+  COMPLETE_EVENT at t=38.14, resource=None
+  ACTIVATE_TASK at t=38.14, resource=None
+  START_TASK at t=38.14, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=39.84, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=39.84, resource=None
+  COMPLETE_EVENT at t=39.84, resource=None
+  COMPLETE_CASE at t=39.84, resource=None
+
+Case 95:
+  CASE_ARRIVAL at t=40.28, resource=None
+  ACTIVATE_EVENT at t=40.28, resource=None
+  COMPLETE_EVENT at t=40.28, resource=None
+  ACTIVATE_TASK at t=40.28, resource=None
+  START_TASK at t=40.28, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=42.14, resource=ER_PRACTITIONER7
+  ACTIVATE_TASK at t=42.14, resource=None
+  START_TASK at t=42.14, resource=B_BED2
+  CASE_ARRIVAL at t=38.21, resource=None
+  ACTIVATE_EVENT at t=38.21, resource=None
+  COMPLETE_EVENT at t=38.21, resource=None
+  ACTIVATE_EVENT at t=38.21, resource=None
+  ACTIVATE_EVENT at t=38.21, resource=None
+  COMPLETE_EVENT at t=62.50, resource=None
+  ACTIVATE_EVENT at t=62.62, resource=None
+  COMPLETE_EVENT at t=87.00, resource=None
+  ACTIVATE_TASK at t=87.00, resource=None
+  START_TASK at t=87.00, resource=INTAKE4
+  COMPLETE_TASK at t=87.77, resource=INTAKE4
+  ACTIVATE_TASK at t=87.77, resource=None
+
+Case 96:
+  CASE_ARRIVAL at t=40.53, resource=None
+  ACTIVATE_EVENT at t=40.53, resource=None
+  COMPLETE_EVENT at t=40.53, resource=None
+  ACTIVATE_EVENT at t=40.53, resource=None
+  ACTIVATE_EVENT at t=40.53, resource=None
+  CASE_ARRIVAL at t=38.49, resource=None
+  ACTIVATE_EVENT at t=38.49, resource=None
+  COMPLETE_EVENT at t=38.49, resource=None
+  ACTIVATE_EVENT at t=38.49, resource=None
+  ACTIVATE_EVENT at t=38.49, resource=None
+  COMPLETE_EVENT at t=62.50, resource=None
+  ACTIVATE_EVENT at t=62.62, resource=None
+  COMPLETE_EVENT at t=87.00, resource=None
+  ACTIVATE_EVENT at t=87.02, resource=None
+
+Case 97:
+  CASE_ARRIVAL at t=40.55, resource=None
+  ACTIVATE_EVENT at t=40.55, resource=None
+  COMPLETE_EVENT at t=40.55, resource=None
+  ACTIVATE_EVENT at t=40.55, resource=None
+  ACTIVATE_EVENT at t=40.55, resource=None
+  CASE_ARRIVAL at t=38.50, resource=None
+  ACTIVATE_EVENT at t=38.50, resource=None
+  COMPLETE_EVENT at t=38.50, resource=None
+  ACTIVATE_EVENT at t=38.50, resource=None
+  ACTIVATE_EVENT at t=38.50, resource=None
+  COMPLETE_EVENT at t=63.00, resource=None
+  ACTIVATE_EVENT at t=63.17, resource=None
+  COMPLETE_EVENT at t=87.50, resource=None
+  ACTIVATE_EVENT at t=87.55, resource=None
+
+Case 98:
+  CASE_ARRIVAL at t=40.91, resource=None
+  ACTIVATE_EVENT at t=40.91, resource=None
+  COMPLETE_EVENT at t=40.91, resource=None
+  ACTIVATE_EVENT at t=40.91, resource=None
+  ACTIVATE_EVENT at t=40.91, resource=None
+  CASE_ARRIVAL at t=38.80, resource=None
+  ACTIVATE_EVENT at t=38.80, resource=None
+  COMPLETE_EVENT at t=38.80, resource=None
+  ACTIVATE_EVENT at t=38.80, resource=None
+  ACTIVATE_EVENT at t=38.80, resource=None
+  COMPLETE_EVENT at t=63.00, resource=None
+  ACTIVATE_EVENT at t=63.17, resource=None
+  COMPLETE_EVENT at t=87.50, resource=None
+  ACTIVATE_EVENT at t=87.55, resource=None
+
+Case 99:
+  CASE_ARRIVAL at t=41.53, resource=None
+  ACTIVATE_EVENT at t=41.53, resource=None
+  COMPLETE_EVENT at t=41.53, resource=None
+  ACTIVATE_TASK at t=41.53, resource=None
+  START_TASK at t=41.53, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=43.99, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=43.99, resource=None
+  COMPLETE_EVENT at t=43.99, resource=None
+  COMPLETE_CASE at t=43.99, resource=None
+  CASE_ARRIVAL at t=38.91, resource=None
+  ACTIVATE_EVENT at t=38.91, resource=None
+  COMPLETE_EVENT at t=38.91, resource=None
+  ACTIVATE_EVENT at t=38.91, resource=None
+  ACTIVATE_EVENT at t=38.91, resource=None
+  COMPLETE_EVENT at t=63.00, resource=None
+  ACTIVATE_EVENT at t=63.17, resource=None
+  COMPLETE_EVENT at t=87.50, resource=None
+  ACTIVATE_EVENT at t=87.55, resource=None
+
+Case 100:
+  CASE_ARRIVAL at t=42.61, resource=None
+  ACTIVATE_EVENT at t=42.61, resource=None
+  COMPLETE_EVENT at t=42.61, resource=None
+  ACTIVATE_TASK at t=42.61, resource=None
+  START_TASK at t=42.61, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=44.05, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=44.05, resource=None
+  COMPLETE_EVENT at t=44.05, resource=None
+  COMPLETE_CASE at t=44.05, resource=None
+  CASE_ARRIVAL at t=39.28, resource=None
+  ACTIVATE_EVENT at t=39.28, resource=None
+  COMPLETE_EVENT at t=39.28, resource=None
+  ACTIVATE_EVENT at t=39.28, resource=None
+  ACTIVATE_EVENT at t=39.28, resource=None
+  COMPLETE_EVENT at t=63.50, resource=None
+  ACTIVATE_EVENT at t=63.64, resource=None
+
+Case 101:
+  CASE_ARRIVAL at t=42.93, resource=None
+  ACTIVATE_EVENT at t=42.93, resource=None
+  COMPLETE_EVENT at t=42.93, resource=None
+  ACTIVATE_TASK at t=42.93, resource=None
+  START_TASK at t=42.93, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=45.28, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=45.28, resource=None
+  START_TASK at t=45.28, resource=B_BED9
+  CASE_ARRIVAL at t=39.61, resource=None
+  ACTIVATE_EVENT at t=39.61, resource=None
+  COMPLETE_EVENT at t=39.61, resource=None
+  ACTIVATE_TASK at t=39.61, resource=None
+  START_TASK at t=39.61, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=40.79, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=40.79, resource=None
+  COMPLETE_EVENT at t=40.79, resource=None
+  COMPLETE_CASE at t=40.79, resource=None
+
+Case 102:
+  CASE_ARRIVAL at t=43.08, resource=None
+  ACTIVATE_EVENT at t=43.08, resource=None
+  COMPLETE_EVENT at t=43.08, resource=None
+  ACTIVATE_TASK at t=43.08, resource=None
+  START_TASK at t=43.08, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=45.42, resource=ER_PRACTITIONER7
+  ACTIVATE_EVENT at t=45.42, resource=None
+  COMPLETE_EVENT at t=45.42, resource=None
+  COMPLETE_CASE at t=45.42, resource=None
+  CASE_ARRIVAL at t=39.64, resource=None
+  ACTIVATE_EVENT at t=39.64, resource=None
+  COMPLETE_EVENT at t=39.64, resource=None
+  ACTIVATE_EVENT at t=39.64, resource=None
+  ACTIVATE_EVENT at t=39.64, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  ACTIVATE_EVENT at t=80.63, resource=None
+
+Case 103:
+  CASE_ARRIVAL at t=44.96, resource=None
+  ACTIVATE_EVENT at t=44.96, resource=None
+  COMPLETE_EVENT at t=44.96, resource=None
+  ACTIVATE_TASK at t=44.96, resource=None
+  START_TASK at t=44.96, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=47.00, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=47.00, resource=None
+  COMPLETE_EVENT at t=47.00, resource=None
+  COMPLETE_CASE at t=47.00, resource=None
+  CASE_ARRIVAL at t=40.03, resource=None
+  ACTIVATE_EVENT at t=40.03, resource=None
+  COMPLETE_EVENT at t=40.03, resource=None
+  ACTIVATE_EVENT at t=40.03, resource=None
+  ACTIVATE_EVENT at t=40.03, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  ACTIVATE_EVENT at t=80.63, resource=None
+
+Case 104:
+  CASE_ARRIVAL at t=45.65, resource=None
+  ACTIVATE_EVENT at t=45.65, resource=None
+  COMPLETE_EVENT at t=45.65, resource=None
+  ACTIVATE_TASK at t=45.65, resource=None
+  START_TASK at t=45.65, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=47.15, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=47.15, resource=None
+  COMPLETE_EVENT at t=47.15, resource=None
+  COMPLETE_CASE at t=47.15, resource=None
+  CASE_ARRIVAL at t=40.05, resource=None
+  ACTIVATE_EVENT at t=40.05, resource=None
+  COMPLETE_EVENT at t=40.05, resource=None
+  ACTIVATE_TASK at t=40.05, resource=None
+  START_TASK at t=40.05, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=42.76, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=42.76, resource=None
+  START_TASK at t=42.76, resource=B_BED6
+  COMPLETE_TASK at t=80.00, resource=B_BED6
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 105:
+  CASE_ARRIVAL at t=48.35, resource=None
+  ACTIVATE_EVENT at t=48.35, resource=None
+  CASE_ARRIVAL at t=40.32, resource=None
+  ACTIVATE_EVENT at t=40.32, resource=None
+  COMPLETE_EVENT at t=40.32, resource=None
+  ACTIVATE_EVENT at t=40.32, resource=None
+  ACTIVATE_EVENT at t=40.32, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  ACTIVATE_EVENT at t=80.63, resource=None
+
+Case 106:
+  CASE_ARRIVAL at t=40.67, resource=None
+  ACTIVATE_EVENT at t=40.67, resource=None
+  COMPLETE_EVENT at t=40.67, resource=None
+  ACTIVATE_EVENT at t=40.67, resource=None
+  ACTIVATE_EVENT at t=40.67, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  ACTIVATE_EVENT at t=80.63, resource=None
+
+Case 107:
+  CASE_ARRIVAL at t=40.92, resource=None
+  ACTIVATE_EVENT at t=40.92, resource=None
+  COMPLETE_EVENT at t=40.92, resource=None
+  ACTIVATE_EVENT at t=40.92, resource=None
+  ACTIVATE_EVENT at t=40.92, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  ACTIVATE_EVENT at t=80.63, resource=None
+
+Case 108:
+  CASE_ARRIVAL at t=41.01, resource=None
+  ACTIVATE_EVENT at t=41.01, resource=None
+  COMPLETE_EVENT at t=41.01, resource=None
+  ACTIVATE_TASK at t=41.01, resource=None
+  START_TASK at t=41.01, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=43.53, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=43.53, resource=None
+  COMPLETE_EVENT at t=43.53, resource=None
+  COMPLETE_CASE at t=43.53, resource=None
+
+Case 109:
+  CASE_ARRIVAL at t=43.91, resource=None
+  ACTIVATE_EVENT at t=43.91, resource=None
+  COMPLETE_EVENT at t=43.91, resource=None
+  ACTIVATE_TASK at t=43.91, resource=None
+  START_TASK at t=43.91, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=46.25, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=46.25, resource=None
+  START_TASK at t=46.25, resource=B_BED30
+  COMPLETE_TASK at t=80.00, resource=B_BED30
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 110:
+  CASE_ARRIVAL at t=44.81, resource=None
+  ACTIVATE_EVENT at t=44.81, resource=None
+  COMPLETE_EVENT at t=44.81, resource=None
+  ACTIVATE_TASK at t=44.81, resource=None
+  START_TASK at t=44.81, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=47.04, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=47.04, resource=None
+  START_TASK at t=47.04, resource=B_BED17
+  COMPLETE_TASK at t=80.00, resource=B_BED17
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 111:
+  CASE_ARRIVAL at t=45.17, resource=None
+  ACTIVATE_EVENT at t=45.17, resource=None
+  COMPLETE_EVENT at t=45.17, resource=None
+  ACTIVATE_TASK at t=45.17, resource=None
+  START_TASK at t=45.17, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=47.21, resource=ER_PRACTITIONER3
+  ACTIVATE_EVENT at t=47.21, resource=None
+  COMPLETE_EVENT at t=47.21, resource=None
+  COMPLETE_CASE at t=47.21, resource=None
+
+Case 112:
+  CASE_ARRIVAL at t=47.12, resource=None
+  ACTIVATE_EVENT at t=47.12, resource=None
+  COMPLETE_EVENT at t=47.12, resource=None
+  ACTIVATE_TASK at t=47.12, resource=None
+  START_TASK at t=47.12, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=48.55, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=48.55, resource=None
+  START_TASK at t=48.55, resource=B_BED18
+  COMPLETE_TASK at t=80.00, resource=B_BED18
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 113:
+  CASE_ARRIVAL at t=48.69, resource=None
+  ACTIVATE_EVENT at t=48.69, resource=None
+  COMPLETE_EVENT at t=48.69, resource=None
+  ACTIVATE_TASK at t=48.69, resource=None
+  START_TASK at t=48.69, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=50.91, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=50.91, resource=None
+  COMPLETE_EVENT at t=50.91, resource=None
+  COMPLETE_CASE at t=50.91, resource=None
+
+Case 114:
+  CASE_ARRIVAL at t=53.20, resource=None
+  ACTIVATE_EVENT at t=53.20, resource=None
+  COMPLETE_EVENT at t=53.20, resource=None
+  ACTIVATE_TASK at t=53.20, resource=None
+  START_TASK at t=53.20, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=53.93, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=53.93, resource=None
+  START_TASK at t=53.93, resource=OR1
+  COMPLETE_TASK at t=57.28, resource=OR1
+  ACTIVATE_TASK at t=57.28, resource=None
+  START_TASK at t=57.28, resource=B_BED16
+  COMPLETE_TASK at t=80.00, resource=B_BED16
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 115:
+  CASE_ARRIVAL at t=53.70, resource=None
+  ACTIVATE_EVENT at t=53.70, resource=None
+  COMPLETE_EVENT at t=53.70, resource=None
+  ACTIVATE_TASK at t=53.70, resource=None
+  START_TASK at t=53.70, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=55.15, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=55.15, resource=None
+  START_TASK at t=55.15, resource=B_BED15
+  COMPLETE_TASK at t=80.00, resource=B_BED15
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 116:
+  CASE_ARRIVAL at t=53.85, resource=None
+  ACTIVATE_EVENT at t=53.85, resource=None
+  COMPLETE_EVENT at t=53.85, resource=None
+  ACTIVATE_TASK at t=53.85, resource=None
+  START_TASK at t=53.85, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=55.16, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=55.16, resource=None
+  START_TASK at t=55.16, resource=B_BED21
+  COMPLETE_TASK at t=80.00, resource=B_BED21
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 117:
+  CASE_ARRIVAL at t=54.43, resource=None
+  ACTIVATE_EVENT at t=54.43, resource=None
+  COMPLETE_EVENT at t=54.43, resource=None
+  ACTIVATE_TASK at t=54.43, resource=None
+  START_TASK at t=54.43, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=55.86, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=55.86, resource=None
+  COMPLETE_EVENT at t=55.86, resource=None
+  COMPLETE_CASE at t=55.86, resource=None
+
+Case 118:
+  CASE_ARRIVAL at t=54.70, resource=None
+  ACTIVATE_EVENT at t=54.70, resource=None
+  COMPLETE_EVENT at t=54.70, resource=None
+  ACTIVATE_TASK at t=54.70, resource=None
+  START_TASK at t=54.70, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=56.84, resource=ER_PRACTITIONER7
+  ACTIVATE_EVENT at t=56.84, resource=None
+  COMPLETE_EVENT at t=56.84, resource=None
+  COMPLETE_CASE at t=56.84, resource=None
+
+Case 119:
+  CASE_ARRIVAL at t=54.78, resource=None
+  ACTIVATE_EVENT at t=54.78, resource=None
+  COMPLETE_EVENT at t=54.78, resource=None
+  ACTIVATE_TASK at t=54.78, resource=None
+  START_TASK at t=54.78, resource=ER_PRACTITIONER1
+  COMPLETE_TASK at t=56.72, resource=ER_PRACTITIONER1
+  ACTIVATE_TASK at t=56.72, resource=None
+  START_TASK at t=56.72, resource=B_BED29
+  COMPLETE_TASK at t=80.00, resource=B_BED29
+  ACTIVATE_EVENT at t=80.00, resource=None
+  COMPLETE_EVENT at t=80.00, resource=None
+  COMPLETE_CASE at t=80.00, resource=None
+
+Case 120:
+  CASE_ARRIVAL at t=55.04, resource=None
+  ACTIVATE_EVENT at t=55.04, resource=None
+  COMPLETE_EVENT at t=55.04, resource=None
+  ACTIVATE_TASK at t=55.04, resource=None
+  START_TASK at t=55.04, resource=ER_PRACTITIONER4
+  COMPLETE_TASK at t=57.42, resource=ER_PRACTITIONER4
+  ACTIVATE_EVENT at t=57.42, resource=None
+  COMPLETE_EVENT at t=57.42, resource=None
+  COMPLETE_CASE at t=57.42, resource=None
+
+Case 121:
+  CASE_ARRIVAL at t=55.31, resource=None
+  ACTIVATE_EVENT at t=55.31, resource=None
+  COMPLETE_EVENT at t=55.31, resource=None
+  ACTIVATE_TASK at t=55.31, resource=None
+  START_TASK at t=55.31, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=57.85, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=57.85, resource=None
+  COMPLETE_EVENT at t=57.85, resource=None
+  COMPLETE_CASE at t=57.85, resource=None
+
+Case 122:
+  CASE_ARRIVAL at t=55.95, resource=None
+  ACTIVATE_EVENT at t=55.95, resource=None
+  COMPLETE_EVENT at t=55.95, resource=None
+  ACTIVATE_TASK at t=55.95, resource=None
+  START_TASK at t=55.95, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=57.78, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=57.78, resource=None
+  START_TASK at t=80.00, resource=B_BED31
+
+Case 123:
+  CASE_ARRIVAL at t=55.95, resource=None
+  ACTIVATE_EVENT at t=55.95, resource=None
+  COMPLETE_EVENT at t=55.95, resource=None
+  ACTIVATE_TASK at t=55.95, resource=None
+  START_TASK at t=55.95, resource=ER_PRACTITIONER9
+  COMPLETE_TASK at t=58.85, resource=ER_PRACTITIONER9
+  ACTIVATE_EVENT at t=58.85, resource=None
+  COMPLETE_EVENT at t=58.85, resource=None
+  COMPLETE_CASE at t=58.85, resource=None
+
+Case 124:
+  CASE_ARRIVAL at t=56.12, resource=None
+  ACTIVATE_EVENT at t=56.12, resource=None
+  COMPLETE_EVENT at t=56.12, resource=None
+  ACTIVATE_TASK at t=56.12, resource=None
+  START_TASK at t=56.12, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=58.25, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=58.25, resource=None
+  START_TASK at t=80.00, resource=B_BED34
+  COMPLETE_TASK at t=90.00, resource=B_BED34
+  ACTIVATE_EVENT at t=90.00, resource=None
+  COMPLETE_EVENT at t=90.00, resource=None
+  COMPLETE_CASE at t=90.00, resource=None
+
+Case 125:
+  CASE_ARRIVAL at t=56.76, resource=None
+  ACTIVATE_EVENT at t=56.76, resource=None
+  COMPLETE_EVENT at t=56.76, resource=None
+  ACTIVATE_TASK at t=56.76, resource=None
+  START_TASK at t=56.76, resource=ER_PRACTITIONER5
+  COMPLETE_TASK at t=58.23, resource=ER_PRACTITIONER5
+  ACTIVATE_TASK at t=58.23, resource=None
+  START_TASK at t=58.23, resource=OR5
+  COMPLETE_TASK at t=62.25, resource=OR5
+  ACTIVATE_TASK at t=62.25, resource=None
+  START_TASK at t=80.00, resource=B_BED36
+
+Case 126:
+  CASE_ARRIVAL at t=57.01, resource=None
+  ACTIVATE_EVENT at t=57.01, resource=None
+  COMPLETE_EVENT at t=57.01, resource=None
+  ACTIVATE_EVENT at t=57.01, resource=None
+  ACTIVATE_EVENT at t=57.01, resource=None
+  COMPLETE_EVENT at t=81.50, resource=None
+  ACTIVATE_TASK at t=81.50, resource=None
+  START_TASK at t=81.50, resource=INTAKE2
+  COMPLETE_TASK at t=82.49, resource=INTAKE2
+  ACTIVATE_TASK at t=82.49, resource=None
+  START_TASK at t=82.77, resource=OR3
+  COMPLETE_TASK at t=84.72, resource=OR3
+  ACTIVATE_TASK at t=84.72, resource=None
+  START_TASK at t=84.72, resource=A_BED24
+
+Case 127:
+  CASE_ARRIVAL at t=57.11, resource=None
+  ACTIVATE_EVENT at t=57.11, resource=None
+  COMPLETE_EVENT at t=57.11, resource=None
+  ACTIVATE_EVENT at t=57.11, resource=None
+  ACTIVATE_EVENT at t=57.11, resource=None
+  COMPLETE_EVENT at t=81.50, resource=None
+  ACTIVATE_TASK at t=81.50, resource=None
+  START_TASK at t=81.50, resource=INTAKE1
+  COMPLETE_TASK at t=82.45, resource=INTAKE1
+  ACTIVATE_TASK at t=82.45, resource=None
+  START_TASK at t=82.45, resource=OR1
+  COMPLETE_TASK at t=86.39, resource=OR1
+  ACTIVATE_TASK at t=86.39, resource=None
+  START_TASK at t=86.39, resource=B_BED4
+
+Case 128:
+  CASE_ARRIVAL at t=57.16, resource=None
+  ACTIVATE_EVENT at t=57.16, resource=None
+  COMPLETE_EVENT at t=57.16, resource=None
+  ACTIVATE_EVENT at t=57.16, resource=None
+  ACTIVATE_EVENT at t=57.16, resource=None
+  COMPLETE_EVENT at t=81.50, resource=None
+  ACTIVATE_TASK at t=81.50, resource=None
+  START_TASK at t=81.50, resource=INTAKE3
+  COMPLETE_TASK at t=82.57, resource=INTAKE3
+  ACTIVATE_TASK at t=82.57, resource=None
+  START_TASK at t=82.57, resource=B_BED19
+
+Case 129:
+  CASE_ARRIVAL at t=57.72, resource=None
+  ACTIVATE_EVENT at t=57.72, resource=None
+  COMPLETE_EVENT at t=57.72, resource=None
+  ACTIVATE_EVENT at t=57.72, resource=None
+  ACTIVATE_EVENT at t=57.72, resource=None
+  COMPLETE_EVENT at t=82.00, resource=None
+  ACTIVATE_TASK at t=82.00, resource=None
+  START_TASK at t=82.00, resource=INTAKE4
+  COMPLETE_TASK at t=82.86, resource=INTAKE4
+  ACTIVATE_TASK at t=82.86, resource=None
+  START_TASK at t=82.86, resource=A_BED19
+  COMPLETE_TASK at t=90.00, resource=A_BED19
+  ACTIVATE_EVENT at t=90.00, resource=None
+  COMPLETE_EVENT at t=90.00, resource=None
+  COMPLETE_CASE at t=90.00, resource=None
+
+Case 130:
+  CASE_ARRIVAL at t=57.74, resource=None
+  ACTIVATE_EVENT at t=57.74, resource=None
+  COMPLETE_EVENT at t=57.74, resource=None
+  ACTIVATE_EVENT at t=57.74, resource=None
+  ACTIVATE_EVENT at t=57.74, resource=None
+  COMPLETE_EVENT at t=82.00, resource=None
+  ACTIVATE_EVENT at t=82.06, resource=None
+
+Case 131:
+  CASE_ARRIVAL at t=58.00, resource=None
+  ACTIVATE_EVENT at t=58.00, resource=None
+  COMPLETE_EVENT at t=58.00, resource=None
+  ACTIVATE_EVENT at t=58.00, resource=None
+  ACTIVATE_EVENT at t=58.00, resource=None
+  COMPLETE_EVENT at t=82.50, resource=None
+  ACTIVATE_TASK at t=82.50, resource=None
+  START_TASK at t=82.50, resource=INTAKE2
+  COMPLETE_TASK at t=83.41, resource=INTAKE2
+  ACTIVATE_TASK at t=83.41, resource=None
+  START_TASK at t=84.24, resource=OR5
+  COMPLETE_TASK at t=86.82, resource=OR5
+  ACTIVATE_TASK at t=86.82, resource=None
+  START_TASK at t=86.82, resource=A_BED20
+
+Case 132:
+  CASE_ARRIVAL at t=58.25, resource=None
+  ACTIVATE_EVENT at t=58.25, resource=None
+  COMPLETE_EVENT at t=58.25, resource=None
+  ACTIVATE_EVENT at t=58.25, resource=None
+  ACTIVATE_EVENT at t=58.25, resource=None
+  COMPLETE_EVENT at t=82.50, resource=None
+  ACTIVATE_TASK at t=82.50, resource=None
+  START_TASK at t=82.50, resource=INTAKE1
+  COMPLETE_TASK at t=83.65, resource=INTAKE1
+  ACTIVATE_TASK at t=83.65, resource=None
+  START_TASK at t=84.34, resource=OR2
+  COMPLETE_TASK at t=89.66, resource=OR2
+  ACTIVATE_TASK at t=89.66, resource=None
+  START_TASK at t=89.66, resource=B_BED30
+
+Case 133:
+  CASE_ARRIVAL at t=58.30, resource=None
+  ACTIVATE_EVENT at t=58.30, resource=None
+  COMPLETE_EVENT at t=58.30, resource=None
+  ACTIVATE_EVENT at t=58.30, resource=None
+  ACTIVATE_EVENT at t=58.30, resource=None
+  COMPLETE_EVENT at t=82.50, resource=None
+  ACTIVATE_EVENT at t=82.57, resource=None
+
+Case 134:
+  CASE_ARRIVAL at t=58.50, resource=None
+  ACTIVATE_EVENT at t=58.50, resource=None
+  COMPLETE_EVENT at t=58.50, resource=None
+  ACTIVATE_TASK at t=58.50, resource=None
+  START_TASK at t=58.50, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=60.59, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=60.59, resource=None
+  START_TASK at t=60.59, resource=OR4
+  COMPLETE_TASK at t=62.65, resource=OR4
+  ACTIVATE_TASK at t=62.65, resource=None
+  START_TASK at t=80.00, resource=B_BED1
+
+Case 135:
+  CASE_ARRIVAL at t=58.73, resource=None
+  ACTIVATE_EVENT at t=58.73, resource=None
+  COMPLETE_EVENT at t=58.73, resource=None
+  ACTIVATE_EVENT at t=58.73, resource=None
+  ACTIVATE_EVENT at t=58.73, resource=None
+  COMPLETE_EVENT at t=83.00, resource=None
+  ACTIVATE_EVENT at t=83.01, resource=None
+
+Case 136:
+  CASE_ARRIVAL at t=59.02, resource=None
+  ACTIVATE_EVENT at t=59.02, resource=None
+  COMPLETE_EVENT at t=59.02, resource=None
+  ACTIVATE_EVENT at t=59.02, resource=None
+  ACTIVATE_EVENT at t=59.02, resource=None
+  COMPLETE_EVENT at t=83.50, resource=None
+  ACTIVATE_TASK at t=83.50, resource=None
+  START_TASK at t=83.50, resource=INTAKE2
+  COMPLETE_TASK at t=84.31, resource=INTAKE2
+  ACTIVATE_TASK at t=84.31, resource=None
+  START_TASK at t=84.31, resource=B_BED40
+
+Case 137:
+  CASE_ARRIVAL at t=59.15, resource=None
+  ACTIVATE_EVENT at t=59.15, resource=None
+  COMPLETE_EVENT at t=59.15, resource=None
+  ACTIVATE_EVENT at t=59.15, resource=None
+  ACTIVATE_EVENT at t=59.15, resource=None
+  COMPLETE_EVENT at t=83.50, resource=None
+  ACTIVATE_EVENT at t=83.65, resource=None
+
+Case 138:
+  CASE_ARRIVAL at t=59.25, resource=None
+  ACTIVATE_EVENT at t=59.25, resource=None
+  COMPLETE_EVENT at t=59.25, resource=None
+  ACTIVATE_EVENT at t=59.25, resource=None
+  ACTIVATE_EVENT at t=59.25, resource=None
+  COMPLETE_EVENT at t=83.50, resource=None
+  ACTIVATE_EVENT at t=83.65, resource=None
+
+Case 139:
+  CASE_ARRIVAL at t=59.30, resource=None
+  ACTIVATE_EVENT at t=59.30, resource=None
+  COMPLETE_EVENT at t=59.30, resource=None
+  ACTIVATE_EVENT at t=59.30, resource=None
+  ACTIVATE_EVENT at t=59.30, resource=None
+  COMPLETE_EVENT at t=83.50, resource=None
+  ACTIVATE_EVENT at t=83.65, resource=None
+
+Case 140:
+  CASE_ARRIVAL at t=59.69, resource=None
+  ACTIVATE_EVENT at t=59.69, resource=None
+  COMPLETE_EVENT at t=59.69, resource=None
+  ACTIVATE_EVENT at t=59.69, resource=None
+  ACTIVATE_EVENT at t=59.69, resource=None
+  COMPLETE_EVENT at t=84.00, resource=None
+  ACTIVATE_EVENT at t=84.15, resource=None
+
+Case 141:
+  CASE_ARRIVAL at t=60.13, resource=None
+  ACTIVATE_EVENT at t=60.13, resource=None
+  COMPLETE_EVENT at t=60.13, resource=None
+  ACTIVATE_EVENT at t=60.13, resource=None
+  ACTIVATE_EVENT at t=60.13, resource=None
+  COMPLETE_EVENT at t=84.50, resource=None
+  ACTIVATE_TASK at t=84.50, resource=None
+  START_TASK at t=84.50, resource=INTAKE4
+  COMPLETE_TASK at t=85.54, resource=INTAKE4
+  ACTIVATE_TASK at t=85.54, resource=None
+  START_TASK at t=85.54, resource=B_BED37
+
+Case 142:
+  CASE_ARRIVAL at t=60.45, resource=None
+  ACTIVATE_EVENT at t=60.45, resource=None
+  COMPLETE_EVENT at t=60.45, resource=None
+  ACTIVATE_EVENT at t=60.45, resource=None
+  ACTIVATE_EVENT at t=60.45, resource=None
+  COMPLETE_EVENT at t=84.50, resource=None
+  ACTIVATE_EVENT at t=84.50, resource=None
+
+Case 143:
+  CASE_ARRIVAL at t=60.46, resource=None
+  ACTIVATE_EVENT at t=60.46, resource=None
+  COMPLETE_EVENT at t=60.46, resource=None
+  ACTIVATE_TASK at t=60.46, resource=None
+  START_TASK at t=60.46, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=62.62, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=62.62, resource=None
+  START_TASK at t=80.00, resource=B_BED13
+  COMPLETE_TASK at t=90.00, resource=B_BED13
+  ACTIVATE_EVENT at t=90.00, resource=None
+  COMPLETE_EVENT at t=90.00, resource=None
+  COMPLETE_CASE at t=90.00, resource=None
+
+Case 144:
+  CASE_ARRIVAL at t=60.59, resource=None
+  ACTIVATE_EVENT at t=60.59, resource=None
+  COMPLETE_EVENT at t=60.59, resource=None
+  ACTIVATE_EVENT at t=60.59, resource=None
+  ACTIVATE_EVENT at t=60.59, resource=None
+  COMPLETE_EVENT at t=85.00, resource=None
+  ACTIVATE_EVENT at t=85.11, resource=None
+
+Case 145:
+  CASE_ARRIVAL at t=60.96, resource=None
+  ACTIVATE_EVENT at t=60.96, resource=None
+  COMPLETE_EVENT at t=60.96, resource=None
+  ACTIVATE_EVENT at t=60.96, resource=None
+  ACTIVATE_EVENT at t=60.96, resource=None
+  COMPLETE_EVENT at t=85.00, resource=None
+  ACTIVATE_EVENT at t=85.11, resource=None
+
+Case 146:
+  CASE_ARRIVAL at t=61.00, resource=None
+  ACTIVATE_EVENT at t=61.00, resource=None
+  COMPLETE_EVENT at t=61.00, resource=None
+  ACTIVATE_EVENT at t=61.00, resource=None
+  ACTIVATE_EVENT at t=61.00, resource=None
+  COMPLETE_EVENT at t=85.00, resource=None
+  ACTIVATE_EVENT at t=85.11, resource=None
+
+Case 147:
+  CASE_ARRIVAL at t=61.30, resource=None
+  ACTIVATE_EVENT at t=61.30, resource=None
+  COMPLETE_EVENT at t=61.30, resource=None
+  ACTIVATE_EVENT at t=61.30, resource=None
+  ACTIVATE_EVENT at t=61.30, resource=None
+  COMPLETE_EVENT at t=85.50, resource=None
+  ACTIVATE_EVENT at t=85.52, resource=None
+
+Case 148:
+  CASE_ARRIVAL at t=61.42, resource=None
+  ACTIVATE_EVENT at t=61.42, resource=None
+  COMPLETE_EVENT at t=61.42, resource=None
+  ACTIVATE_TASK at t=61.42, resource=None
+  START_TASK at t=61.42, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=62.89, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=62.89, resource=None
+  START_TASK at t=80.00, resource=B_BED14
+  COMPLETE_TASK at t=90.00, resource=B_BED14
+  ACTIVATE_EVENT at t=90.00, resource=None
+  COMPLETE_EVENT at t=90.00, resource=None
+  COMPLETE_CASE at t=90.00, resource=None
+
+Case 149:
+  CASE_ARRIVAL at t=61.58, resource=None
+  ACTIVATE_EVENT at t=61.58, resource=None
+  COMPLETE_EVENT at t=61.58, resource=None
+  ACTIVATE_EVENT at t=61.58, resource=None
+  ACTIVATE_EVENT at t=61.58, resource=None
+  COMPLETE_EVENT at t=86.00, resource=None
+  ACTIVATE_TASK at t=86.00, resource=None
+  START_TASK at t=86.00, resource=INTAKE4
+  COMPLETE_TASK at t=86.99, resource=INTAKE4
+  ACTIVATE_TASK at t=86.99, resource=None
+  START_TASK at t=90.33, resource=OR1
+  COMPLETE_TASK at t=93.95, resource=OR1
+  ACTIVATE_TASK at t=93.95, resource=None
+  START_TASK at t=93.95, resource=A_BED19
+
+Case 150:
+  CASE_ARRIVAL at t=61.69, resource=None
+  ACTIVATE_EVENT at t=61.69, resource=None
+  COMPLETE_EVENT at t=61.69, resource=None
+  ACTIVATE_TASK at t=61.69, resource=None
+  START_TASK at t=61.69, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=63.74, resource=ER_PRACTITIONER3
+  ACTIVATE_EVENT at t=63.74, resource=None
+  COMPLETE_EVENT at t=63.74, resource=None
+  COMPLETE_CASE at t=63.74, resource=None
+
+Case 151:
+  CASE_ARRIVAL at t=61.88, resource=None
+  ACTIVATE_EVENT at t=61.88, resource=None
+  COMPLETE_EVENT at t=61.88, resource=None
+  ACTIVATE_EVENT at t=61.88, resource=None
+  ACTIVATE_EVENT at t=61.88, resource=None
+  COMPLETE_EVENT at t=86.00, resource=None
+  ACTIVATE_EVENT at t=86.15, resource=None
+
+Case 152:
+  CASE_ARRIVAL at t=61.93, resource=None
+  ACTIVATE_EVENT at t=61.93, resource=None
+  COMPLETE_EVENT at t=61.93, resource=None
+  ACTIVATE_EVENT at t=61.93, resource=None
+  ACTIVATE_EVENT at t=61.93, resource=None
+  COMPLETE_EVENT at t=86.00, resource=None
+  ACTIVATE_EVENT at t=86.15, resource=None
+
+Case 153:
+  CASE_ARRIVAL at t=62.14, resource=None
+  ACTIVATE_EVENT at t=62.14, resource=None
+  COMPLETE_EVENT at t=62.14, resource=None
+  ACTIVATE_EVENT at t=62.14, resource=None
+  ACTIVATE_EVENT at t=62.14, resource=None
+  COMPLETE_EVENT at t=86.50, resource=None
+  ACTIVATE_EVENT at t=86.66, resource=None
+
+Case 154:
+  CASE_ARRIVAL at t=62.48, resource=None
+  ACTIVATE_EVENT at t=62.48, resource=None
+  COMPLETE_EVENT at t=62.48, resource=None
+  ACTIVATE_EVENT at t=62.48, resource=None
+  ACTIVATE_EVENT at t=62.48, resource=None
+  COMPLETE_EVENT at t=86.50, resource=None
+  ACTIVATE_EVENT at t=86.66, resource=None
+
+Case 155:
+  CASE_ARRIVAL at t=62.71, resource=None
+  ACTIVATE_EVENT at t=62.71, resource=None
+  COMPLETE_EVENT at t=62.71, resource=None
+  ACTIVATE_EVENT at t=62.71, resource=None
+  ACTIVATE_EVENT at t=62.71, resource=None
+  COMPLETE_EVENT at t=87.00, resource=None
+  ACTIVATE_EVENT at t=87.02, resource=None
+
+Case 156:
+  CASE_ARRIVAL at t=62.77, resource=None
+  ACTIVATE_EVENT at t=62.77, resource=None
+  COMPLETE_EVENT at t=62.77, resource=None
+  ACTIVATE_EVENT at t=62.77, resource=None
+  ACTIVATE_EVENT at t=62.77, resource=None
+  COMPLETE_EVENT at t=87.00, resource=None
+  ACTIVATE_EVENT at t=87.02, resource=None
+
+Case 157:
+  CASE_ARRIVAL at t=62.85, resource=None
+  ACTIVATE_EVENT at t=62.85, resource=None
+  COMPLETE_EVENT at t=62.85, resource=None
+  ACTIVATE_TASK at t=62.85, resource=None
+  START_TASK at t=62.85, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=64.43, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=64.43, resource=None
+  COMPLETE_EVENT at t=64.43, resource=None
+  COMPLETE_CASE at t=64.43, resource=None
+
+Case 158:
+  CASE_ARRIVAL at t=62.98, resource=None
+  ACTIVATE_EVENT at t=62.98, resource=None
+  COMPLETE_EVENT at t=62.98, resource=None
+  ACTIVATE_EVENT at t=62.98, resource=None
+  ACTIVATE_EVENT at t=62.98, resource=None
+  COMPLETE_EVENT at t=87.00, resource=None
+  ACTIVATE_EVENT at t=87.02, resource=None
+
+Case 159:
+  CASE_ARRIVAL at t=63.17, resource=None
+  ACTIVATE_EVENT at t=63.17, resource=None
+  COMPLETE_EVENT at t=63.17, resource=None
+  ACTIVATE_TASK at t=63.17, resource=None
+  START_TASK at t=63.17, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=64.94, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=64.94, resource=None
+  START_TASK at t=80.00, resource=B_BED33
+  COMPLETE_TASK at t=90.00, resource=B_BED33
+  ACTIVATE_EVENT at t=90.00, resource=None
+  COMPLETE_EVENT at t=90.00, resource=None
+  COMPLETE_CASE at t=90.00, resource=None
+
+Case 160:
+  CASE_ARRIVAL at t=63.34, resource=None
+  ACTIVATE_EVENT at t=63.34, resource=None
+  COMPLETE_EVENT at t=63.34, resource=None
+  ACTIVATE_EVENT at t=63.34, resource=None
+  ACTIVATE_EVENT at t=63.34, resource=None
+  COMPLETE_EVENT at t=87.50, resource=None
+  ACTIVATE_EVENT at t=87.55, resource=None
+
+Case 161:
+  CASE_ARRIVAL at t=63.42, resource=None
+  ACTIVATE_EVENT at t=63.42, resource=None
+  COMPLETE_EVENT at t=63.42, resource=None
+  ACTIVATE_EVENT at t=63.42, resource=None
+  ACTIVATE_EVENT at t=63.42, resource=None
+  COMPLETE_EVENT at t=87.50, resource=None
+  ACTIVATE_EVENT at t=87.55, resource=None
+
+Case 162:
+  CASE_ARRIVAL at t=63.64, resource=None
+  ACTIVATE_EVENT at t=63.64, resource=None
+  COMPLETE_EVENT at t=63.64, resource=None
+  ACTIVATE_EVENT at t=63.64, resource=None
+  ACTIVATE_EVENT at t=63.64, resource=None
+
+Case 163:
+  CASE_ARRIVAL at t=64.41, resource=None
+  ACTIVATE_EVENT at t=64.41, resource=None
+  COMPLETE_EVENT at t=64.41, resource=None
+  ACTIVATE_EVENT at t=64.41, resource=None
+  ACTIVATE_EVENT at t=64.41, resource=None
+
+Case 164:
+  CASE_ARRIVAL at t=64.46, resource=None
+  ACTIVATE_EVENT at t=64.46, resource=None
+  COMPLETE_EVENT at t=64.46, resource=None
+  ACTIVATE_EVENT at t=64.46, resource=None
+  ACTIVATE_EVENT at t=64.46, resource=None
+
+Case 165:
+  CASE_ARRIVAL at t=64.83, resource=None
+  ACTIVATE_EVENT at t=64.83, resource=None
+  COMPLETE_EVENT at t=64.83, resource=None
+  ACTIVATE_EVENT at t=64.83, resource=None
+  ACTIVATE_EVENT at t=64.83, resource=None
+
+Case 166:
+  CASE_ARRIVAL at t=65.06, resource=None
+  ACTIVATE_EVENT at t=65.06, resource=None
+  COMPLETE_EVENT at t=65.06, resource=None
+  ACTIVATE_TASK at t=65.06, resource=None
+  START_TASK at t=65.06, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=66.33, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=66.33, resource=None
+  START_TASK at t=66.33, resource=OR1
+  COMPLETE_TASK at t=70.37, resource=OR1
+  ACTIVATE_TASK at t=70.37, resource=None
+  START_TASK at t=80.00, resource=B_BED24
+
+Case 167:
+  CASE_ARRIVAL at t=65.68, resource=None
+  ACTIVATE_EVENT at t=65.68, resource=None
+  COMPLETE_EVENT at t=65.68, resource=None
+  ACTIVATE_TASK at t=65.68, resource=None
+  START_TASK at t=65.68, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=67.68, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=67.68, resource=None
+  START_TASK at t=80.00, resource=B_BED38
+
+Case 168:
+  CASE_ARRIVAL at t=65.82, resource=None
+  ACTIVATE_EVENT at t=65.82, resource=None
+  COMPLETE_EVENT at t=65.82, resource=None
+  ACTIVATE_TASK at t=65.82, resource=None
+  START_TASK at t=65.82, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=68.36, resource=ER_PRACTITIONER3
+  ACTIVATE_EVENT at t=68.36, resource=None
+  COMPLETE_EVENT at t=68.36, resource=None
+  COMPLETE_CASE at t=68.36, resource=None
+
+Case 169:
+  CASE_ARRIVAL at t=66.20, resource=None
+  ACTIVATE_EVENT at t=66.20, resource=None
+  COMPLETE_EVENT at t=66.20, resource=None
+  ACTIVATE_TASK at t=66.20, resource=None
+  START_TASK at t=66.20, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=68.33, resource=ER_PRACTITIONER7
+  ACTIVATE_EVENT at t=68.33, resource=None
+  COMPLETE_EVENT at t=68.33, resource=None
+  COMPLETE_CASE at t=68.33, resource=None
+
+Case 170:
+  CASE_ARRIVAL at t=66.32, resource=None
+  ACTIVATE_EVENT at t=66.32, resource=None
+  COMPLETE_EVENT at t=66.32, resource=None
+  ACTIVATE_TASK at t=66.32, resource=None
+  START_TASK at t=66.32, resource=ER_PRACTITIONER1
+  COMPLETE_TASK at t=69.03, resource=ER_PRACTITIONER1
+  ACTIVATE_EVENT at t=69.03, resource=None
+  COMPLETE_EVENT at t=69.03, resource=None
+  COMPLETE_CASE at t=69.03, resource=None
+
+Case 171:
+  CASE_ARRIVAL at t=66.47, resource=None
+  ACTIVATE_EVENT at t=66.47, resource=None
+  COMPLETE_EVENT at t=66.47, resource=None
+  ACTIVATE_TASK at t=66.47, resource=None
+  START_TASK at t=66.47, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=68.95, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=68.95, resource=None
+  START_TASK at t=80.00, resource=B_BED26
+
+Case 172:
+  CASE_ARRIVAL at t=66.72, resource=None
+  ACTIVATE_EVENT at t=66.72, resource=None
+  COMPLETE_EVENT at t=66.72, resource=None
+  ACTIVATE_TASK at t=66.72, resource=None
+  START_TASK at t=66.72, resource=ER_PRACTITIONER4
+  COMPLETE_TASK at t=69.01, resource=ER_PRACTITIONER4
+  ACTIVATE_TASK at t=69.01, resource=None
+  START_TASK at t=80.00, resource=B_BED27
+  COMPLETE_TASK at t=90.00, resource=B_BED27
+  ACTIVATE_EVENT at t=90.00, resource=None
+  COMPLETE_EVENT at t=90.00, resource=None
+  COMPLETE_CASE at t=90.00, resource=None
+
+Case 173:
+  CASE_ARRIVAL at t=68.52, resource=None
+  ACTIVATE_EVENT at t=68.52, resource=None
+  COMPLETE_EVENT at t=68.52, resource=None
+  ACTIVATE_TASK at t=68.52, resource=None
+  START_TASK at t=68.52, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=71.05, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=71.05, resource=None
+  COMPLETE_EVENT at t=71.05, resource=None
+  COMPLETE_CASE at t=71.05, resource=None
+
+Case 174:
+  CASE_ARRIVAL at t=72.00, resource=None
+  ACTIVATE_EVENT at t=72.00, resource=None
+  COMPLETE_EVENT at t=72.00, resource=None
+  ACTIVATE_TASK at t=72.00, resource=None
+  START_TASK at t=72.00, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=73.52, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=73.52, resource=None
+  START_TASK at t=73.52, resource=OR1
+  COMPLETE_TASK at t=77.15, resource=OR1
+  ACTIVATE_TASK at t=77.15, resource=None
+  START_TASK at t=80.00, resource=B_BED20
+
+Case 175:
+  CASE_ARRIVAL at t=72.37, resource=None
+  ACTIVATE_EVENT at t=72.37, resource=None
+  COMPLETE_EVENT at t=72.37, resource=None
+  ACTIVATE_TASK at t=72.37, resource=None
+  START_TASK at t=72.37, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=74.57, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=74.57, resource=None
+  COMPLETE_EVENT at t=74.57, resource=None
+  COMPLETE_CASE at t=74.57, resource=None
+
+Case 176:
+  CASE_ARRIVAL at t=74.73, resource=None
+  ACTIVATE_EVENT at t=74.73, resource=None
+  COMPLETE_EVENT at t=74.73, resource=None
+  ACTIVATE_TASK at t=74.73, resource=None
+  START_TASK at t=74.73, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=76.85, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=76.85, resource=None
+  COMPLETE_EVENT at t=76.85, resource=None
+  COMPLETE_CASE at t=76.85, resource=None
+
+Case 177:
+  CASE_ARRIVAL at t=74.99, resource=None
+  ACTIVATE_EVENT at t=74.99, resource=None
+  COMPLETE_EVENT at t=74.99, resource=None
+  ACTIVATE_TASK at t=74.99, resource=None
+  START_TASK at t=74.99, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=77.04, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=77.04, resource=None
+  COMPLETE_EVENT at t=77.04, resource=None
+  COMPLETE_CASE at t=77.04, resource=None
+
+Case 178:
+  CASE_ARRIVAL at t=75.47, resource=None
+  ACTIVATE_EVENT at t=75.47, resource=None
+  COMPLETE_EVENT at t=75.47, resource=None
+  ACTIVATE_TASK at t=75.47, resource=None
+  START_TASK at t=75.47, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=77.21, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=77.21, resource=None
+  START_TASK at t=80.00, resource=B_BED12
+
+Case 179:
+  CASE_ARRIVAL at t=75.48, resource=None
+  ACTIVATE_EVENT at t=75.48, resource=None
+  COMPLETE_EVENT at t=75.48, resource=None
+  ACTIVATE_TASK at t=75.48, resource=None
+  START_TASK at t=75.48, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=77.76, resource=ER_PRACTITIONER7
+  ACTIVATE_TASK at t=77.76, resource=None
+  START_TASK at t=80.00, resource=B_BED10
+  COMPLETE_TASK at t=90.00, resource=B_BED10
+  ACTIVATE_EVENT at t=90.00, resource=None
+  COMPLETE_EVENT at t=90.00, resource=None
+  COMPLETE_CASE at t=90.00, resource=None
+
+Case 180:
+  CASE_ARRIVAL at t=75.75, resource=None
+  ACTIVATE_EVENT at t=75.75, resource=None
+  COMPLETE_EVENT at t=75.75, resource=None
+  ACTIVATE_TASK at t=75.75, resource=None
+  START_TASK at t=75.75, resource=ER_PRACTITIONER1
+  COMPLETE_TASK at t=78.71, resource=ER_PRACTITIONER1
+  ACTIVATE_TASK at t=78.71, resource=None
+  START_TASK at t=80.00, resource=B_BED8
+
+Case 181:
+  CASE_ARRIVAL at t=76.18, resource=None
+  ACTIVATE_EVENT at t=76.18, resource=None
+  COMPLETE_EVENT at t=76.18, resource=None
+  ACTIVATE_TASK at t=76.18, resource=None
+  START_TASK at t=76.18, resource=ER_PRACTITIONER4
+  COMPLETE_TASK at t=77.05, resource=ER_PRACTITIONER4
+  ACTIVATE_TASK at t=77.05, resource=None
+  START_TASK at t=77.15, resource=OR1
+  COMPLETE_TASK at t=81.37, resource=OR1
+  ACTIVATE_TASK at t=81.37, resource=None
+  START_TASK at t=81.37, resource=B_BED35
+
+Case 182:
+  CASE_ARRIVAL at t=76.46, resource=None
+  ACTIVATE_EVENT at t=76.46, resource=None
+  COMPLETE_EVENT at t=76.46, resource=None
+  ACTIVATE_TASK at t=76.46, resource=None
+  START_TASK at t=76.46, resource=ER_PRACTITIONER9
+  COMPLETE_TASK at t=78.61, resource=ER_PRACTITIONER9
+  ACTIVATE_EVENT at t=78.61, resource=None
+  COMPLETE_EVENT at t=78.61, resource=None
+  COMPLETE_CASE at t=78.61, resource=None
+
+Case 183:
+  CASE_ARRIVAL at t=77.00, resource=None
+  ACTIVATE_EVENT at t=77.00, resource=None
+  COMPLETE_EVENT at t=77.00, resource=None
+  ACTIVATE_TASK at t=77.00, resource=None
+  START_TASK at t=77.00, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=79.10, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=79.10, resource=None
+  COMPLETE_EVENT at t=79.10, resource=None
+  COMPLETE_CASE at t=79.10, resource=None
+
+Case 184:
+  CASE_ARRIVAL at t=77.95, resource=None
+  ACTIVATE_EVENT at t=77.95, resource=None
+  COMPLETE_EVENT at t=77.95, resource=None
+  ACTIVATE_TASK at t=77.95, resource=None
+  START_TASK at t=77.95, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=79.44, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=79.44, resource=None
+  COMPLETE_EVENT at t=79.44, resource=None
+  COMPLETE_CASE at t=79.44, resource=None
+
+Case 185:
+  CASE_ARRIVAL at t=78.94, resource=None
+  ACTIVATE_EVENT at t=78.94, resource=None
+  COMPLETE_EVENT at t=78.94, resource=None
+  ACTIVATE_TASK at t=78.94, resource=None
+  START_TASK at t=78.94, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=81.05, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=81.05, resource=None
+  START_TASK at t=81.05, resource=OR2
+  COMPLETE_TASK at t=84.34, resource=OR2
+  ACTIVATE_TASK at t=84.34, resource=None
+  START_TASK at t=84.34, resource=B_BED2
+
+Case 186:
+  CASE_ARRIVAL at t=80.63, resource=None
+  ACTIVATE_EVENT at t=80.63, resource=None
+  COMPLETE_EVENT at t=80.63, resource=None
+  ACTIVATE_TASK at t=80.63, resource=None
+  START_TASK at t=80.63, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=81.84, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=81.84, resource=None
+  START_TASK at t=81.84, resource=B_BED5
+  COMPLETE_TASK at t=90.00, resource=B_BED5
+  ACTIVATE_EVENT at t=90.00, resource=None
+  COMPLETE_EVENT at t=90.00, resource=None
+  COMPLETE_CASE at t=90.00, resource=None
+
+Case 187:
+  CASE_ARRIVAL at t=80.88, resource=None
+  ACTIVATE_EVENT at t=80.88, resource=None
+  COMPLETE_EVENT at t=80.88, resource=None
+  ACTIVATE_TASK at t=80.88, resource=None
+  START_TASK at t=80.88, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=84.15, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=84.15, resource=None
+  COMPLETE_EVENT at t=84.15, resource=None
+  COMPLETE_CASE at t=84.15, resource=None
+
+Case 188:
+  CASE_ARRIVAL at t=81.44, resource=None
+  ACTIVATE_EVENT at t=81.44, resource=None
+  COMPLETE_EVENT at t=81.44, resource=None
+  ACTIVATE_EVENT at t=81.44, resource=None
+  ACTIVATE_EVENT at t=81.44, resource=None
+
+Case 189:
+  CASE_ARRIVAL at t=81.54, resource=None
+  ACTIVATE_EVENT at t=81.54, resource=None
+  COMPLETE_EVENT at t=81.54, resource=None
+  ACTIVATE_EVENT at t=81.54, resource=None
+  ACTIVATE_EVENT at t=81.54, resource=None
+
+Case 190:
+  CASE_ARRIVAL at t=82.06, resource=None
+  ACTIVATE_EVENT at t=82.06, resource=None
+  COMPLETE_EVENT at t=82.06, resource=None
+  ACTIVATE_EVENT at t=82.06, resource=None
+  ACTIVATE_EVENT at t=82.06, resource=None
+
+Case 191:
+  CASE_ARRIVAL at t=82.06, resource=None
+  ACTIVATE_EVENT at t=82.06, resource=None
+  COMPLETE_EVENT at t=82.06, resource=None
+  ACTIVATE_EVENT at t=82.06, resource=None
+  ACTIVATE_EVENT at t=82.06, resource=None
+
+Case 192:
+  CASE_ARRIVAL at t=82.17, resource=None
+  ACTIVATE_EVENT at t=82.17, resource=None
+  COMPLETE_EVENT at t=82.17, resource=None
+  ACTIVATE_EVENT at t=82.17, resource=None
+  ACTIVATE_EVENT at t=82.17, resource=None
+
+Case 193:
+  CASE_ARRIVAL at t=82.86, resource=None
+  ACTIVATE_EVENT at t=82.86, resource=None
+  COMPLETE_EVENT at t=82.86, resource=None
+  ACTIVATE_EVENT at t=82.86, resource=None
+  ACTIVATE_EVENT at t=82.86, resource=None
+
+Case 194:
+  CASE_ARRIVAL at t=83.01, resource=None
+  ACTIVATE_EVENT at t=83.01, resource=None
+  COMPLETE_EVENT at t=83.01, resource=None
+  ACTIVATE_EVENT at t=83.01, resource=None
+  ACTIVATE_EVENT at t=83.01, resource=None
+
+Case 195:
+  CASE_ARRIVAL at t=83.18, resource=None
+  ACTIVATE_EVENT at t=83.18, resource=None
+  COMPLETE_EVENT at t=83.18, resource=None
+  ACTIVATE_EVENT at t=83.18, resource=None
+  ACTIVATE_EVENT at t=83.18, resource=None
+
+Case 196:
+  CASE_ARRIVAL at t=83.42, resource=None
+  ACTIVATE_EVENT at t=83.42, resource=None
+  COMPLETE_EVENT at t=83.42, resource=None
+  ACTIVATE_EVENT at t=83.42, resource=None
+  ACTIVATE_EVENT at t=83.42, resource=None
+
+Case 197:
+  CASE_ARRIVAL at t=83.65, resource=None
+  ACTIVATE_EVENT at t=83.65, resource=None
+  COMPLETE_EVENT at t=83.65, resource=None
+  ACTIVATE_EVENT at t=83.65, resource=None
+  ACTIVATE_EVENT at t=83.65, resource=None
+
+Case 198:
+  CASE_ARRIVAL at t=83.83, resource=None
+  ACTIVATE_EVENT at t=83.83, resource=None
+  COMPLETE_EVENT at t=83.83, resource=None
+  ACTIVATE_EVENT at t=83.83, resource=None
+  ACTIVATE_EVENT at t=83.83, resource=None
+
+Case 199:
+  CASE_ARRIVAL at t=83.96, resource=None
+  ACTIVATE_EVENT at t=83.96, resource=None
+  COMPLETE_EVENT at t=83.96, resource=None
+  ACTIVATE_EVENT at t=83.96, resource=None
+  ACTIVATE_EVENT at t=83.96, resource=None
+
+Case 200:
+  CASE_ARRIVAL at t=84.16, resource=None
+  ACTIVATE_EVENT at t=84.16, resource=None
+  COMPLETE_EVENT at t=84.16, resource=None
+  ACTIVATE_EVENT at t=84.16, resource=None
+  ACTIVATE_EVENT at t=84.16, resource=None
+
+Case 201:
+  CASE_ARRIVAL at t=84.31, resource=None
+  ACTIVATE_EVENT at t=84.31, resource=None
+  COMPLETE_EVENT at t=84.31, resource=None
+  ACTIVATE_TASK at t=84.31, resource=None
+  START_TASK at t=84.31, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=86.00, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=86.00, resource=None
+  START_TASK at t=86.80, resource=OR3
+  COMPLETE_TASK at t=90.63, resource=OR3
+  ACTIVATE_TASK at t=90.63, resource=None
+  START_TASK at t=90.63, resource=B_BED25
+
+Case 202:
+  CASE_ARRIVAL at t=84.35, resource=None
+  ACTIVATE_EVENT at t=84.35, resource=None
+  COMPLETE_EVENT at t=84.35, resource=None
+  ACTIVATE_TASK at t=84.35, resource=None
+  START_TASK at t=84.35, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=85.71, resource=ER_PRACTITIONER2
+  ACTIVATE_TASK at t=85.71, resource=None
+  START_TASK at t=86.39, resource=OR1
+  COMPLETE_TASK at t=90.33, resource=OR1
+  ACTIVATE_TASK at t=90.33, resource=None
+  START_TASK at t=90.33, resource=B_BED5
+
+Case 203:
+  CASE_ARRIVAL at t=84.50, resource=None
+  ACTIVATE_EVENT at t=84.50, resource=None
+  COMPLETE_EVENT at t=84.50, resource=None
+  ACTIVATE_EVENT at t=84.50, resource=None
+  ACTIVATE_EVENT at t=84.50, resource=None
+
+Case 204:
+  CASE_ARRIVAL at t=84.64, resource=None
+  ACTIVATE_EVENT at t=84.64, resource=None
+  COMPLETE_EVENT at t=84.64, resource=None
+  ACTIVATE_EVENT at t=84.64, resource=None
+  ACTIVATE_EVENT at t=84.64, resource=None
+
+Case 205:
+  CASE_ARRIVAL at t=84.78, resource=None
+  ACTIVATE_EVENT at t=84.78, resource=None
+  COMPLETE_EVENT at t=84.78, resource=None
+  ACTIVATE_EVENT at t=84.78, resource=None
+  ACTIVATE_EVENT at t=84.78, resource=None
+
+Case 206:
+  CASE_ARRIVAL at t=84.94, resource=None
+  ACTIVATE_EVENT at t=84.94, resource=None
+  COMPLETE_EVENT at t=84.94, resource=None
+  ACTIVATE_TASK at t=84.94, resource=None
+  START_TASK at t=84.94, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=86.76, resource=ER_PRACTITIONER3
+  ACTIVATE_EVENT at t=86.76, resource=None
+  COMPLETE_EVENT at t=86.76, resource=None
+  COMPLETE_CASE at t=86.76, resource=None
+
+Case 207:
+  CASE_ARRIVAL at t=85.11, resource=None
+  ACTIVATE_EVENT at t=85.11, resource=None
+  COMPLETE_EVENT at t=85.11, resource=None
+  ACTIVATE_TASK at t=85.11, resource=None
+  START_TASK at t=85.11, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=87.02, resource=ER_PRACTITIONER7
+  ACTIVATE_TASK at t=87.02, resource=None
+  START_TASK at t=87.02, resource=B_BED22
+
+Case 208:
+  CASE_ARRIVAL at t=85.25, resource=None
+  ACTIVATE_EVENT at t=85.25, resource=None
+  COMPLETE_EVENT at t=85.25, resource=None
+  ACTIVATE_EVENT at t=85.25, resource=None
+  ACTIVATE_EVENT at t=85.25, resource=None
+
+Case 209:
+  CASE_ARRIVAL at t=85.43, resource=None
+  ACTIVATE_EVENT at t=85.43, resource=None
+  COMPLETE_EVENT at t=85.43, resource=None
+  ACTIVATE_EVENT at t=85.43, resource=None
+  ACTIVATE_EVENT at t=85.43, resource=None
+
+Case 210:
+  CASE_ARRIVAL at t=86.15, resource=None
+  ACTIVATE_EVENT at t=86.15, resource=None
+  COMPLETE_EVENT at t=86.15, resource=None
+  ACTIVATE_EVENT at t=86.15, resource=None
+  ACTIVATE_EVENT at t=86.15, resource=None
+
+Case 211:
+  CASE_ARRIVAL at t=86.28, resource=None
+  ACTIVATE_EVENT at t=86.28, resource=None
+  COMPLETE_EVENT at t=86.28, resource=None
+  ACTIVATE_EVENT at t=86.28, resource=None
+  ACTIVATE_EVENT at t=86.28, resource=None
+
+Case 212:
+  CASE_ARRIVAL at t=86.43, resource=None
+  ACTIVATE_EVENT at t=86.43, resource=None
+  COMPLETE_EVENT at t=86.43, resource=None
+  ACTIVATE_EVENT at t=86.43, resource=None
+  ACTIVATE_EVENT at t=86.43, resource=None
+
+Case 213:
+  CASE_ARRIVAL at t=86.66, resource=None
+  ACTIVATE_EVENT at t=86.66, resource=None
+  COMPLETE_EVENT at t=86.66, resource=None
+  ACTIVATE_EVENT at t=86.66, resource=None
+  ACTIVATE_EVENT at t=86.66, resource=None
+
+Case 214:
+  CASE_ARRIVAL at t=86.71, resource=None
+  ACTIVATE_EVENT at t=86.71, resource=None
+  COMPLETE_EVENT at t=86.71, resource=None
+  ACTIVATE_EVENT at t=86.71, resource=None
+  ACTIVATE_EVENT at t=86.71, resource=None
+
+Case 215:
+  CASE_ARRIVAL at t=86.73, resource=None
+  ACTIVATE_EVENT at t=86.73, resource=None
+  COMPLETE_EVENT at t=86.73, resource=None
+  ACTIVATE_TASK at t=86.73, resource=None
+  START_TASK at t=86.73, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=88.53, resource=ER_PRACTITIONER8
+  ACTIVATE_EVENT at t=88.53, resource=None
+  COMPLETE_EVENT at t=88.53, resource=None
+  COMPLETE_CASE at t=88.53, resource=None
+
+Case 216:
+  CASE_ARRIVAL at t=86.85, resource=None
+  ACTIVATE_EVENT at t=86.85, resource=None
+  COMPLETE_EVENT at t=86.85, resource=None
+  ACTIVATE_EVENT at t=86.85, resource=None
+  ACTIVATE_EVENT at t=86.85, resource=None
+
+Case 217:
+  CASE_ARRIVAL at t=87.06, resource=None
+  ACTIVATE_EVENT at t=87.06, resource=None
+  COMPLETE_EVENT at t=87.06, resource=None
+  ACTIVATE_EVENT at t=87.06, resource=None
+  ACTIVATE_EVENT at t=87.06, resource=None
+
+Case 218:
+  CASE_ARRIVAL at t=87.17, resource=None
+  ACTIVATE_EVENT at t=87.17, resource=None
+  COMPLETE_EVENT at t=87.17, resource=None
+  ACTIVATE_EVENT at t=87.17, resource=None
+  ACTIVATE_EVENT at t=87.17, resource=None
+
+Case 219:
+  CASE_ARRIVAL at t=87.31, resource=None
+  ACTIVATE_EVENT at t=87.31, resource=None
+  COMPLETE_EVENT at t=87.31, resource=None
+  ACTIVATE_TASK at t=87.31, resource=None
+  START_TASK at t=87.31, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=89.00, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=89.00, resource=None
+  COMPLETE_EVENT at t=89.00, resource=None
+  COMPLETE_CASE at t=89.00, resource=None
+
+Case 220:
+  CASE_ARRIVAL at t=87.34, resource=None
+  ACTIVATE_EVENT at t=87.34, resource=None
+  COMPLETE_EVENT at t=87.34, resource=None
+  ACTIVATE_EVENT at t=87.34, resource=None
+  ACTIVATE_EVENT at t=87.34, resource=None
+
+Case 221:
+  CASE_ARRIVAL at t=87.76, resource=None
+  ACTIVATE_EVENT at t=87.76, resource=None
+  COMPLETE_EVENT at t=87.76, resource=None
+  ACTIVATE_TASK at t=87.76, resource=None
+  START_TASK at t=87.76, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=90.62, resource=ER_PRACTITIONER3
+  ACTIVATE_EVENT at t=90.62, resource=None
+  COMPLETE_EVENT at t=90.62, resource=None
+  COMPLETE_CASE at t=90.62, resource=None
+
+Case 222:
+  CASE_ARRIVAL at t=87.81, resource=None
+  ACTIVATE_EVENT at t=87.81, resource=None
+  COMPLETE_EVENT at t=87.81, resource=None
+  ACTIVATE_EVENT at t=87.81, resource=None
+  ACTIVATE_EVENT at t=87.81, resource=None
+
+Case 223:
+  CASE_ARRIVAL at t=88.25, resource=None
+  ACTIVATE_EVENT at t=88.25, resource=None
+  COMPLETE_EVENT at t=88.25, resource=None
+  ACTIVATE_TASK at t=88.25, resource=None
+  START_TASK at t=88.25, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=90.71, resource=ER_PRACTITIONER7
+  ACTIVATE_TASK at t=90.71, resource=None
+  START_TASK at t=90.71, resource=B_BED27
+
+Case 224:
+  CASE_ARRIVAL at t=88.32, resource=None
+  ACTIVATE_EVENT at t=88.32, resource=None
+  COMPLETE_EVENT at t=88.32, resource=None
+  ACTIVATE_EVENT at t=88.32, resource=None
+  ACTIVATE_EVENT at t=88.32, resource=None
+
+Case 225:
+  CASE_ARRIVAL at t=88.50, resource=None
+  ACTIVATE_EVENT at t=88.50, resource=None
+  COMPLETE_EVENT at t=88.50, resource=None
+  ACTIVATE_TASK at t=88.50, resource=None
+  START_TASK at t=88.50, resource=ER_PRACTITIONER1
+  COMPLETE_TASK at t=89.58, resource=ER_PRACTITIONER1
+  ACTIVATE_EVENT at t=89.58, resource=None
+  COMPLETE_EVENT at t=89.58, resource=None
+  COMPLETE_CASE at t=89.58, resource=None
+
+Case 226:
+  CASE_ARRIVAL at t=88.63, resource=None
+  ACTIVATE_EVENT at t=88.63, resource=None
+  COMPLETE_EVENT at t=88.63, resource=None
+  ACTIVATE_EVENT at t=88.63, resource=None
+  ACTIVATE_EVENT at t=88.63, resource=None
+
+Case 227:
+  CASE_ARRIVAL at t=88.72, resource=None
+  ACTIVATE_EVENT at t=88.72, resource=None
+  COMPLETE_EVENT at t=88.72, resource=None
+  ACTIVATE_EVENT at t=88.72, resource=None
+  ACTIVATE_EVENT at t=88.72, resource=None
+
+Case 228:
+  CASE_ARRIVAL at t=88.87, resource=None
+  ACTIVATE_EVENT at t=88.87, resource=None
+  COMPLETE_EVENT at t=88.87, resource=None
+  ACTIVATE_EVENT at t=88.87, resource=None
+  ACTIVATE_EVENT at t=88.87, resource=None
+
+Case 229:
+  CASE_ARRIVAL at t=91.26, resource=None
+  ACTIVATE_EVENT at t=91.26, resource=None
+  COMPLETE_EVENT at t=91.26, resource=None
+  ACTIVATE_TASK at t=91.26, resource=None
+  START_TASK at t=91.26, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=93.11, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=93.11, resource=None
+  START_TASK at t=93.11, resource=B_BED34
+
+Case 230:
+  CASE_ARRIVAL at t=91.69, resource=None
+  ACTIVATE_EVENT at t=91.69, resource=None
+  COMPLETE_EVENT at t=91.69, resource=None
+  ACTIVATE_TASK at t=91.69, resource=None
+  START_TASK at t=91.69, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=93.21, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=93.21, resource=None
+  COMPLETE_EVENT at t=93.21, resource=None
+  COMPLETE_CASE at t=93.21, resource=None
+
+Case 231:
+  CASE_ARRIVAL at t=92.04, resource=None
+  ACTIVATE_EVENT at t=92.04, resource=None
+  COMPLETE_EVENT at t=92.04, resource=None
+  ACTIVATE_TASK at t=92.04, resource=None
+  START_TASK at t=92.04, resource=ER_PRACTITIONER3
+  COMPLETE_TASK at t=93.95, resource=ER_PRACTITIONER3
+  ACTIVATE_TASK at t=93.95, resource=None
+  START_TASK at t=93.95, resource=B_BED13
+
+Case 232:
+  CASE_ARRIVAL at t=92.36, resource=None
+  ACTIVATE_EVENT at t=92.36, resource=None
+  COMPLETE_EVENT at t=92.36, resource=None
+  ACTIVATE_TASK at t=92.36, resource=None
+  START_TASK at t=92.36, resource=ER_PRACTITIONER7
+  COMPLETE_TASK at t=94.67, resource=ER_PRACTITIONER7
+  ACTIVATE_EVENT at t=94.67, resource=None
+  COMPLETE_EVENT at t=94.67, resource=None
+  COMPLETE_CASE at t=94.67, resource=None
+
+Case 233:
+  CASE_ARRIVAL at t=93.31, resource=None
+  ACTIVATE_EVENT at t=93.31, resource=None
+  COMPLETE_EVENT at t=93.31, resource=None
+  ACTIVATE_TASK at t=93.31, resource=None
+  START_TASK at t=93.31, resource=ER_PRACTITIONER8
+  COMPLETE_TASK at t=94.41, resource=ER_PRACTITIONER8
+  ACTIVATE_TASK at t=94.41, resource=None
+  START_TASK at t=94.41, resource=B_BED17
+
+Case 234:
+  CASE_ARRIVAL at t=94.29, resource=None
+  ACTIVATE_EVENT at t=94.29, resource=None
+  COMPLETE_EVENT at t=94.29, resource=None
+  ACTIVATE_TASK at t=94.29, resource=None
+  START_TASK at t=94.29, resource=ER_PRACTITIONER2
+  COMPLETE_TASK at t=96.02, resource=ER_PRACTITIONER2
+  ACTIVATE_EVENT at t=96.02, resource=None
+
+Case 235:
+  CASE_ARRIVAL at t=94.32, resource=None
+  ACTIVATE_EVENT at t=94.32, resource=None
+  COMPLETE_EVENT at t=94.32, resource=None
+  ACTIVATE_TASK at t=94.32, resource=None
+  START_TASK at t=94.32, resource=ER_PRACTITIONER3
+
+Case 236:
+  CASE_ARRIVAL at t=94.57, resource=None
+  ACTIVATE_EVENT at t=94.57, resource=None
+  COMPLETE_EVENT at t=94.57, resource=None
+  ACTIVATE_TASK at t=94.57, resource=None
+  START_TASK at t=94.57, resource=ER_PRACTITIONER8
+
+Total unique cases seen: 237
+Cases completed: 126
+Unfinished cases: 111
+Total training reward (pending in memory): -22194.6548
+
+=== Summary Metrics ===
+tasks_completed: 349
+cases_completed: 126
+cases_sent_home: 22
+cases_left_due_to_wait: 0
+time_for_intake_count: defaultdict(<class 'int'>, {10: 2, 12: 3, 13: 3, 14: 2, 15: 1, 16: 2, 17: 2, 20: 1, 21: 2, 22: 2, 23: 2, 24: 2, 25: 1, 26: 1, 27: 2, 28: 1, 29: 2, 30: 1, 31: 2, 32: 2, 34: 2, 35: 3, 36: 3, 37: 3, 8: 1, 9: 1, 11: 1, 18: 2, 19: 1, 33: 1, 38: 2, 39: 1, 40: 1, 41: 1, 42: 1, 44: 2, 47: 2, 48: 2, 63: 1, 65: 1, 67: 1, 68: 1, 70: 2, 71: 2, 73: 2, 74: 1, 75: 1, 76: 2, 77: 2, 79: 2, 81: 2, 82: 2, 83: 2, 84: 1, 85: 1, 87: 1, 88: 1, 89: 2, 90: 2, 91: 2, 92: 2, 93: 2, 95: 2, 96: 2, 97: 2, 98: 2, 99: 2, 100: 1, 102: 1, 103: 1, 105: 1, 106: 1, 107: 1, 126: 1, 127: 1, 128: 1, 129: 1, 130: 1, 131: 1, 132: 1, 133: 1, 135: 1, 136: 1, 137: 1, 138: 1, 139: 1, 140: 1, 141: 1, 142: 1, 144: 1, 145: 1, 146: 1, 147: 1, 149: 1, 151: 1, 152: 1, 153: 1, 154: 1, 155: 1, 156: 1, 158: 1, 160: 1, 161: 1})
